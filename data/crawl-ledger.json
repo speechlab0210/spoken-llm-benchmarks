@@ -9,49 +9,56 @@
    "title": "Babelfish: Balancing Quality and Latency in SimulST",
    "published": "2026-11-27T08:46:02Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Babelfish introduces a simultaneous speech-translation model and prefix-to-prefix training method, evaluated on existing MCIF, RealSI, FLEURS, CoVoST 2 and ACL 60/60 test sets (Sections 3–4); it does not introduce a new spoken-LLM benchmark."
   },
   {
    "id": "2611.36921",
    "title": "WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding",
    "published": "2026-11-27T05:33:38Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: WaveRVQ introduces a waveform-domain quantization method for audio codecs, evaluated on existing LRAC Challenge 2025 data and downstream speech synthesis (Sections III–VI); it does not introduce a new benchmark for general-purpose spoken LLMs."
   },
   {
    "id": "2611.36824",
    "title": "HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing",
    "published": "2026-11-27T02:54:09Z",
    "score": 36,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: HumanCtrl-Bench evaluates audiovisual generation and video editing by Seedance, Kling, Wan and MiniMax H3 (Section 4.1), not general-purpose spoken LLMs. MiMo and Qwen-Omni supply evaluation judgments rather than being the benchmarked generators."
   },
   {
    "id": "2611.36734",
    "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
    "published": "2026-11-26T23:47:27Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Crossfeed is a self-improvement and model-merging method for unified audio models (Section 3). Understanding, judging and generation are evaluated on existing benchmarks (Section 4.2 and Appendix A); it does not introduce a new benchmark."
   },
   {
    "id": "2611.36676",
    "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
    "published": "2026-11-26T21:59:49Z",
    "score": 24,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: OpenWSP evaluates agents programming small language-model weights through written instructions and Python tools (Sections 2–3); its tasks do not use speech input or output. Audio-model extensions are future work (Section 4)."
   },
   {
    "id": "2611.36091",
    "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
    "published": "2026-11-26T13:38:23Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: TAPD is a TTS-guided policy-distillation method for speech language models (Section 3). Experiments reuse the existing UltraVoice test sets and evaluation protocol (Section 4.1); it does not introduce a new benchmark."
   },
   {
    "id": "2611.35185",
    "title": "What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic",
    "published": "2026-11-25T20:18:43Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: The reproducible Sudanese Arabic protocol evaluates zero-shot and fine-tuned Whisper ASR systems using WER and CER (Section 3 and Table 1); the tested systems are not general-purpose spoken LLMs."
   },
   {
    "id": "2611.34920",

@@ -21,7 +21,7 @@
       "primary_category": "cs.CV",
       "url": "https://arxiv.org/abs/2611.36824",
       "score": 36,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: HumanCtrl-Bench evaluates audiovisual generation and video editing by Seedance, Kling, Wan and MiniMax H3 (Section 4.1), not general-purpose spoken LLMs. MiMo and Qwen-Omni supply evaluation judgments rather than being the benchmarked generators."
     },
     {
       "id": "2611.36676",
@@ -35,7 +35,7 @@
       "primary_category": "cs.LG",
       "url": "https://arxiv.org/abs/2611.36676",
       "score": 24,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: OpenWSP evaluates agents programming small language-model weights through written instructions and Python tools (Sections 2–3); its tasks do not use speech input or output. Audio-model extensions are future work (Section 4)."
     },
     {
       "id": "2611.37088",
@@ -52,7 +52,7 @@
       "primary_category": "cs.CL",
       "url": "https://arxiv.org/abs/2611.37088",
       "score": 21,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: Babelfish introduces a simultaneous speech-translation model and prefix-to-prefix training method, evaluated on existing MCIF, RealSI, FLEURS, CoVoST 2 and ACL 60/60 test sets (Sections 3–4); it does not introduce a new spoken-LLM benchmark."
     },
     {
       "id": "2611.35185",
@@ -65,7 +65,7 @@
       "primary_category": "cs.CL",
       "url": "https://arxiv.org/abs/2611.35185",
       "score": 18,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: The reproducible Sudanese Arabic protocol evaluates zero-shot and fine-tuned Whisper ASR systems using WER and CER (Section 3 and Table 1); the tested systems are not general-purpose spoken LLMs."
     },
     {
       "id": "2611.36091",
@@ -80,7 +80,7 @@
       "primary_category": "cs.CL",
       "url": "https://arxiv.org/abs/2611.36091",
       "score": 18,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: TAPD is a TTS-guided policy-distillation method for speech language models (Section 3). Experiments reuse the existing UltraVoice test sets and evaluation protocol (Section 4.1); it does not introduce a new benchmark."
     },
     {
       "id": "2611.36734",
@@ -94,7 +94,7 @@
       "primary_category": "cs.SD",
       "url": "https://arxiv.org/abs/2611.36734",
       "score": 18,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: Crossfeed is a self-improvement and model-merging method for unified audio models (Section 3). Understanding, judging and generation are evaluated on existing benchmarks (Section 4.2 and Appendix A); it does not introduce a new benchmark."
     },
     {
       "id": "2611.36921",
@@ -112,7 +112,7 @@
       "primary_category": "cs.SD",
       "url": "https://arxiv.org/abs/2611.36921",
       "score": 18,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: WaveRVQ introduces a waveform-domain quantization method for audio codecs, evaluated on existing LRAC Challenge 2025 data and downstream speech synthesis (Sections III–VI); it does not introduce a new benchmark for general-purpose spoken LLMs."
     },
     {
       "id": "2611.34920",
