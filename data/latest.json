@@ -1,9 +1,119 @@
 {
-  "fetched_at": "2026-11-29T22:32:15Z",
+  "fetched_at": "2026-11-30T22:30:59Z",
   "window_days": 10,
-  "scanned": 82,
-  "flagged_today": 0,
+  "scanned": 102,
+  "flagged_today": 7,
   "candidates": [
+    {
+      "id": "2611.36824",
+      "title": "HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing",
+      "abstract": "Human-centered content production needs to reuse recognizable characters and voices while changing dialogue, actions, and scenes. This requires models to selectively control appearance, performance, and speech, bind changes to the intended actors, and preserve specified source content. Existing benchmarks do not comprehensively assess human controllability across reference-conditioned generation and source-video editing, particularly attribute transfer, actor binding, and source preservation. We introduce HumanCtrl-Bench, covering eight generation and editing families with 606 cases: 298 single-subject and 308 multi-subject instances with explicit reference roles, dialogue assignments, and editing scopes. We evaluate 3,030 outputs from five models through task-condition measurements, multimodal large language model (MLLM) evaluations, and quality estimators. Wan 3.0 ranks first by overall mean rank in both task-condition measurements and MiMo-based MLLM assessment on their respective comparable subsets. Kling 4.0 leads several visual quality and audio production quality estimators.",
+      "published": "2026-11-27T02:54:09Z",
+      "authors": [
+        "Xiyang Li",
+        "Tengjie Li",
+        "Tao Liu",
+        "Rong Qin",
+        "Ke Lin",
+        "Youzheng Wu",
+        "Xiaodong He"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.36824",
+      "score": 36,
+      "status": "new — under review"
+    },
+    {
+      "id": "2611.36676",
+      "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+      "abstract": "Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that models are explicitly trained for and tested on, such as mathematics and programming in Python and other widely used languages. On less explored tasks, such as rare programming languages, niche formats, and problems rarely seen in benchmarks, general-purpose LLMs are noticeably weaker. Weight-space programming (WSP) suggests a different route: an LLM reads and writes a neural network's weights directly, leveraging only forward passes, to achieve a desired behaviour. We introduce OpenWSP, a benchmark of 152 tasks that measures how well LLMs program weights (with an upcoming evaluation-only version of 500 tasks that will be kept private to prevent benchmaxing). In each task, an agent gets the weights of a small open language model (360M-1.7B parameters) in a Python kernel and, without gradients, must work out how the model was trained or modified, change a specific behaviour, or make it better at a skill scored on hidden held-out prompts. We evaluate ten frontier and open LLMs as WSP agents, one of them with and without thinking. On a 0-100 improvement index, the best agent tested, GPT-6.1 Sol, scores 51.0, and the best open-weights agent, Qwen3.8-27B, scores 7.5. Skill tasks are the hardest family for most agents. Still, on some tasks WSP manages to substantially improve the small models: when teaching a model new facts, six of the eleven agents close more than half of the gap between the unedited model and a perfect score, and when teaching answer set programming, a language rarely seen in training, two agents close more than 90% of it. As future work, we propose extending the benchmark to other architectures and modalities, from world models and vision-language-action models to audio and image flow-matching models.",
+      "published": "2026-11-26T21:59:49Z",
+      "authors": [
+        "Pedro Moreira",
+        "Leonida Lumburovska"
+      ],
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.36676",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2611.37088",
+      "title": "Babelfish: Balancing Quality and Latency in SimulST",
+      "abstract": "Simultaneous speech translation requires deciding both when to translate and what to output from an incomplete speech input. We present Babelfish, an open end-to-end model for English-to-Chinese and Chinese-to-English simultaneous speech-to-text translation, fine-tuned from Qwen3-Omni-30B-A3B-Instruct. Our key idea is to derive streaming supervision from an offline model: Qwen3-Omni scores teacher-generated translations conditioned on progressively longer audio prefixes, and changes in these scores indicate when target content is likely to be supported by the observed speech. We use these signals to construct prefix-to-prefix (P2P) training data without external alignment tools, using pseudo-labels for both translations and emission times. At inference time, Babelfish processes speech in 320 ms chunks and either emits translation tokens or waits after each chunk, without voice activity detection or a separate read/write policy. A bounded audio window and text context enable translation of unsegmented streams of arbitrary length. Across 11 sentence-level and long-form test sets, Babelfish achieves the highest COMET scores on 10 sets and the highest CometKiwi scores on 9 among the evaluated systems, including Hy-SimulMT and four commercial simultaneous interpretation services. It outperforms Hy-SimulMT in COMET on all 11 sets, with average gains of 2.9 points for English-to-Chinese and 2.3 points for Chinese-to-English. Average LAAL is 1.74 s and 2.08 s for the two directions, respectively. Latency is lower than Hy-SimulMT on 7 sets. Babelfish also achieves lower reported latency than the commercial services, although their wall-clock measurements include network and server-side processing delays. These results demonstrate a strong translation quality-latency trade-off among the evaluated systems. We release the model weights and inference code.",
+      "published": "2026-11-27T08:46:02Z",
+      "authors": [
+        "Shiyang Deng",
+        "Nanjie Li",
+        "Haihua Xu",
+        "Wei Shi",
+        "Hao Huang"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.37088",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2611.35185",
+      "title": "What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic",
+      "abstract": "Published word error rates (WER) for dialectal Arabic speech recognition are hard to compare, because text normalisation, decoding settings and data splits often go unreported. For practitioners who choose a model for real users, this matters. We re-evaluate Whisper on Sudanese Arabic with a fully specified protocol. (1) An independent run of a public fine-tuned checkpoint reproduces its reported score (67.38 vs. 67.7 WER). (2) Arabic orthographic normalisation (alef, ya, ta marbuta and the conjunction wa) lowers cross-corpus WER by 10.8-12.7 points for models fine-tuned on the open Sudanese corpus, against 4.9-7.1 points for zero-shot models. Much of the apparent cross-corpus error is spelling convention, not recognition. (3) Zero-shot Whisper large-v3 matches the fine-tuned small model on WER, though not on CER. (4) On a new speaker-disjoint split, LoRA adaptation helps unseen speakers of the same corpus but brings no significant gain on a second Sudanese test set. (5) A widely used mirror of the corpus pairs audio with the wrong transcripts: only 85 of 3,547 rows are aligned. We release the split, the normaliser, the scoring code and an alignment checker, and we turn these findings into an evaluation checklist for low-resource dialect ASR.",
+      "published": "2026-11-25T20:18:43Z",
+      "authors": [
+        "Saifuddin Ahmed Abdelgadir Hamed"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.35185",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2611.36091",
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "abstract": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors such as flattened emotion, unstable speaking rate, and inappropriate loudness uncorrected. We propose TAPD, a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training. After each student rollout, TAPD evaluates the cumulative speech prefix at each audio-chunk boundary and assigns the tail-region teacher-forcing NLL associated with the newly appended chunk as localized feedback. This feedback is mapped to the student's audio-token policy without requiring shared tokenization, output space, or teacher logits, enabling heterogeneous acoustic distillation. Experiments on multiple paralinguistic dimensions with two TTS teachers show that TAPD consistently achieves the best student-side average instruction-following rate. It outperforms matched TTS-synthetic SFT by 5.53 and 5.06 percentage points under the two teacher settings, respectively. Score validation and ablation studies further confirm the effectiveness of TTS-derived acoustic feedback, chunk-level credit assignment, and selective distillation.",
+      "published": "2026-11-26T13:38:23Z",
+      "authors": [
+        "Tianyu Peng",
+        "Yingzhuo Deng",
+        "Jiajun Zhang"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.36091",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2611.36734",
+      "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "abstract": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The ability of unified audio models to generate both text and audio raises a natural question: can these models generate their own training data and use it to improve themselves? We introduce Crossfeed, a post-training framework that improves the understanding, judging, and generation capabilities of a unified audio model with zero external data and no teacher models. In this framework, the model synthesizes non-speech sound and speech from self-generated captions, transcripts, and dialogue scripts. By constructing labeled data and preference pairs from its own outputs, the model trains itself to improve all three capabilities. We also find that self-merging, which retains half of each fine-tuning update, leads to more consistent improvements across model capabilities. Experiments on UNISON and Audex-2B show that Crossfeed improves performance on most benchmarks spanning understanding, judging, and generation.",
+      "published": "2026-11-26T23:47:27Z",
+      "authors": [
+        "Yu-Xiang Lin",
+        "Hung-yi Lee"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2611.36734",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2611.36921",
+      "title": "WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding",
+      "abstract": "Residual Vector Quantization (RVQ) is widely used in neural codecs to improve quantization accuracy through multi-stage residual quantization in the latent space. We propose WaveRVQ, which recursively reconstructs waveforms by computing residuals in the waveform domain rather than the latent space. At each iteration, the residual between the input and reconstructed waveforms is processed by the encoder, quantizer, and decoder, and the final waveform is obtained by summing the outputs from all iterations. By recursively reconstructing waveforms and directly optimizing the reconstruction at each iteration, WaveRVQ achieves more accurate reconstruction than conventional RVQ. Experiments show improvements in most evaluation metrics over conventional RVQ. For joint speech coding and enhancement under noisy conditions, WaveRVQ improves the mean opinion score from 3.23 to 3.51 compared with RVQ. Furthermore, it also enhances speech language model (SpeechLM)-based text-to-speech synthesis, reducing the word error rate from 15.1\\% to 10.8\\%.",
+      "published": "2026-11-27T05:33:38Z",
+      "authors": [
+        "Jin Sakuma",
+        "Takashi Maekaku",
+        "Keita Goto",
+        "Jinchuan Tian",
+        "Yusuke Shinohara",
+        "Shinji Watanabe"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2611.36921",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2611.34920",
       "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
@@ -908,126 +1018,6 @@
       "url": "https://arxiv.org/abs/2611.11573",
       "score": 30,
       "status": "reviewed — added: Beyond the Transcript: Recording-Gain Evaluation (beyond-transcript-recording-gain); introduces an evaluation framework or benchmark for general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.10245",
-      "title": "From Weapons to Events: Evaluating Evidential Support in Multimodal AI for Policing",
-      "abstract": "Computer vision (CV) for policing has centred on recognising objects such as seized weapons, while body-worn video (BWV) is still reviewed by people, with existing AI tools using only its audio. Multimodal video AI could make BWV review faster and cheaper. At the object level, we present the KnifeHunter dataset, developed with UK law enforcement, with over 25,000 images of 543 knife classes and a protocol reflecting investigative conditions, and KHNet, a retrieval architecture fusing local and global features, which with about 125,000 distractor images attains 85.7% and 63.4% mean Average Precision (mAP) on the medium and hard protocols. At the event level, we present an evaluation protocol for video understanding pipelines, which describe a video as events and a transcript, that scores transcription, speaker attribution, event detection, temporal localisation and unsupported events. Whether each event is supported by the recording is labelled by a judge validated against blinded human labels. We apply it to complete pipelines, three 2026 omni-modal models and our hybrid NarrativeBridge-PAL-GPT-5 pipeline, on UKBWV-27, a pilot stress-test set of 27 publicly released UK BWV recordings (118 minutes). On this set the hybrid pipeline leads on five of six measures, yet it leaves 13.6% of predicted events unsupported and misattributes 27.7% of utterances, and every pipeline degrades on recordings from edited releases, long recordings and noisy audio. We propose readiness levels separating assistive tasks from those requiring verification of every output.",
-      "published": "2026-11-06T21:31:51Z",
-      "authors": [
-        "Armin Mustafa",
-        "Syed Sameed Husain"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.10245",
-      "score": 27,
-      "status": "reviewed — added: UKBWV-27 Event-Support Evaluation (ukbwv-27); introduces an evaluation framework or benchmark for general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.10693",
-      "title": "Machine Hearing: Can Audio LLMs Generalize Beyond Human Auditory Perception?",
-      "abstract": "Multimodal LLMs have made remarkable progress in perceiving the physical world, while their perceptual scope remains largely human-centric, focusing on what humans can directly see or hear. This progress raises the prospect of perception beyond human limits, such as extending hearing to sounds that are inaudible to humans. More broadly, the physical world is full of waves, vibrations, and oscillations, only a small fraction of which are directly audible to humans. This invites the extension of multimodal LLMs toward a broader form of machine hearing, which remains largely underexplored. To investigate this direction, we introduce the Machine Hearing Benchmark (MHB), comprising 6,128 instances across 13 tasks and seven domains. MHB spans highly heterogeneous input regimes, with sampling rates from approximately $10^{-5}$ to $10^6$ Hz, sequence lengths from $10^1$ to $10^6$ samples, and both single- and multi-channel inputs. Evaluations of current open-source and proprietary Audio LLMs (ALLMs) reveal limited zero-shot transfer to machine hearing. Supervised adaptation on machine-hearing data alone does not close this gap, suggesting that the challenge extends beyond data exposure to a systematic mismatch between existing audio front ends and machine-hearing inputs. To address this mismatch, we introduce MachEar, a lightweight encoder extension that complements the pretrained Audio LLM for machine-hearing inputs. The results show that MachEar equips a pretrained Audio LLM with stronger machine-hearing capabilities while largely preserving its existing audio understanding performance.",
-      "published": "2026-11-07T12:23:08Z",
-      "authors": [
-        "Liwei Liu",
-        "Jun Tao",
-        "Xingyuan Li",
-        "Xuenan Xu",
-        "Chen Zhang",
-        "Junyi Wang",
-        "Boya Zhang",
-        "Xiaoyu Yang"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.10693",
-      "score": 21,
-      "status": "reviewed — added: Machine Hearing Benchmark (machine-hearing-benchmark); introduces an evaluation framework or benchmark for general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.11125",
-      "title": "LongCap: Hour-Scale Timestamped Audio Captioning via Chunk-wise Processing",
-      "abstract": "Describing hours of audio requires accurate event timing and sustained descriptive detail throughout the recording. We present LongCap, a framework for timestamped audio captioning (TAC), with the human-annotated LongCapBench and three diarization-inspired metrics: Timeline Error Rate (TER), Granularity Error Rate (GER), and Caption Similarity (tcpCapSim). LongCap interleaves audio chunks with structured event captions, using relative timestamps and retained context to support length extrapolation within a 1M-token inference context window. Event-level reannotation restores caption detail, while systematic studies examine model scaling, dependency supervision, and self-distillation. LongCap-Diar achieves strong benchmark results and extrapolates to 16 hours of concatenated audio despite training on recordings no longer than 40 minutes. Our TAC models are competitive with Qwen3.5-Omni-Plus on short clips, outperform evaluated baselines in caption similarity and timeline accuracy in segment-level comparisons on LongCapBench-TAC-Long, and caption full recordings approaching two hours. On LongCapBench-TAC, 9B and 35B-A3B offer favorable size-performance tradeoffs, while 122B-A10B substantially improves event-dependency recovery. These findings support long-horizon general audio understanding and provide a foundation for always-on voice agents.",
-      "published": "2026-11-08T04:23:37Z",
-      "authors": [
-        "Jinchuan Tian",
-        "Sen Chen",
-        "Wenbin Huang",
-        "Chao Weng",
-        "Zhengwei Huang",
-        "Jiatong Shi",
-        "Yichen Lu",
-        "Haoran Wang"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.11125",
-      "score": 21,
-      "status": "reviewed — added: LongCapBench (longcapbench); introduces an evaluation framework or benchmark for general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.11137",
-      "title": "GlobalTap: Globally Diverse Beat Tracking Benchmark via Crowdsourced Tapping",
-      "abstract": "Existing beat-tracking benchmarks draw from a narrow range of musical cultures, predominantly Western, and are difficult to scale due to reliance on expert annotation. We address both limits with GlobalTap, a benchmark of 200 popular-music excerpts spanning 59 countries, annotated by 746 participants recruited across ten countries. The benchmark is created using a scalable online tapping pipeline that records taps via audio for high temporal precision, aggregates pooled tap times into consensus beat annotations, and computes intrinsic quality measures that flag perceptually difficult excerpts without requiring a reference. In a separate study on a different 240-excerpt validation set, tapped by an additional 733 participants, an independent group of 130 listeners rated how well the resulting beat tracks lined up with the music, and we detected no overall difference between our annotations and existing reference annotations. Crowd-derived annotations occasionally diverged from the references in phase and metrical interpretation, yet listeners did not consistently prefer the reference versions, suggesting that crowd-derived and existing reference annotations can reflect different perceptual or structural interpretations. The disagreements were often systematic rather than random, and metrical-level choices differed across the ten recruitment countries. We release GlobalTap together with open-source pipeline code as a listener-derived resource for evaluating beat-tracking systems on culturally diverse music.",
-      "published": "2026-11-08T05:07:02Z",
-      "authors": [
-        "William T. Botticelli-Wells",
-        "Manuel Anglada-Tort",
-        "Elif Celen",
-        "Rena Far",
-        "Harin Lee",
-        "Peter M. C. Harrison",
-        "Nori Jacoby"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.11137",
-      "score": 21,
-      "status": "reviewed — out of scope: introduces crowdsourced beat-track annotations and validates beat alignment with listeners; the evaluated task is specialized musical beat tracking, not general-purpose spoken LLMs (Methods and Results)."
-    },
-    {
-      "id": "2611.08797",
-      "title": "MotionBench-XAI: Benchmarking What Shapes Shapley Explanations in Spatiotemporal Machine Learning",
-      "abstract": "Predicting outcomes from spatiotemporal data, such as assessing Parkinson's severity from human motion, often requires explainability in addition to accuracy. Practitioners need to know what drove the prediction, whether it be spatial (a body joint), temporal (a specific window), or both. Shapley values are attributions computed by treating input features as players in a cooperative game and measuring how the model output changes as coalitions of players are removed. Computing them involves choosing what counts as players, how absent players are imputed, and how the game is evaluated. How these choices affect explanation quality is poorly understood for spatiotemporal data, and real data carries no ground-truth attributions to check against. We present MotionBench-XAI, a benchmark built on i) five synthetic spatiotemporal datasets with exact ground-truth Shapley values, ii) three real datasets across clinical gait, electrocardiogram, and audio, iii) ten attribution methods across three player sets, and iv) three trained architectures. We show that grouping features into players, across time, space, or both, matters more than the choice of imputer. Generative imputers improve explanations only when their conditional models are accurate. On real data, the standard proxy metrics select contradictory best methods. We distill these findings into practical insights and provide an open-source pipeline.",
-      "published": "2026-11-05T23:41:21Z",
-      "authors": [
-        "Mathilde Papillon",
-        "Louisa Cornelis",
-        "Nina Miolane"
-      ],
-      "primary_category": "cs.LG",
-      "url": "https://arxiv.org/abs/2611.08797",
-      "score": 36,
-      "status": "reviewed — out of scope: evaluates Shapley explanations for specialized spatiotemporal classifiers, including an environmental-audio classifier, rather than general-purpose spoken LLMs (Sections 4.1-4.2 and 5)."
-    },
-    {
-      "id": "2611.09122",
-      "title": "Improving Large Audio-Language Model Embedding Baselines for Instruction-Aware Speech Retrieval",
-      "abstract": "Speech retrieval finds relevant spoken documents given a spoken query. The spoken query alone may not reveal the retrieval goal, such as finding an answer or matching speaker identity. Instruction-aware speech retrieval expresses this goal through a natural-language text instruction. Large audio-language models (LALMs) effectively process speech and text, and our analysis shows that different retrieval requirements favor hidden states from different audio-encoder layers. We introduce IRIS-Embed, which adapts LALMs into embedding models through contrastive training and instruction-aware audio layer weighting. We construct about 900K training samples from real data and synthetic data, with instructions expressing requirements for one or more speech attributes. On INSPIRE, an instruction-aware speech retrieval benchmark, IRIS-Embed consistently outperforms the corresponding LALM baselines. The best model achieves 62.92% macro-average Recall@50, surpassing the strongest baseline at 45.15%. Controlled comparisons demonstrate instruction awareness and the benefits of audio layer weighting. On MAEB, a massive audio embedding benchmark, macro-average gains of 9.4-19.8 points over the corresponding baselines show generalization beyond speech retrieval.",
-      "published": "2026-11-06T08:00:19Z",
-      "authors": [
-        "Chen-An Li",
-        "Cheng-Han Chiang",
-        "Hung-yi Lee"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.09122",
-      "score": 33,
-      "status": "reviewed — out of scope: introduces the IRIS-Embed retrieval method and training data, evaluated on the existing INSPIRE and MAEB benchmarks; it does not introduce a new benchmark (Sections 3-5 and 6.5)."
-    },
-    {
-      "id": "2611.07420",
-      "title": "Adaptive and High-Fidelity Matching Algorithm for Retrieval-Based Accent Conversion",
-      "abstract": "Accent conversion (AC) aims to transform accent-related acoustic characteristics of the source speech to a target accent while preserving linguistic content and speaker identity. Unlike conventional generative AC models, the retrieval-based ones, which employ k-nearest neighbors (kNN) to directly retrieve acoustic features from target-accent speech and so do not need source-accent speech during training, are more effective. However, existing retrieval-based AC frameworks face three issues: limited intelligibility due to incomplete phoneme coverage from sequential matching pool construction, limited adaptability to source speech variations, and low spectral continuity from coarse-grained style modulation. To address these limitations, we propose Anisotropy-Aware Adaptive k-Nearest Neighbor Accent Conversion (AA-kNN-AC), an enhanced retrieval-based AC model. First, we design a phoneme coverage-based matching pool construction strategy, employing greedy selection with diversity-aware scoring to achieve balanced and near-complete phonetic representation under limited target accent data. Second, we propose an anisotropy-aware adaptive kNN retrieval mechanism that dynamically determines the neighborhood size according to the singular value decomposition (SVD)-based anisotropy analysis, enhancing adaptability to source speech variations. Third, we present a progressive Adaptive Instance Normalization (AdaIN)-based fine-grained decoder by integrating temporal up-sampling within AdaIN blocks, enhancing spectral continuity of the converted speech. Experimental results on the L2-ARCTIC and VCTK datasets demonstrate that the proposed method outperforms existing retrieval-based and generative baselines in both objective and subjective evaluations, achieving high intelligibility, speaker similarity, and naturalness. Demo page is available at https://aa-knn-ac.github.io/demo/.",
-      "published": "2026-11-05T04:16:24Z",
-      "authors": [
-        "Xinran Wang",
-        "Ning Chen",
-        "Yixin Luo",
-        "Hongqing Zhu",
-        "Li Tian"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.07420",
-      "score": 21,
-      "status": "reviewed — out of scope: Proposes an adaptive retrieval-based accent-conversion model and evaluates it on existing L2-ARCTIC and VCTK datasets; it neither introduces a new benchmark nor evaluates general spoken LLMs."
     }
   ],
   "warnings": []
