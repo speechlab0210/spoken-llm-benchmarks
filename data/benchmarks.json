@@ -13544,6 +13544,224 @@
       "code": "https://github.com/AIRIS-bench/AIRIS",
       "summary": "Evaluates social decisions as evidence arrives in first-person video: noticing a cue, inferring intent, deciding whether and how to respond, and judging the exchange. Queries expose only observations available at their timestamp; insufficient evidence is the correct intent answer before an annotated decidability point. Native audio-capable models are evaluated alongside models receiving aligned speech transcripts.",
       "note": "The 52 imported cells are v1 Table 2 results for four exact omni-modal records: Qwen2.5-Omni-7B, Qwen3-Omni-30B-A3B-Instruct, OmniVinci and Phi-4-Multimodal-Instruct. These use raw audio with causal visual input; frame-plus-ASR standard-VLM results are not mixed into the same condition. Qwen2.5-Omni-3B is a distinct unmapped variant. Table 2 contains 37 representative systems from a 45-model pool; this entry imports the selected native-audio rows, not the complete leaderboard. All scores retain 0–1 units. Overall equally averages four question-micro stage scores; single-choice, yes/no and box selection use exact match, multi-choice uses set F1, and invalid answers score zero. Intent Anticipation Score combines stable correctness after intent becomes decidable with a penalty for premature commitment; it is neither latency nor ordinary accuracy. Reaction joint exact match requires all applicable action-chain decisions to agree. This is closed-set evaluation on recorded observation prefixes, not live embodied execution, open-ended dialogue or demonstrated full-duplex interaction. Eleven trained annotators reviewed model-assisted labels and questions. The public repository supplies annotations, source references and reconstruction/scoring code, but not videos, audio or extracted frames; changing source availability and transcodes prevent guaranteed byte-identical reconstruction. Public gold answers make this a reproducible evaluation resource rather than a hidden-answer challenge. The paper prints Tencent Robotics X Lab for all 11 authors but no city or country; geographic attribution remains excluded from counts until the absent location can be represented without inheriting a headquarters location."
+    },
+    {
+      "id": "physiomniduplex-bench",
+      "name": "PhysiOmniDuplex-Bench",
+      "full_title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
+      "arxiv_id": "2611.40424",
+      "arxiv_date": "2026-11",
+      "arxiv_date_full": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40424",
+      "categories": [
+        "holistic",
+        "interactivity",
+        "voice-agent",
+        "paralinguistics"
+      ],
+      "tasks": [
+        "speaker and addressee perception",
+        "proactive service and non-intervention",
+        "full-duplex response timing",
+        "context-constrained service tasks"
+      ],
+      "size": "1,507 interaction sessions: 198 real-world, 659 collection-site and 650 model-generated",
+      "io": "causally streamed audiovisual observations and task cues → service-level spoken responses",
+      "metrics": [
+        "speaker/addressee accuracy (%)",
+        "response and cancellation rates (%)",
+        "median response latency (s)",
+        "task-specific rubric means"
+      ],
+      "summary": "Evaluates configured real-time multimodal services across perception, proactive assistance, speech timing and service tasks. Cases specify participants, permissions and observable success conditions; recordings combine robot deployments, public data, staged interactions and generated media.",
+      "note": "Five services are compared under controlled replay. A responsive closed-loop protocol is specified, but replay scores do not establish successful physical execution or real-human interaction. Client response-start events, first audio arrival and audible interruption are distinct. Content scores can condition on scorable replies; zero-denominator rates remain undefined. The contextual-constraint judge is explicitly pending verification in the paper. No result cells are imported because Appendix D identifies newer services absent from the existing roster: Qwen3.8 Omni Flash Realtime, Seed Realtime 1.3.0.0, GPT-Realtime-2.1, MOSS Live 1.0 and Gemini 3.8 Live. These must not inherit older model identities. No downloadable benchmark release was verified. PDF author affiliations are verified: AGIBOT. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "omnimembench",
+      "name": "OmniMemBench",
+      "full_title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+      "arxiv_id": "2611.41580",
+      "arxiv_date": "2026-11",
+      "arxiv_date_full": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41580",
+      "categories": [
+        "long-form",
+        "reasoning",
+        "dialogue",
+        "hallucination"
+      ],
+      "tasks": [
+        "cross-session multimodal memory",
+        "temporal and causal reasoning",
+        "knowledge updates and refusal",
+        "long-history summarization"
+      ],
+      "size": "103 characters; 6,655 QA instances across 128K, 256K, 512K and 1M tiers; higher tiers reuse questions",
+      "io": "multi-session text, images, raw audio and video → answers; caption pipelines and VL track evaluated separately",
+      "metrics": [
+        "QA score (0–1)",
+        "Clue Coverage",
+        "Entry Relevance"
+      ],
+      "code": "https://github.com/jshmshijh/OmniMemBench",
+      "data": "https://huggingface.co/datasets/jshmsjh/OmniMemBench",
+      "summary": "Tests memory over interleaved media and dialogue while separating retrieval quality from answer quality. Distractor sessions lengthen histories without changing target evidence. Construction filters textual shortcuts, and semantic clue coverage and entry relevance support comparisons across memory representations.",
+      "note": "Imported 36 cells from v1 Table 4: four native-media full-context models on the 57-character, 1,453-QA Omni subset at 128K. The main pipeline table instead uses 103 characters and 2,719 QAs, so its values are not interchangeable. GLM-5.2 assigns 0/0.5/1 to seven task types and nugget coverage to summarization; overall averages valid questions. Missing answers and invalid judgments are excluded. The VL track replaces audio with captions and changes reference answers. Higher-tier QA totals count repeated targets under different distractor contexts, not independent questions. Human validation covers 650 answer items and separate retrieval annotations. Public code and a dataset card were checked; full media reconstruction was not run. PDF author affiliations are verified: Tsinghua University, Alibaba Group, Nanjing University, Peng Cheng Laboratory, University of Chinese Academy of Sciences. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "proactiveaudiobench",
+      "name": "ProactiveAudioBench",
+      "full_title": "ProactiveAudioBench: Evaluating Condition-Driven Responses in Audio Streams",
+      "arxiv_id": "2611.41621",
+      "arxiv_date": "2026-11",
+      "arxiv_date_full": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41621",
+      "categories": [
+        "interactivity",
+        "instruction-following",
+        "auditory-perception"
+      ],
+      "tasks": [
+        "first-occurrence detection",
+        "every-occurrence tracking",
+        "Nth-occurrence counting",
+        "reference-audio matching and silence"
+      ],
+      "size": "1,999 requests across 22 subtasks; 1,024 positive and 975 negative; 1,583 distinct recordings, about 26.1 hours",
+      "io": "listening instruction plus causal sound/speech/music stream and optional reference audio → timed notifications or silence",
+      "metrics": [
+        "joint recall (%)",
+        "joint precision (%)",
+        "joint event F1 (%)",
+        "negative-request false alarm rate (%)"
+      ],
+      "summary": "Tests whether an audio assistant follows a requested notification rule while continuously listening. A valid notification must arrive within the timing window and satisfy content requirements; negative requests test whether the model stays silent.",
+      "note": "Imported 28 overall cells from v1 Table 13 for seven precisely matched model-interface configurations. Simulated streaming uses one-second checkpoints and a plus/minus-one-checkpoint tolerance; native streaming uses minus-one/plus-three seconds of audio progress. Their observation endpoints differ, so panels are separate. Recall averages positive requests, precision and F1 pool notification counts within task-domain cells, and final scores average domains then tasks. F1 is not reconstructed from the displayed aggregate precision and recall. FAR counts negative requests with any emitted reply. Three-task interfaces without Matching are excluded from these four-task means. The content judge is gpt-5.6-luna, with 100-response human validation. No independently downloadable release was verified. PDF author affiliations are verified: Tsinghua University, Alibaba Group, Shanghai Jiao Tong University, Nankai University, Zhejiang University, The Hong Kong Polytechnic University, Johns Hopkins University. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "evibench",
+      "name": "EviBench",
+      "full_title": "EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence",
+      "arxiv_id": "2611.39498",
+      "arxiv_date": "2026-11",
+      "arxiv_date_full": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39498",
+      "categories": [
+        "hallucination",
+        "reasoning",
+        "domain"
+      ],
+      "tasks": [
+        "product question answering",
+        "evidence-state and source attribution",
+        "conflict detection",
+        "appropriate abstention"
+      ],
+      "size": "3,182 Chinese product-QA examples across five tasks and five evidence conditions",
+      "io": "product text/images, livestream frames, supplied audio and separate ASR evidence → seven-field structured answer",
+      "metrics": [
+        "option/state accuracy (%)",
+        "source/conflict F1 (%)",
+        "structured hallucination rate (%)",
+        "correct abstention and over-refusal rates (%)"
+      ],
+      "summary": "Tests product understanding when evidence is missing, contradictory or sufficient only in another modality. Models must select an answer, assess evidence state, identify supporting sources and abstain when the supplied evidence cannot resolve the question.",
+      "note": "Imported 21 prompt-only cells from v1 Table 1 for Qwen2.5-Omni-7B, Gemini 3.1 Pro and Gemini 3 Flash. Audio-capable systems receive supplied audio; ASR text is a separate source. Per-example caps are four images, eight frames and 256 generated tokens. Qwen3 Instruct/Thinking is unspecified, so its row is deferred. Post-trained EI-GRPO/SFT variants are not assigned to base-model rows. Conflict F1 measures binary conflict detection, not source-pair localization. HR counts structured violations only among schema-valid predictions; an incorrect option or irrelevant available citation need not count as hallucination. Correct abstention uses 668 refusal-required cases, while over-refusal uses 2,514 answerable cases. All imported values preserve percentage units. Public data and exact run manifests were not independently obtained. PDF author affiliations are verified: Kuaishou Technology. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "multi-audio-positional-sensitivity",
+      "name": "Multi-audio positional sensitivity",
+      "full_title": "Where You Put It Matters: Characterizing Positional Sensitivity in Large Audio Language Models",
+      "arxiv_id": "2611.41267",
+      "arxiv_date": "2026-11",
+      "arxiv_date_full": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41267",
+      "aka": [
+        "Where You Put It Matters"
+      ],
+      "categories": [
+        "long-form",
+        "robustness",
+        "reasoning"
+      ],
+      "tasks": [
+        "audio comparison under balanced input permutations",
+        "position-sensitive accuracy and answer consistency",
+        "candidate-count scaling"
+      ],
+      "size": "500 questions from ten MUGEN tasks, five recordings and five balanced permutations per question; separate 5–32-recording follow-ups",
+      "io": "instruction plus separately identified audio recordings in permuted order → target recording identifier",
+      "metrics": [
+        "position-balanced accuracy (%)",
+        "position gap (percentage points)",
+        "permutation consistency (0–1)"
+      ],
+      "summary": "A diagnostic evaluation framework that keeps each question, its candidate recordings and the correct output identifier fixed while changing input order. It adapts MUGEN tasks to distinguish position sensitivity from answer-token identity effects.",
+      "note": "This is a new controlled protocol over existing MUGEN audio, not a separately collected corpus or the original MUGEN leaderboard. Imported nine Table 1 cells for three existing model records. Neutral identifiers move with recordings across randomized Latin-square permutations. Position gap is maximum minus minimum accuracy in percentage points; consistency is pairwise agreement of predicted recording identities, with invalid predictions contributing zero. Neighbors and prefix duration still vary, so the design does not isolate a single causal position mechanism. Follow-up anchor averages and larger candidate sets are separate conditions. API defaults other than temperature 0 and the 2,048-token limit may vary; no executable release was verified. PDF author affiliations are verified: Nankai University, Alibaba Group. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "egosos",
+      "name": "EgoSOS",
+      "full_title": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
+      "arxiv_id": "2612.01461",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01461",
+      "categories": [
+        "auditory-perception",
+        "reasoning",
+        "interactivity"
+      ],
+      "tasks": [
+        "off-screen source perception",
+        "sound-state change tracking",
+        "reactive intervention decisions",
+        "self-initiated and requested alerts"
+      ],
+      "size": "2,249 human-verified questions from 380 Ego4D and EPIC-KITCHENS clips",
+      "io": "egocentric audiovisual prefix → four-way reactive answer or proactive speak/silent decision",
+      "metrics": [
+        "reactive accuracy (%)",
+        "balanced speak/silent accuracy (%)",
+        "SPEAK precision (%)"
+      ],
+      "summary": "Links off-screen sounds to previously seen sources and tests whether a change warrants an alert. Perception and decision questions use the same sources, allowing oracle source-state information to diagnose which stage causes an error.",
+      "note": "Imported 96 v1 Table 2 cells for seven exact model records. Two OmniVinci precision cells are undefined because it never predicts SPEAK; they are not zeros. Reactive accuracy, reactive three-task means and proactive balanced accuracy have different denominators. Main proactive scores use fixed query times over recorded prefixes, not a continuous deployed assistant retaining earlier alerts. Oracle-information and training-free intervention results are separate. Gemini 3.1 Pro proposed some annotation moments; the paper reports a check on annotator-added moments. The project page was reachable on 2026-12-03 and still says the benchmark is coming soon; no dataset release is claimed. PDF author affiliations are verified: Meta, KAIST, Pohang University of Science and Technology. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "betrac",
+      "name": "BeTraC",
+      "full_title": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
+      "arxiv_id": "2611.39970",
+      "arxiv_date": "2026-11",
+      "arxiv_date_full": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39970",
+      "aka": [
+        "Beyond Transcription Challenge"
+      ],
+      "categories": [
+        "long-form",
+        "domain",
+        "hallucination"
+      ],
+      "tasks": [
+        "direct clinical audio summarization",
+        "structured SOAP note generation",
+        "out-of-distribution clinical note evaluation"
+      ],
+      "size": "7,200 train and 400 development conversations; 600 synthetic ID test and 275 human-acted OOD conversations",
+      "io": "full doctor–patient conversation audio → Subjective, Objective, Assessment and Plan note, without an intermediate transcript",
+      "metrics": [
+        "Open Medical Concept F1 (0–1)",
+        "ROUGE-2/3/L F1 (0–1)",
+        "paper judge ratings",
+        "per-claim hallucination rate (%)"
+      ],
+      "code": "https://github.com/betrac/betrac-2026-baseline",
+      "data": "https://huggingface.co/datasets/BeTraC/betrac-2026",
+      "leaderboard": "https://betrac.github.io/#leaderboard",
+      "summary": "A challenge for direct long-audio clinical documentation with open-weight models. Lightweight systems use one end-to-end invocation under a 6B total-parameter budget; Heavyweight systems may use non-transcribing tools and multiple models under 36B.",
+      "note": "Imported 72 v1 Table II cells for three zero-shot Qwen baselines, keeping Instruct and Thinking distinct. ID uses 600 Synth-DoPaCo test conversations; OOD uses 272 OSCE plus three human-acted conversations. Official ranking uses macro Open Medical Concept F1; OOD and LLM judging are post-competition analyses. Judge ratings are retained as printed, without an inferred normalization; hallucination is a per-claim percentage. Reference notes are model-generated and the judge consumes transcripts, although evaluated systems may not pass transcripts between components. These scores do not establish clinical safety. Competition-finetuned team systems are not base-model results. The official baseline repository documents corrected audio-truncation bugs; the imported values are the paper’s current v1 table, not historical validation scores. Public training data and code were checked, but withheld labels and private recordings were not downloaded. PDF author affiliations are verified: The Ohio State University, Carnegie Mellon University, Nationwide Children’s Hospital, Johns Hopkins University, Karlsruhe Institute of Technology, Solventum. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
     }
   ]
 }

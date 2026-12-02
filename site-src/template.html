@@ -998,6 +998,8 @@ function benchCard(b){
     var st = !AF ? 'not_attributed' : (AF.status==='no_affiliation_text' || !(AF.institutions||[]).length) ? 'no_affiliation' : (!AF.publishable ? 'pending' : (AF.status==='partial' ? 'partial' : 'attributed'));
     var STATE_TXT = { not_attributed:'not yet attributed (new entry — affiliations are added in the next pass)',
       no_affiliation:'no affiliation printed on the paper', pending:'extracted, but the independent second read did not confirm it — not counted' };
+    if(st==='pending' && AF.verified==='confirmed' && AF.countries_complete===false)
+      STATE_TXT.pending='Printed affiliations confirmed; country information incomplete — excluded from geographic counts';
     if(st==='not_attributed' || st==='no_affiliation' || st==='pending'){
       rows.push(['Institutions', '<span class="mono" style="font-size:.78rem;color:var(--ink-3)">'+STATE_TXT[st]+'</span>']); return; }
     rows.push(['Institutions', AF.institutions.map(function(a){

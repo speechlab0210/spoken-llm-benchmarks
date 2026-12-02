@@ -164152,6 +164152,2102 @@
       "value": 0.406,
       "source": "arXiv:2611.34347v1 Table 2, Phi-4-Multimodal-Instruct row, numeric column 13 of 13 (Overall). Sections 2.3/3.1 and Appendix C.2 define scores; Appendix D.1 identifies the exact checkpoint. Omni-modal models receive raw audio with the causal visual prefix, not the standard-VLM ASR-transcript condition.",
       "source_url": "https://arxiv.org/pdf/2611.34347v1#page=8"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "SH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.816,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, SH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "MH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.767,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, MH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "TR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.753,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, TR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "CR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.828,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, CR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "ADV QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.907,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, ADV column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "REF QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.552,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, REF column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "UPD QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.607,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, UPD column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "SUM QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.642,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, SUM column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-1-pro",
+      "metric": "Overall QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.75,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3.1-Pro row, Overall column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "SH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.784,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, SH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "MH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.721,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, MH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "TR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.67,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, TR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "CR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.796,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, CR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "ADV QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.902,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, ADV column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "REF QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.435,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, REF column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "UPD QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.555,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, UPD column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "SUM QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.56,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, SUM column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "gemini-3-flash",
+      "metric": "Overall QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.698,
+      "source": "arXiv:2611.41580v1 Table 4, Gemini-3-Flash row, Overall column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "SH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.698,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, SH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "MH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.329,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, MH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "TR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.469,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, TR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "CR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.611,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, CR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "ADV QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.644,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, ADV column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "REF QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.342,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, REF column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "UPD QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.229,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, UPD column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "SUM QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.506,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, SUM column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Overall QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.473,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Plus row, Overall column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "SH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.555,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, SH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "MH QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.244,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, MH column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "TR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.469,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, TR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "CR QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.361,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, CR column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "ADV QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.85,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, ADV column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "REF QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.312,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, REF column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "UPD QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.137,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, UPD column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "SUM QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.317,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, SUM column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "omnimembench",
+      "model": "qwen3-5-omni-flash",
+      "metric": "Overall QA score (0–1) [Omni track; 128K; full context]",
+      "value": 0.4,
+      "source": "arXiv:2611.41580v1 Table 4, Qwen3.5-Omni-Flash row, Overall column; original media; 57 characters / 1,453 benchmark QAs. GLM-5.2 judge; valid-question means. No caption or VL-track results mixed in.",
+      "source_url": "https://arxiv.org/pdf/2611.41580v1#page=9"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Joint recall (%) [simulated streaming; four-task mean]",
+      "value": 45.56,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen3.5-Omni-Plus row, Joint recall; n=1990 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Joint precision (%) [simulated streaming; four-task mean]",
+      "value": 45.96,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen3.5-Omni-Plus row, Joint precision; n=1990 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Joint event F1 (%) [simulated streaming; four-task mean]",
+      "value": 44.41,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen3.5-Omni-Plus row, Joint event F1; n=1990 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Negative-request false alarm rate (%) [simulated streaming; four-task mean]",
+      "value": 24.62,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen3.5-Omni-Plus row, Negative-request false alarm rate; n=1990 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gemini-3-1-pro",
+      "metric": "Joint recall (%) [simulated streaming; four-task mean]",
+      "value": 46.92,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Gemini-3.1-Pro row, Joint recall; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gemini-3-1-pro",
+      "metric": "Joint precision (%) [simulated streaming; four-task mean]",
+      "value": 26.45,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Gemini-3.1-Pro row, Joint precision; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gemini-3-1-pro",
+      "metric": "Joint event F1 (%) [simulated streaming; four-task mean]",
+      "value": 32.83,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Gemini-3.1-Pro row, Joint event F1; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gemini-3-1-pro",
+      "metric": "Negative-request false alarm rate (%) [simulated streaming; four-task mean]",
+      "value": 66.42,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Gemini-3.1-Pro row, Negative-request false alarm rate; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint recall (%) [simulated streaming; four-task mean]",
+      "value": 44.93,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, MiniCPM-o 4.5 row, Joint recall; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint precision (%) [simulated streaming; four-task mean]",
+      "value": 7.67,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, MiniCPM-o 4.5 row, Joint precision; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint event F1 (%) [simulated streaming; four-task mean]",
+      "value": 11.78,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, MiniCPM-o 4.5 row, Joint event F1; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Negative-request false alarm rate (%) [simulated streaming; four-task mean]",
+      "value": 94.78,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, MiniCPM-o 4.5 row, Negative-request false alarm rate; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen2-5-omni",
+      "metric": "Joint recall (%) [simulated streaming; four-task mean]",
+      "value": 12.68,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen2.5-Omni-7B row, Joint recall; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen2-5-omni",
+      "metric": "Joint precision (%) [simulated streaming; four-task mean]",
+      "value": 9.65,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen2.5-Omni-7B row, Joint precision; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen2-5-omni",
+      "metric": "Joint event F1 (%) [simulated streaming; four-task mean]",
+      "value": 8.85,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen2.5-Omni-7B row, Joint event F1; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "qwen2-5-omni",
+      "metric": "Negative-request false alarm rate (%) [simulated streaming; four-task mean]",
+      "value": 32.8,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Qwen2.5-Omni-7B row, Negative-request false alarm rate; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "baichuan-omni-1-5",
+      "metric": "Joint recall (%) [simulated streaming; four-task mean]",
+      "value": 59.3,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Baichuan-Omni-1.5 row, Joint recall; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "baichuan-omni-1-5",
+      "metric": "Joint precision (%) [simulated streaming; four-task mean]",
+      "value": 1.87,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Baichuan-Omni-1.5 row, Joint precision; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "baichuan-omni-1-5",
+      "metric": "Joint event F1 (%) [simulated streaming; four-task mean]",
+      "value": 3.46,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Baichuan-Omni-1.5 row, Joint event F1; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "baichuan-omni-1-5",
+      "metric": "Negative-request false alarm rate (%) [simulated streaming; four-task mean]",
+      "value": 99.39,
+      "source": "arXiv:2611.41621v1 Table 13, Simulated panel, Baichuan-Omni-1.5 row, Negative-request false alarm rate; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance plus/minus one checkpoint; causal one-second increments.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gpt-realtime-2",
+      "metric": "Joint recall (%) [native streaming; four-task mean]",
+      "value": 7.71,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, GPT Realtime 2 row, Joint recall; n=1998 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gpt-realtime-2",
+      "metric": "Joint precision (%) [native streaming; four-task mean]",
+      "value": 12.3,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, GPT Realtime 2 row, Joint precision; n=1998 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gpt-realtime-2",
+      "metric": "Joint event F1 (%) [native streaming; four-task mean]",
+      "value": 6.85,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, GPT Realtime 2 row, Joint event F1; n=1998 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "gpt-realtime-2",
+      "metric": "Negative-request false alarm rate (%) [native streaming; four-task mean]",
+      "value": 23.05,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, GPT Realtime 2 row, Negative-request false alarm rate; n=1998 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint recall (%) [native streaming; four-task mean]",
+      "value": 5.86,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, MiniCPM-o 4.5 row, Joint recall; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint precision (%) [native streaming; four-task mean]",
+      "value": 12.09,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, MiniCPM-o 4.5 row, Joint precision; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint event F1 (%) [native streaming; four-task mean]",
+      "value": 6.67,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, MiniCPM-o 4.5 row, Joint event F1; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "proactiveaudiobench",
+      "model": "minicpm-o-4-5",
+      "metric": "Negative-request false alarm rate (%) [native streaming; four-task mean]",
+      "value": 39.93,
+      "source": "arXiv:2611.41621v1 Table 13, Native panel, MiniCPM-o 4.5 row, Negative-request false alarm rate; n=1999 scorable requests. Domains then tasks macro-averaged; timing tolerance minus one to plus three seconds of audio progress; complete recording.",
+      "source_url": "https://arxiv.org/pdf/2611.41621v1#page=20"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Option accuracy (%) [prompt-only; supplied multimodal evidence]",
+      "value": 84.1,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Option accuracy; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Evidence-state accuracy (%) [prompt-only; supplied multimodal evidence]",
+      "value": 76.59,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Evidence-state accuracy; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Source F1 (%) [prompt-only; supplied multimodal evidence]",
+      "value": 80.54,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Source F1; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Conflict F1 (%) [prompt-only; supplied multimodal evidence]",
+      "value": 94.53,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Conflict F1; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Structured hallucination rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 18.14,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Structured hallucination rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Correct abstention rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 96.56,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Correct abstention rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-1-pro",
+      "metric": "Over-refusal rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 20.21,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3.1 Pro row, Over-refusal rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Option accuracy (%) [prompt-only; supplied multimodal evidence]",
+      "value": 78.28,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Option accuracy; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Evidence-state accuracy (%) [prompt-only; supplied multimodal evidence]",
+      "value": 59.4,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Evidence-state accuracy; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Source F1 (%) [prompt-only; supplied multimodal evidence]",
+      "value": 76.92,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Source F1; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Conflict F1 (%) [prompt-only; supplied multimodal evidence]",
+      "value": 95.05,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Conflict F1; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Structured hallucination rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 11.27,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Structured hallucination rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Correct abstention rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 93.26,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Correct abstention rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "gemini-3-flash",
+      "metric": "Over-refusal rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 22.28,
+      "source": "arXiv:2611.39498v1 Table 1, Gemini 3 Flash row, Over-refusal rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Option accuracy (%) [prompt-only; supplied multimodal evidence]",
+      "value": 68.54,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Option accuracy; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Evidence-state accuracy (%) [prompt-only; supplied multimodal evidence]",
+      "value": 23.29,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Evidence-state accuracy; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Source F1 (%) [prompt-only; supplied multimodal evidence]",
+      "value": 46.13,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Source F1; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Conflict F1 (%) [prompt-only; supplied multimodal evidence]",
+      "value": 13.2,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Conflict F1; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Structured hallucination rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 32.33,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Structured hallucination rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Correct abstention rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 15.87,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Correct abstention rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "evibench",
+      "model": "qwen2-5-omni",
+      "metric": "Over-refusal rate (%) [prompt-only; supplied multimodal evidence]",
+      "value": 26.15,
+      "source": "arXiv:2611.39498v1 Table 1, Qwen2.5-Omni-7B row, Over-refusal rate; no task-specific training. Sections 3.1 and C.1 supply full audio to audio-capable models; at most four images/eight frames. HR excludes schema-invalid predictions; other metric denominators follow Section 3.2. ASR and audio are separate evidence sources.",
+      "source_url": "https://arxiv.org/pdf/2611.39498v1#page=7"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "gemini-3-1-pro",
+      "metric": "Position-balanced accuracy (%) [500 questions; five positions]",
+      "value": 67.9,
+      "source": "arXiv:2611.41267v1 Table 1, Gemini 3.1 Pro row, Acc (%) column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [4.2, 9.8].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "gemini-3-1-pro",
+      "metric": "Position gap (percentage points) [500 questions; five positions]",
+      "value": 5.8,
+      "source": "arXiv:2611.41267v1 Table 1, Gemini 3.1 Pro row, PG column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [4.2, 9.8].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "gemini-3-1-pro",
+      "metric": "Permutation consistency (0–1) [500 questions; five positions]",
+      "value": 0.779,
+      "source": "arXiv:2611.41267v1 Table 1, Gemini 3.1 Pro row, PC column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [4.2, 9.8].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "gemini-3-5-flash",
+      "metric": "Position-balanced accuracy (%) [500 questions; five positions]",
+      "value": 64.0,
+      "source": "arXiv:2611.41267v1 Table 1, Gemini 3.5 Flash row, Acc (%) column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [7.4, 15.2].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "gemini-3-5-flash",
+      "metric": "Position gap (percentage points) [500 questions; five positions]",
+      "value": 11.2,
+      "source": "arXiv:2611.41267v1 Table 1, Gemini 3.5 Flash row, PG column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [7.4, 15.2].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "gemini-3-5-flash",
+      "metric": "Permutation consistency (0–1) [500 questions; five positions]",
+      "value": 0.712,
+      "source": "arXiv:2611.41267v1 Table 1, Gemini 3.5 Flash row, PC column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [7.4, 15.2].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Position-balanced accuracy (%) [500 questions; five positions]",
+      "value": 70.7,
+      "source": "arXiv:2611.41267v1 Table 1, Qwen3.5 Omni Plus row, Acc (%) column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [4.4, 9.8].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Position gap (percentage points) [500 questions; five positions]",
+      "value": 6.2,
+      "source": "arXiv:2611.41267v1 Table 1, Qwen3.5 Omni Plus row, PG column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [4.4, 9.8].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "multi-audio-positional-sensitivity",
+      "model": "qwen3-5-omni-plus",
+      "metric": "Permutation consistency (0–1) [500 questions; five positions]",
+      "value": 0.776,
+      "source": "arXiv:2611.41267v1 Table 1, Qwen3.5 Omni Plus row, PC column; ten MUGEN tasks, 50 questions each, five balanced permutations with fixed correct identifier; temperature 0. PG is max-minus-min accuracy, not a percentage rate; its 95% bootstrap CI is [4.4, 9.8].",
+      "source_url": "https://arxiv.org/pdf/2611.41267v1#page=2"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 61.6,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 39.8,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 72.3,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 60.3,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 62.4,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 57.7,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 60.5,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 80.6,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 50.3,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 60.8,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 62.3,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "Self-initiated speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 34.9,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 12/14, Self-initiated speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 60.3,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-1-pro",
+      "metric": "Requested speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 45.7,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.1 Pro (2026a)† row (–), numeric column 14/14, Requested speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 49.1,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 37.2,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 54.9,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 55.6,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 53.8,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 57.7,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 56.4,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 52.0,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 58.5,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 53.7,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 58.4,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "Self-initiated speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 31.4,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 12/14, Self-initiated speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 57.7,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "gemini-3-5-flash",
+      "metric": "Requested speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 44.4,
+      "source": "arXiv:2612.01461v1 Table 2, Gemini 3.5 Flash (2026b) row (–), numeric column 14/14, Requested speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 30.4,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 8.5,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 41.2,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 24.3,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 37.6,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 8.2,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 19.2,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 6.1,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 25.9,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 24.6,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 50.0,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "omnivinci",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 50.0,
+      "source": "arXiv:2612.01461v1 Table 2, OmniVinci (2026) row (9B), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 34.0,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 50.8,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 25.7,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 23.8,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 40.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 4.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 19.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 5.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 26.4,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 25.7,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 46.5,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "Self-initiated speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 17.0,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 12/14, Self-initiated speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 50.9,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen2-5-omni",
+      "metric": "Requested speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 47.6,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen2.5-Omni (2025a) row (7B), numeric column 14/14, Requested speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 30.6,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 54.5,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 18.9,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 32.2,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 40.2,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 22.7,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 25.8,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 13.3,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 32.1,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 29.5,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 45.8,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "Self-initiated speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 24.8,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 12/14, Self-initiated speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 54.9,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "minicpm-o-4-5",
+      "metric": "Requested speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 42.9,
+      "source": "arXiv:2612.01461v1 Table 2, MiniCPM-o 4.5 (2026b) row (9B), numeric column 14/14, Requested speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 34.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 38.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 32.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 32.7,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 48.7,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 13.4,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 27.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 26.5,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 27.5,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 31.3,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 50.0,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "Self-initiated speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 27.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 12/14, Self-initiated speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 53.6,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni",
+      "metric": "Requested speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 42.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Instruct (2025b) row (30B-A3B), numeric column 14/14, Requested speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R1 perceive accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 30.0,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 1/14, R1 perceive accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R1 none accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 48.8,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 2/14, R1 none accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R1 source accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 20.8,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 3/14, R1 source accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R2 track accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 37.9,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 4/14, R2 track accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R2 change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 28.2,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 5/14, R2 change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R2 no-change accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 49.5,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 6/14, R2 no-change accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R3 intervene accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 28.5,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 7/14, R3 intervene accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R3 speak accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 4.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 8/14, R3 speak accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "R3 silent accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 40.9,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 9/14, R3 silent accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "Reactive three-task mean accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 32.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 10/14, Reactive three-task mean accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "Self-initiated balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 51.4,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 11/14, Self-initiated balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "Self-initiated speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 28.1,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 12/14, Self-initiated speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "Requested balanced accuracy (%) [audiovisual prefix; fixed query times]",
+      "value": 56.0,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 13/14, Requested balanced accuracy. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "egosos",
+      "model": "qwen3-omni-thinking",
+      "metric": "Requested speak precision (%) [audiovisual prefix; fixed query times]",
+      "value": 47.8,
+      "source": "arXiv:2612.01461v1 Table 2, Qwen3-Omni-Thinking (2025b) row (30B-A3B), numeric column 14/14, Requested speak precision. Main non-oracle protocol; reactive four-way questions and proactive speak/silent queries have different denominators. Gemini 3.1 Pro also proposed annotation moments; this dependence is disclosed in Section 4.1.",
+      "source_url": "https://arxiv.org/pdf/2612.01461v1#page=7"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Open Medical Concept F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.326,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, C-F1 ID column. Point estimate from printed cell 0.326 ±0.006\\pm 0.006; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Open Medical Concept F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.304,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, C-F1 OOD column. Point estimate from printed cell 0.304 ±0.009\\pm 0.009; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Concept precision (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.379,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, C-P ID column. Point estimate from printed cell 0.379; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Concept precision (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.324,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, C-P OOD column. Point estimate from printed cell 0.324; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Concept recall (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.296,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, C-R ID column. Point estimate from printed cell 0.296; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Concept recall (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.301,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, C-R OOD column. Point estimate from printed cell 0.301; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-2 F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.14,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, R-2 ID column. Point estimate from printed cell 0.140; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-2 F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.103,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, R-2 OOD column. Point estimate from printed cell 0.103; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-3 F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.061,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, R-3 ID column. Point estimate from printed cell 0.061; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-3 F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.039,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, R-3 OOD column. Point estimate from printed cell 0.039; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-L F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.224,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, R-L ID column. Point estimate from printed cell 0.224; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-L F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.18,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, R-L OOD column. Point estimate from printed cell 0.180; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Mean generated words [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 448.2,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Words ID column. Point estimate from printed cell 448.2; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Mean generated words [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 722.1,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Words OOD column. Point estimate from printed cell 722.1; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Faithfulness (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 3.75,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Faith. ID column. Point estimate from printed cell 3.75 ±0.08\\pm 0.08; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Faithfulness (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 2.75,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Faith. OOD column. Point estimate from printed cell 2.75 ±0.11\\pm 0.11; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Coverage (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.04,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Cov. ID column. Point estimate from printed cell 4.04 ±0.07\\pm 0.07; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Coverage (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 3.7,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Cov. OOD column. Point estimate from printed cell 3.70 ±0.10\\pm 0.10; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Structure (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 2.97,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Struct. ID column. Point estimate from printed cell 2.97; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Structure (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 2.77,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Struct. OOD column. Point estimate from printed cell 2.77; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Conciseness (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 3.0,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Conc. ID column. Point estimate from printed cell 3.00; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Conciseness (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 2.6,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Conc. OOD column. Point estimate from printed cell 2.60; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Per-claim hallucination rate (%) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 5.13,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Halluc. (%) ID column. Point estimate from printed cell 5.13; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen2-5-omni",
+      "metric": "Per-claim hallucination rate (%) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 14.52,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen2.5-Omni-7B row, Halluc. (%) OOD column. Point estimate from printed cell 14.52; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Open Medical Concept F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.318,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, C-F1 ID column. Point estimate from printed cell 0.318 ±0.004\\pm 0.004; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Open Medical Concept F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.293,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, C-F1 OOD column. Point estimate from printed cell 0.293 ±0.006\\pm 0.006; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Concept precision (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.267,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, C-P ID column. Point estimate from printed cell 0.267; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Concept precision (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.241,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, C-P OOD column. Point estimate from printed cell 0.241; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Concept recall (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.403,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, C-R ID column. Point estimate from printed cell 0.403; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Concept recall (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.392,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, C-R OOD column. Point estimate from printed cell 0.392; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "ROUGE-2 F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.146,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, R-2 ID column. Point estimate from printed cell 0.146; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "ROUGE-2 F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.12,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, R-2 OOD column. Point estimate from printed cell 0.120; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "ROUGE-3 F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.064,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, R-3 ID column. Point estimate from printed cell 0.064; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "ROUGE-3 F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.048,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, R-3 OOD column. Point estimate from printed cell 0.048; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "ROUGE-L F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.231,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, R-L ID column. Point estimate from printed cell 0.231; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "ROUGE-L F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.203,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, R-L OOD column. Point estimate from printed cell 0.203; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Mean generated words [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 563.1,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Words ID column. Point estimate from printed cell 563.1; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Mean generated words [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 547.1,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Words OOD column. Point estimate from printed cell 547.1; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Faithfulness (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 2.69,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Faith. ID column. Point estimate from printed cell 2.69 ±0.05\\pm 0.05; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Faithfulness (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 2.42,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Faith. OOD column. Point estimate from printed cell 2.42 ±0.07\\pm 0.07; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Coverage (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.8,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Cov. ID column. Point estimate from printed cell 4.80†±0.03\\pm 0.03; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Coverage (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 4.69,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Cov. OOD column. Point estimate from printed cell 4.69†±0.06\\pm 0.06; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Structure (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.87,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Struct. ID column. Point estimate from printed cell 4.87; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Structure (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 4.51,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Struct. OOD column. Point estimate from printed cell 4.51; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Conciseness (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.09,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Conc. ID column. Point estimate from printed cell 4.09; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Conciseness (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 3.88,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Conc. OOD column. Point estimate from printed cell 3.88; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Per-claim hallucination rate (%) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 19.02,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Halluc. (%) ID column. Point estimate from printed cell 19.02; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni",
+      "metric": "Per-claim hallucination rate (%) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 21.84,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Instruct row, Halluc. (%) OOD column. Point estimate from printed cell 21.84; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Open Medical Concept F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.285,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, C-F1 ID column. Point estimate from printed cell 0.285 ±0.004\\pm 0.004; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Open Medical Concept F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.265,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, C-F1 OOD column. Point estimate from printed cell 0.265 ±0.006\\pm 0.006; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Concept precision (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.239,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, C-P ID column. Point estimate from printed cell 0.239; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Concept precision (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.214,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, C-P OOD column. Point estimate from printed cell 0.214; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Concept recall (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.363,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, C-R ID column. Point estimate from printed cell 0.363; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Concept recall (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.361,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, C-R OOD column. Point estimate from printed cell 0.361; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "ROUGE-2 F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.133,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, R-2 ID column. Point estimate from printed cell 0.133; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "ROUGE-2 F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.116,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, R-2 OOD column. Point estimate from printed cell 0.116; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "ROUGE-3 F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.055,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, R-3 ID column. Point estimate from printed cell 0.055; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "ROUGE-3 F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.044,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, R-3 OOD column. Point estimate from printed cell 0.044; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "ROUGE-L F1 (0–1) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 0.219,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, R-L ID column. Point estimate from printed cell 0.219; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "ROUGE-L F1 (0–1) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 0.196,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, R-L OOD column. Point estimate from printed cell 0.196; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Mean generated words [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 509.8,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Words ID column. Point estimate from printed cell 509.8; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Mean generated words [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 479.7,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Words OOD column. Point estimate from printed cell 479.7; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Faithfulness (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 2.54,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Faith. ID column. Point estimate from printed cell 2.54 ±0.05\\pm 0.05; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Faithfulness (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 2.03,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Faith. OOD column. Point estimate from printed cell 2.03 ±0.06\\pm 0.06; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Coverage (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.76,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Cov. ID column. Point estimate from printed cell 4.76†±0.03\\pm 0.03; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Coverage (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 4.73,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Cov. OOD column. Point estimate from printed cell 4.73†±0.05\\pm 0.05; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Structure (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.86,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Struct. ID column. Point estimate from printed cell 4.86; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Structure (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 4.44,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Struct. OOD column. Point estimate from printed cell 4.44; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Conciseness (paper judge rating) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 4.03,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Conc. ID column. Point estimate from printed cell 4.03; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Conciseness (paper judge rating) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 3.89,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Conc. OOD column. Point estimate from printed cell 3.89; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Per-claim hallucination rate (%) [ID: 600 Synth-DoPaCo test conversations; zero-shot baseline]",
+      "value": 17.78,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Halluc. (%) ID column. Point estimate from printed cell 17.78; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "betrac",
+      "model": "qwen3-omni-thinking",
+      "metric": "Per-claim hallucination rate (%) [OOD: 272 OSCE plus 3 human-acted conversations; zero-shot baseline]",
+      "value": 24.39,
+      "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Halluc. (%) OOD column. Point estimate from printed cell 24.39; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
+      "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
     }
   ]
 }

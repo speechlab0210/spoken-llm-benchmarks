@@ -1,6 +1,11 @@
 {
  "entries": [
   {
+   "date": "2026-12-03",
+   "change": "Reviewed 17 candidates after arXiv collection recovered. Added PhysiOmniDuplex-Bench, OmniMemBench, ProactiveAudioBench, EviBench, a multi-audio positional-sensitivity framework, EgoSOS and BeTraC; excluded 10 specialized-system, text-only, model/method or acoustics papers. Added 262 source-verified result cells for existing model records, preserving native versus simulated streaming, original media versus captions, base versus adapted systems, ID/OOD splits and printed scales. New service versions remain unmapped. Recorded printed affiliations without inferring missing countries; confirmed OmniMemBench acceptance from the NeurIPS program. Totals: 505 benchmarks, 262 models and 19,753 result cells. Corrected the institution status label to distinguish confirmed affiliations with incomplete country information from unconfirmed affiliations.",
+   "source": "arXiv v1: 2611.40424 Sections 3–7/Appendix D; 2611.41580 Table 4 (PDF p9); 2611.41621 Table 13 (p20); 2611.39498 Table 1 (p7); 2611.41267 Table 1 (p2); 2612.01461 Table 2 (p7); 2611.39970 Table II (p4). Positional extraction checked against PDF tables and author blocks. All 17 full texts reviewed; API dates retained. Official NeurIPS poster 138886 and project repositories checked."
+  },
+  {
    "date": "2026-12-01",
    "change": "Reviewed seven candidates; none met all inclusion gates. HumanCtrl-Bench evaluates audiovisual generators, OpenWSP evaluates weight-space programming without speech tasks, and the Sudanese Arabic study evaluates Whisper ASR. Babelfish, TAPD, Crossfeed and WaveRVQ introduce models or methods evaluated on existing benchmarks. Published a specific scope decision for each candidate. Totals remain 498 benchmarks, 262 models and 19,491 result cells.",
    "source": "Full-text scope review: arXiv:2611.36824v1 Sections 3.3/4.1 and Appendix C.1; 2611.36676v1 Sections 2–4; 2611.37088v1 Sections 3–4; 2611.35185v1 Section 3 and Table 1; 2611.36091v1 Sections 3/4.1; 2611.36734v1 Sections 3/4.2 and Appendix A; 2611.36921v1 Sections III–VI."
