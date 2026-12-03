@@ -12310,6 +12310,29 @@
    "check_url": "https://arxiv.org/abs/2611.39970",
    "cross_checked": null,
    "check_note": "Checked arXiv API metadata, v1 full text/PDF and available official project pages. venue_probe.py found no journal reference or DOI; OpenAlex/Semantic Scholar are leads only, and DBLP responses were unparseable. No retry or publication inference used. The arXiv comment says accepted at IEEE SLT 2026 and the official challenge site confirms the event, but this is not evidence of archival publication or an independently verified individual-paper acceptance."
+  },
+  "medinstructbench": {
+   "status": "preprint",
+   "venue": null,
+   "venue_name_raw": null,
+   "venue_full": null,
+   "year": null,
+   "kind": null,
+   "track": null,
+   "parent_venue": null,
+   "display": null,
+   "evidence": "arxiv",
+   "evidence_raw": "arxiv",
+   "evidence_url": "https://arxiv.org/abs/2612.03656",
+   "evidence_quote": null,
+   "doi": null,
+   "confidence": "high",
+   "verified": "cannot_verify",
+   "publishable": true,
+   "note": "Entry checked 2026-12-04. No accepted or published venue was independently verified.",
+   "check_url": "https://arxiv.org/abs/2612.03656",
+   "cross_checked": null,
+   "check_note": "Read v1 HTML/PDF and the official project repository. The arXiv query stage of venue_probe.py was explicitly skipped after the scheduled crawl returned HTTP 429; saved API candidate title/date were reused. Semantic Scholar supplied no venue, OpenAlex no matching lead, DBLP was unparseable; no retry or acceptance inference."
   }
  }
 }

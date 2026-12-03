@@ -13762,6 +13762,40 @@
       "leaderboard": "https://betrac.github.io/#leaderboard",
       "summary": "A challenge for direct long-audio clinical documentation with open-weight models. Lightweight systems use one end-to-end invocation under a 6B total-parameter budget; Heavyweight systems may use non-transcribing tools and multiple models under 36B.",
       "note": "Imported 72 v1 Table II cells for three zero-shot Qwen baselines, keeping Instruct and Thinking distinct. ID uses 600 Synth-DoPaCo test conversations; OOD uses 272 OSCE plus three human-acted conversations. Official ranking uses macro Open Medical Concept F1; OOD and LLM judging are post-competition analyses. Judge ratings are retained as printed, without an inferred normalization; hallucination is a per-claim percentage. Reference notes are model-generated and the judge consumes transcripts, although evaluated systems may not pass transcripts between components. These scores do not establish clinical safety. Competition-finetuned team systems are not base-model results. The official baseline repository documents corrected audio-truncation bugs; the imported values are the paper’s current v1 table, not historical validation scores. Public training data and code were checked, but withheld labels and private recordings were not downloaded. PDF author affiliations are verified: The Ohio State University, Carnegie Mellon University, Nationwide Children’s Hospital, Johns Hopkins University, Karlsruhe Institute of Technology, Solventum. Geographic attribution is not counted because the paper does not print countries for every affiliation; no headquarters location is inferred."
+    },
+    {
+      "id": "medinstructbench",
+      "name": "MedInstructBench",
+      "full_title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
+      "arxiv_id": "2612.03656",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03656",
+      "aka": [
+        "MedInstruct"
+      ],
+      "categories": [
+        "domain",
+        "audio-grounding",
+        "long-form"
+      ],
+      "tasks": [
+        "procedural step boundary detection",
+        "granularity-aware temporal evaluation",
+        "instructional step captioning"
+      ],
+      "size": "1,974 test question–clip pairs from 737 videos, with 9,542 steps; separate MedInstruct10K training set of 10,441 pairs",
+      "io": "health question plus an answer clip with speech/audio and video → timestamped list of instructional steps and imperative captions",
+      "metrics": [
+        "IoU and merged IoU (0–1)",
+        "Boundary Jaccard at 1 s and 3 s (0–1)",
+        "signed and absolute step-count differences (steps)",
+        "BLEU-4, ROUGE-L and BERTScore F1 (0–1)"
+      ],
+      "code": "https://github.com/Frederic-Li-Hanchen/medinstructbench",
+      "data": "https://github.com/Frederic-Li-Hanchen/medinstructbench/tree/main/data",
+      "summary": "Evaluates whether general omni models can identify and describe successive instructions in medical teaching videos. A step starts at its first appearance in narration, visible action or on-screen text; evaluation separates timing, step granularity and caption similarity.",
+      "note": "Imported 36 v1 Table 1 cells for zero-shot Qwen2.5-Omni-3B/7B and two precisely specified WhisperX large-v3 + Qwen text-model cascades. Raw audio+video and timestamped transcripts remain separate. Qwen3-32B thinking is disabled; native Qwen models use 0.2 fps, greedy decoding, repetition penalty 1.2 and a 2,048-token limit. Task-specific SFT/GRPO adapters and dedicated temporal or vision-only baselines are not assigned to these base records. Caption scores average Hungarian-matched steps per clip, then clips; unmatched steps can inflate caption metrics. Merged IoU can reach 1 for a single whole-clip prediction, so it should be read alongside boundary and granularity metrics. Signed step-count difference targets zero, not the largest value. Invalid or empty outputs receive zero temporal/caption scores and zero predicted steps. Labels combine human anchors, model refinement and human verification; accepted clips were only spot-checked, and 60 test clips have no human anchor. Some comparator prompts were selected on 100 test clips. The repository provides code, annotations and model outputs; source YouTube videos are not redistributed and the experiments were not rerun. PDF affiliations are confirmed, but no occurrence countries are printed, so geographic counts exclude this entry without inferring headquarters. These captioning scores do not establish clinical safety."
     }
   ]
 }

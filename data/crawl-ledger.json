@@ -2,14 +2,16 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 411,
- "admitted": 126,
+ "admitted": 127,
  "entries": [
   {
    "id": "2612.03656",
    "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
    "published": "2026-12-02T11:33:29Z",
    "score": 48,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — included: introduces an audiovisual procedural-step benchmark with zero-shot general Qwen omni models and speech-transcript cascades; timing, granularity and caption quality are evaluated separately.",
+   "catalogue_id": "medinstructbench"
   },
   {
    "id": "2612.02084",

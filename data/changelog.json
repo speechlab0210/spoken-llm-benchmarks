@@ -1,6 +1,11 @@
 {
  "entries": [
   {
+   "date": "2026-12-04",
+   "change": "Reviewed the one candidate returned by a partial arXiv crawl and added MedInstructBench. Imported 36 source-verified Table 1 cells for two zero-shot native omni models and two exact WhisperX transcript cascades. Added a distinct Qwen2.5-Omni-3B record and two composite pipeline records, keeping 3B/7B, native audio/video, transcript input and task-specific fine-tuning separate. Recorded four printed institutional identities without guessing countries. The two failed crawl queries returned HTTP 429; this review does not claim complete daily coverage. Totals: 506 benchmarks, 265 model/pipeline records and 19,789 result cells.",
+   "source": "arXiv:2612.03656v1 Sections 3, 5.1–5.3, Appendix A/E.4; Table 1 (PDF p8); author block (p1). Official benchmark repository and Qwen/Qwen2.5-Omni-3B model card/license checked. No extra arXiv search query."
+  },
+  {
    "date": "2026-12-03",
    "change": "Reviewed 17 candidates after arXiv collection recovered. Added PhysiOmniDuplex-Bench, OmniMemBench, ProactiveAudioBench, EviBench, a multi-audio positional-sensitivity framework, EgoSOS and BeTraC; excluded 10 specialized-system, text-only, model/method or acoustics papers. Added 262 source-verified result cells for existing model records, preserving native versus simulated streaming, original media versus captions, base versus adapted systems, ID/OOD splits and printed scales. New service versions remain unmapped. Recorded printed affiliations without inferring missing countries; confirmed OmniMemBench acceptance from the NeurIPS program. Totals: 505 benchmarks, 262 models and 19,753 result cells. Corrected the institution status label to distinguish confirmed affiliations with incomplete country information from unconfirmed affiliations.",
    "source": "arXiv v1: 2611.40424 Sections 3–7/Appendix D; 2611.41580 Table 4 (PDF p9); 2611.41621 Table 13 (p20); 2611.39498 Table 1 (p7); 2611.41267 Table 1 (p2); 2612.01461 Table 2 (p7); 2611.39970 Table II (p4). Positional extraction checked against PDF tables and author blocks. All 17 full texts reviewed; API dates retained. Official NeurIPS poster 138886 and project repositories checked."

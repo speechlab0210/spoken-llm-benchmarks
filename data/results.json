@@ -166248,6 +166248,294 @@
       "value": 24.39,
       "source": "arXiv:2611.39970v1 Table II, Baseline panel, Qwen3-Omni-30B-Thinking row, Halluc. (%) OOD column. Point estimate from printed cell 24.39; confidence intervals and significance marks are not added to the estimate. Direct audio-to-SOAP; exact Instruct/Thinking checkpoints confirmed in the official baseline repository. Judge ratings retain the paper scale without normalization; post-competition judging did not determine official rank.",
       "source_url": "https://arxiv.org/pdf/2611.39970v1#page=4"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "IoU (0–1) [zero-shot; native audio+video]",
+      "value": 0.1994,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, IoU (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Merged IoU (0–1) [zero-shot; native audio+video]",
+      "value": 0.2173,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, Merged IoU (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Boundary Jaccard at 1 s (0–1) [zero-shot; native audio+video]",
+      "value": 0.1612,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, Boundary Jaccard at 1 s (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Boundary Jaccard at 3 s (0–1) [zero-shot; native audio+video]",
+      "value": 0.2265,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, Boundary Jaccard at 3 s (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Mean signed step-count difference (steps; closest to 0) [zero-shot; native audio+video]",
+      "value": -3.3987,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, Mean signed step-count difference (steps; closest to 0) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Mean absolute step-count difference (steps; lower is better) [zero-shot; native audio+video]",
+      "value": 3.6277,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, Mean absolute step-count difference (steps; lower is better) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "BLEU-4 (0–1) [zero-shot; native audio+video]",
+      "value": 0.0907,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, BLEU-4 (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "ROUGE-L (0–1) [zero-shot; native audio+video]",
+      "value": 0.2924,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, ROUGE-L (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni-3b",
+      "metric": "BERTScore F1 (0–1) [zero-shot; native audio+video]",
+      "value": 0.6715,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-3B (zero-shot) row, BERTScore F1 (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "IoU (0–1) [zero-shot; native audio+video]",
+      "value": 0.1183,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, IoU (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "Merged IoU (0–1) [zero-shot; native audio+video]",
+      "value": 0.2918,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, Merged IoU (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "Boundary Jaccard at 1 s (0–1) [zero-shot; native audio+video]",
+      "value": 0.1772,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, Boundary Jaccard at 1 s (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "Boundary Jaccard at 3 s (0–1) [zero-shot; native audio+video]",
+      "value": 0.272,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, Boundary Jaccard at 3 s (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "Mean signed step-count difference (steps; closest to 0) [zero-shot; native audio+video]",
+      "value": 0.6302,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, Mean signed step-count difference (steps; closest to 0) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "Mean absolute step-count difference (steps; lower is better) [zero-shot; native audio+video]",
+      "value": 2.9554,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, Mean absolute step-count difference (steps; lower is better) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "BLEU-4 (0–1) [zero-shot; native audio+video]",
+      "value": 0.0717,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, BLEU-4 (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "ROUGE-L (0–1) [zero-shot; native audio+video]",
+      "value": 0.3055,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, ROUGE-L (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "qwen2-5-omni",
+      "metric": "BERTScore F1 (0–1) [zero-shot; native audio+video]",
+      "value": 0.7985,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Qwen2.5-Omni-7B (zero-shot) row, BERTScore F1 (0–1) column; 1,974 clips, native audio+video. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "IoU (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.3137,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, IoU (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "Merged IoU (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.6717,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, Merged IoU (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "Boundary Jaccard at 1 s (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.3443,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, Boundary Jaccard at 1 s (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "Boundary Jaccard at 3 s (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.4455,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, Boundary Jaccard at 3 s (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "Mean signed step-count difference (steps; closest to 0) [zero-shot; timestamped ASR transcript]",
+      "value": 4.5167,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, Mean signed step-count difference (steps; closest to 0) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "Mean absolute step-count difference (steps; lower is better) [zero-shot; timestamped ASR transcript]",
+      "value": 4.7011,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, Mean absolute step-count difference (steps; lower is better) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "BLEU-4 (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.1554,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, BLEU-4 (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "ROUGE-L (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.4481,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, ROUGE-L (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen2-5-7b-instruct",
+      "metric": "BERTScore F1 (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.9264,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen2.5-7B-Instruct row, BERTScore F1 (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "IoU (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.3476,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, IoU (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "Merged IoU (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.677,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, Merged IoU (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "Boundary Jaccard at 1 s (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.3752,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, Boundary Jaccard at 1 s (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "Boundary Jaccard at 3 s (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.4662,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, Boundary Jaccard at 3 s (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "Mean signed step-count difference (steps; closest to 0) [zero-shot; timestamped ASR transcript]",
+      "value": 4.08,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, Mean signed step-count difference (steps; closest to 0) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "Mean absolute step-count difference (steps; lower is better) [zero-shot; timestamped ASR transcript]",
+      "value": 4.4215,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, Mean absolute step-count difference (steps; lower is better) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "BLEU-4 (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.1859,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, BLEU-4 (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "ROUGE-L (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.4786,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, ROUGE-L (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "medinstructbench",
+      "model": "cascade:whisperx-large-v3-qwen3-32b-nonthinking",
+      "metric": "BERTScore F1 (0–1) [zero-shot; timestamped ASR transcript]",
+      "value": 0.9264,
+      "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, BERTScore F1 (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
+      "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
     }
   ]
 }
