@@ -1,9 +1,27 @@
 {
-  "fetched_at": "2026-12-02T22:31:11Z",
+  "fetched_at": "2026-12-03T22:34:18Z",
   "window_days": 10,
-  "scanned": 138,
-  "flagged_today": 17,
+  "scanned": 47,
+  "flagged_today": 1,
   "candidates": [
+    {
+      "id": "2612.03656",
+      "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
+      "abstract": "Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.",
+      "published": "2026-12-02T11:33:29Z",
+      "authors": [
+        "Zihao Chen",
+        "Frédéric Li",
+        "Falco Lentzsch",
+        "Miho Ohsaki",
+        "Marcin Grzegorzek",
+        "Kimiaki Shirahama"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.03656",
+      "score": 48,
+      "status": "new — under review"
+    },
     {
       "id": "2611.40424",
       "title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
@@ -1014,27 +1032,10 @@
       "url": "https://arxiv.org/abs/2611.20725",
       "score": 21,
       "status": "reviewed — out of scope: proposes an audio moment retrieval method evaluated on existing datasets, including CASTELLA; it does not introduce a new general-purpose spoken-LLM benchmark (Section 3.1)."
-    },
-    {
-      "id": "2611.21083",
-      "title": "Think2Listen: Evidence-Centric Learning For Agentic Audio Understanding With LALMS",
-      "abstract": "Recent advances in large audio-language models (LALMs) have broadened audio understanding across speech, sound, and music, with tool-based agents further supporting these tasks by invoking predefined audio tools. However, a persistent gap remains between perceiving acoustic content and using it as evidence for reasoning: recognizing what is audible does not ensure that a model can identify which cues resolve an uncertain decision. To bridge this gap, we propose Think2Listen, an evidence-centric learning framework for agentic audio understanding. Guided by evidence before commitment, Think2Listen couples iterative reasoning with a targeted LALM interaction to actively seek acoustic cues that distinguish competing hypotheses and revise candidate judgments based on the observations returned. It learns what to ask, how to use evidence, and when to stop, using observation-induced changes in candidate-state to inform training credit. Extensive evaluations on two benchmarks spanning seven audio categories demonstrate that Think2Listen achieves (I) enhanced multi-step audio reasoning, with gains in overall accuracy of 5.08%--17.67% over competing audio agents; and (II) improved audio understanding and reasoning across speech, sound, and music, boosting overall accuracy by 2.29%--13.10% over the corresponding baselines. The source code is available at https://github.com/JinWang79/Think2Listen.",
-      "published": "2026-11-16T13:32:21Z",
-      "authors": [
-        "Jin Wang",
-        "Liang Lin",
-        "Kaiwen Luo",
-        "Weiliu Wang",
-        "Yuxuan Li",
-        "Zengxin Han",
-        "Gan Zhang",
-        "Jingtong Wu"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.21083",
-      "score": 21,
-      "status": "reviewed — out of scope: proposes an audio-agent learning method evaluated on the existing MMAU-test-mini and MMAR benchmarks; its constructed examples are for policy training, not a new benchmark (Section 5.1)."
     }
   ],
-  "warnings": []
+  "warnings": [
+    "query failed: HTTP Error 429: Unknown Error",
+    "query failed: HTTP Error 429: Unknown Error"
+  ]
 }
