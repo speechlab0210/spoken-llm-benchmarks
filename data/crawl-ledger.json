@@ -1,9 +1,65 @@
 {
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
- "flagged": 411,
+ "flagged": 421,
  "admitted": 127,
  "entries": [
+  {
+   "id": "2612.06184",
+   "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+   "published": "2026-12-03T18:10:17Z",
+   "score": 21,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.05869",
+   "title": "TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks",
+   "published": "2026-12-03T15:05:22Z",
+   "score": 30,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.05860",
+   "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
+   "published": "2026-12-03T14:56:10Z",
+   "score": 21,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.05855",
+   "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+   "published": "2026-12-03T14:55:04Z",
+   "score": 39,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.05554",
+   "title": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection",
+   "published": "2026-12-03T12:08:30Z",
+   "score": 21,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.04743",
+   "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
+   "published": "2026-12-02T23:21:47Z",
+   "score": 36,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.04598",
+   "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+   "published": "2026-12-02T20:21:39Z",
+   "score": 42,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.04530",
+   "title": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
+   "published": "2026-12-02T19:06:58Z",
+   "score": 27,
+   "outcome": "under review"
+  },
   {
    "id": "2612.03656",
    "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
@@ -12,6 +68,20 @@
    "outcome": "admitted",
    "verdict": "reviewed — included: introduces an audiovisual procedural-step benchmark with zero-shot general Qwen omni models and speech-transcript cascades; timing, granularity and caption quality are evaluated separately.",
    "catalogue_id": "medinstructbench"
+  },
+  {
+   "id": "2612.03408",
+   "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
+   "published": "2026-12-02T08:39:13Z",
+   "score": 21,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.02824",
+   "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
+   "published": "2026-12-01T21:59:17Z",
+   "score": 21,
+   "outcome": "under review"
   },
   {
    "id": "2612.02084",

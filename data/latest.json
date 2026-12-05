@@ -1,9 +1,185 @@
 {
-  "fetched_at": "2026-12-03T22:34:18Z",
+  "fetched_at": "2026-12-05T22:29:04Z",
   "window_days": 10,
-  "scanned": 47,
-  "flagged_today": 1,
+  "scanned": 120,
+  "flagged_today": 10,
   "candidates": [
+    {
+      "id": "2612.04598",
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "abstract": "Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible turn-level evaluation across tool use, state tracking, ambiguity handling, knowledge grounding, and instruction following. An LLM judge compares model outputs against golden tool calls, task state, and knowledge bases, using realignment and penalty absorption to avoid double-counting cascading errors. We evaluate seven realtime voice agent systems across 420 continuous session runs. The top model achieves an 80.3% average pass rate, but the top four models have overlapping 95% confidence intervals, and no model leads on more than two tasks. Across 408 runs and 14,907 judged turns, tool use accuracy on action-bearing turns peaks at 61.4% and drops to 32.3% on a confusable-name scheduling task. Errors cascade by up to 3.15x in stateful tasks, and tool use accuracy on a 30-turn grocery task falls by 40.5 percentage points between halves. Scoring only action-bearing turns reduces apparent tool use accuracy by 22-44 percentage points across models. Additional text/ASR and open-weight audio baselines also exhibit an action bottleneck. AudioAgentBench identifies action, state, and recovery failures that final success metrics obscure.",
+      "published": "2026-12-02T20:21:39Z",
+      "authors": [
+        "Gardenia Liu",
+        "Yi-Hao Peng",
+        "Kamryn Ohly",
+        "Oliver Johansson",
+        "Hileamlak Yitayew",
+        "Jaden Zhang",
+        "Grace Li"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.04598",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.05855",
+      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "abstract": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grounding and answer prediction, together with PunctumOmni-Bench, a human-reviewed benchmark that jointly challenges both capabilities. Using the PunctumOmni dataset, we also develop PunctumOmni models through supervised fine-tuning (SFT) of Qwen2.5-Omni, Qwen3-Omni, and MiniCPM-o-4.5, and reinforcement learning (RL) of Qwen2.5-Omni, improving temporal evidence grounding and joint answer--evidence performance. On PunctumOmni-Bench, our Qwen2.5-Omni-based PunctumOmni model trained with SFT followed by RL achieves 38.02% mIoU, improving temporal evidence grounding by 29.93 percentage points over the base model and surpassing Gemini-2.5-Pro and Gemini-3.5-Flash by 13.41 and 5.27 percentage points, respectively. Extensive evaluations on external benchmarks demonstrate temporal grounding transfer and gains in answer accuracy. PunctumOmni-Bench remains challenging, with the best evaluated model achieving only 38.02% mIoU.",
+      "published": "2026-12-03T14:55:04Z",
+      "authors": [
+        "Abduljalil Radman",
+        "Iram Fatima Aulakh",
+        "Ines Riahi",
+        "Zixin Guo",
+        "Jorma Laaksonen"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.05855",
+      "score": 39,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.04743",
+      "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
+      "abstract": "Fongbe (Fon) now has dozens of public speech recognition checkpoints, but until now there was no shared way to compare them. We present FonBench, an open leaderboard that ranks 87 system configurations from 69 model repositories, spanning nine architecture families, CTC and encoder-decoder decoders, and system combination, on a private test set of 6,382 utterances (13.97 h, 60 speakers) disjoint from the training data in clips, speakers and sentences. Fon writes lexical tone with diacritics, so every system is scored with and without tones. Three findings stand out. (i) There is a 40-point gap: the best system reaches 13.59% WER, the best system not trained on the JML corpus 54.10%. (ii) Data matters far more than architecture or size. Under a common recipe, four 0.6-1B-parameter encoders, CTC and encoder-decoder alike, lie within 0.71 WER points of each other, while the same backbones lose 38 to 65 points without in-domain Fon training. Within one model family spanning 300M to 7B parameters, size is unrelated to accuracy ($ρ= -0.05$). (iii) Tone separates the systems. A tone-free control system shows that about 54% of Fon words carry a tone mark. JML-trained systems get about 90% of these tones right, the best general-purpose multilingual models 45 to 70%, and 14 of the 18 community models we could assess get essentially none. A tonal 4-gram LM and ROVER combination each add 1 to 2 points on top. Submission requires no account, model revisions are pinned, and the scoring code is shared.",
+      "published": "2026-12-02T23:21:47Z",
+      "authors": [
+        "Fréjus A. A. Laleye",
+        "Izzoudine M. L. Yahaya",
+        "Gaëlle P. Gangbe",
+        "Imane A. Adeoti",
+        "Fabroni B. Yoclounon",
+        "Jean-Eudes D. Awanvoeke",
+        "Kevin Degila",
+        "Ferdinand Sodokin"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.04743",
+      "score": 36,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.05869",
+      "title": "TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks",
+      "abstract": "TurnBench is a recent benchmark for end-of-turn (EOT) and interruption (INT) detection. We show that under its original scoring (now v1), near-perfect scores are possible without predicting turn-taking: causal rules on voice activity reach recall of 0.984 (EOT) and 0.997 (INT) under the false-positive ceiling (0.965 and 0.978 with held-out selection and a margin), while a predictive model, the TurnBench voice activity projection (VAP) baseline, adds little. Because systems observe both speakers and windows stay open for up to 3 s, turn ends can be detected once the other speaker talks, and interruptions once the listener has talked long enough. The scoring also allows many predictions per event, caps false positives per span, and ignores latency. A stricter event-based variant removes these shortcuts but adds another: positives and negatives are filtered differently, so a voice-activity gate doubles VAP's score. We instead propose scoring probabilities at fixed decision points, filtering both classes identically, with threshold-free metrics. Current voice activity is then close to chance and VAP reaches an AUC of 0.80 (EOT) and 0.76 (INT), but recent talk time and speech probabilities remain informative. From these findings we derive suggestions for turn-taking benchmarks; the TurnBench authors have adopted the protocol.",
+      "published": "2026-12-03T15:05:22Z",
+      "authors": [
+        "Gabriel Skantze"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.05869",
+      "score": 30,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.04530",
+      "title": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
+      "abstract": "Text-to-audio generation has advanced faster than the methods used to evaluate it. Models are known to miss parts of a prompt, but prevailing measures judge a generated clip against its prompt as a whole and cannot show which parts are missed or where research should focus. We introduce the Generative Audio Structured Alignment (GASA) benchmark. GASA treats prompt fidelity as structured alignment, organizing the properties of a scene description into 25 fields and judging each field with a large audio-language model. Because such judges may answer from text-only priors without listening, we validate judge probes on real caption-audio pairs against a Gaussian-noise control, keeping for each field the probe whose accuracy depends most on the audio. Human raters answering the same probes on generated clips confirm that the judge detects 23 of the 25 fields in generated audio and set the ceiling each field score can attain. Using this validated judge, we evaluate 11 models on 2,500 generation prompts (100 per field). Scores vary far more across fields than across models, and every model leaves several fields near the control. Source identity is strongest, static acoustic properties weakest, and pitch and timbre are rendered more faithfully as changes than as static levels. GASA pinpoints where each model fails, giving researchers specific targets and a measure of progress toward models that realize every part of a prompt.",
+      "published": "2026-12-02T19:06:58Z",
+      "authors": [
+        "Yuan Zhang",
+        "Sripathi Sridhar",
+        "Amy K. Hoover",
+        "Swen E. Gaudl",
+        "Mark J. Nelson",
+        "Mark Cartwright"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.04530",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.02824",
+      "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
+      "abstract": "Computational text analysis requires linguistic measurement instruments whose validity, interpretability, and cross-linguistic comparability can be systematically assessed. Coh-Metrix provides a theoretically grounded set of indices spanning multiple levels of textual organization, but its applicability across languages remains limited. We present an open-source, extensible reimplementation of Coh-Metrix and its adaptation to German. We document differences in linguistic resources and operational definitions, assess fidelity to the original implementation, evaluate predictive validity on multiple benchmarks, and investigate cross-linguistic comparability using parallel texts. While individual indices vary in their fidelity and cross-linguistic correspondence, the feature sets capture established differences in text difficulty and achieve predictive performance comparable to existing linguistic feature sets. Beyond readability assessment, we investigate linguistic differences between human-written, AI-generated, and hybrid human-AI texts across genres, generators, and languages. We find multidimensional, predominantly genre-dependent differences, rather than a uniform linguistic profile of AI-generated text. Finally, we apply the indices to parliamentary speeches in the German Bundestag from 2017 to 2026. The proportion of speeches classified as AI-like by one of our detectors increases from at most 3.3% through 2024 to 12% in 2025 and 2026, with corresponding changes observed within individual MPs. The reported decline in linguistic complexity manifests primarily in shorter sentences rather than reduced lexical complexity. These findings show the analytical advantages of multidimensional linguistic measurement over aggregate readability and detection scores, while highlighting the limitations of transferring such measurements across languages, genres, and modes of text production.",
+      "published": "2026-12-01T21:59:17Z",
+      "authors": [
+        "Daniel Baumartz",
+        "Maxim Konca",
+        "Alexander Mehler",
+        "Mevlüt Bagci",
+        "Felix Voll",
+        "Quentin Weinbrenner"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.02824",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.03408",
+      "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
+      "abstract": "Spatial audio editing for immersive media requires jointly controlling semantic content and sound-field geometry while preserving the surrounding acoustic scene. This task introduces three critical requirements: multi-channel representations that retain spatial cues essential for source localization, editing models that modify instructed targets without altering non-target components, and evaluation protocols that go beyond overall audio quality and instruction adherence to measure target grounding, spatial accuracy, and surrounding soundscape preservation. To address these challenges, we introduce NativeFOA, a unified framework operating directly in the first-order Ambisonics (FOA) domain. For representation, NativeFOA-VAE introduces a novel spatial reconstruction objective that improves acoustic fidelity and spatial consistency. Building on this latent representation, NativeFOA-Editor leverages conditional flow matching to perform source trajectory modification, source removal, and source replacement while keeping the non-target sound field intact. To evaluate spatial editing systematically, we establish NativeFOA-Bench to jointly assess target spatial accuracy, audio fidelity, and non-target preservation. Experiments demonstrate that NativeFOA achieves state-of-the-art performance across all tasks, with accurate target control and faithful non-target preservation. Demo and code are provided at: https://nativefoa.github.io/.",
+      "published": "2026-12-02T08:39:13Z",
+      "authors": [
+        "Zining Liang",
+        "Junjie Shi",
+        "Runbang Wang",
+        "Shlomo Dubnov",
+        "Xuzhou Ye",
+        "Qiuqiang Kong"
+      ],
+      "primary_category": "eess.AS",
+      "url": "https://arxiv.org/abs/2612.03408",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.05554",
+      "title": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection",
+      "abstract": "End-of-turn (EOT) detection enables real-time voicebots to respond promptly without interrupting within-turn pauses. However, existing resources may not jointly provide scale, task-oriented structure or temporal control required for EOT research. We introduce TurnMaster, a large-scale synthetic spoken-dialogue corpus derived from Taskmaster dialogues. It provides synthesized user speech, reference transcripts, dialogue-level speaker consistency, speaker-disjoint splits, and controllable variants incorporating disfluencies and extended pauses. The corpus is curated through dual-ASR validation and duration-based filtering. We also propose a response-time-conditioned streaming Conformer-Transducer, allowing EOT behavior to be adjusted at inference time. Experiments show that budget-conditioned training improves the latency/cutoff trade-off over fixed-budget models, both on TurnMaster and out-of-domain EOT-Bench evaluation.",
+      "published": "2026-12-03T12:08:30Z",
+      "authors": [
+        "Camille Lavigne",
+        "Youness Dkhissi",
+        "Valentin Vielzeuf",
+        "Antoine Caubri{è}re",
+        "Olivier Zhang",
+        "Jean-Emile Dartois"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.05554",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.05860",
+      "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
+      "abstract": "Audio LLMs have advanced music understanding, yet how they combine audio and text remains unclear, and standard attribution methods do not test whether attributed features are necessary or sufficient when perturbed. We adapt DIME to disentangle unimodal contributions from multimodal interactions in Qwen2.5-Omni-7B and AudioFlamingo3 on HumMusQA, and evaluate their necessity and sufficiency through masking. Across both models, audio's unimodal contribution is often sufficient but rarely necessary, whereas interaction features have substantially higher necessity and, under complete input, approach text contributions. These results suggest that audio primarily influences predictions through its interaction with the question rather than as an independent decision signal.",
+      "published": "2026-12-03T14:56:10Z",
+      "authors": [
+        "Flavio Ingenito",
+        "Luca Comanducci",
+        "Francesca Ronchini",
+        "Paolo Bestagini"
+      ],
+      "primary_category": "eess.AS",
+      "url": "https://arxiv.org/abs/2612.05860",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.06184",
+      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+      "abstract": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together with a reproducible decoding benchmark. Approach. One native speaker produced fifteen care-giving words, imagined and articulated, fifteen times each per condition in each of eight sessions on separate days: 1797 imagined and 1796 articulated trials of 64-channel EEG with synchronised audio, released in XDF and BIDS. The benchmark predefines leave-one-session-out and sub-block partitions, balanced accuracy reported with the detectability bound implied by sample size, and reference results for ten representations and two convolutional networks, with nested pipeline selection and temporal, spectral and electrode controls. Main results. Event timing was stable to 1.1 ms, and the visual evoked response to the written cue was consistent across the eight days. Articulated speech decoding reached 30.5% balanced accuracy across sessions (chance 6.7%). Imagined speech decoding reached 7.6% under nested selection (p = 0.056), at the resolution limit of the corpus, and no representation or network performed above chance after correction for the configurations searched. Imagery nonetheless produced a theta-to-beta desynchronisation, strongest in mu over left central electrodes and without the low-gamma increase of articulation. Three apparently positive imagined-speech results did not survive the controls of the benchmark. Significance. DarijaEEG gives Darija imagined-speech research a common starting point: a multi-session corpus, predefined partitions, reference results, code that recomputes every number, and an evaluation protocol that separates real decoding gains from pipeline selection and artifact.",
+      "published": "2026-12-03T18:10:17Z",
+      "authors": [
+        "Sanae Belfrouh",
+        "Fatima Zahra Salmam",
+        "Rahhal Errattahi",
+        "Owais Mujtaba Khanday",
+        "Mohamed Baha Ben Ticha",
+        "Marc Ouellet",
+        "Jose A. Gonzalez-Lopez"
+      ],
+      "primary_category": "cs.HC",
+      "url": "https://arxiv.org/abs/2612.06184",
+      "score": 21,
+      "status": "new — under review"
+    },
     {
       "id": "2612.03656",
       "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
@@ -850,192 +1026,7 @@
       "url": "https://arxiv.org/abs/2611.27215",
       "score": 21,
       "status": "reviewed — out of scope: evaluates dedicated audio-deepfake detectors on the Podonos leaderboard, not general-purpose spoken LLMs (Sections 3.4 and 5.2–5.3)."
-    },
-    {
-      "id": "2611.26409",
-      "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
-      "abstract": "Video understanding, particularly with accompanying audio, remains a central challenge in multimodal intelligence. In this report, we introduce \\textbf{WeMM-Video}, a family of Chinese-English bilingual omni-modal foundation models spanning 2B, 4B, 9B, and 35B-A3B variants. Centering on joint audio-visual perception and reasoning, WeMM-Video unifies text, image, audio, and video processing within a hybrid-thinking paradigm, seamlessly supporting both a non-thinking instruct mode for fast, direct responses and a thinking mode for explicit step-by-step reasoning. The models are trained on a large-scale multimodal corpus of approximately 1.2 trillion tokens through progressive pre-training and a multi-stage post-training pipeline incorporating multi-teacher OPD, anti-repetition MrDPO, and specialist RL. Evaluated across more than 120 benchmarks, WeMM-Video demonstrates superior performance in omni-modal video understanding and reasoning, while maintaining highly competitive capabilities across general audio, silent video, image, and text tasks. Specifically, in omni-modal video evaluations, our flagship WeMM-Video-35B-A3B establishes a new open-source state of the art, substantially outperforming proprietary models such as Qwen3.5-Omni-Flash and Seed2.0-Mini-0428 while narrowing the gap with the strong Gemini-3.0-Flash, and our compact WeMM-Video-9B surpasses the larger open-source Qwen3-Omni-30B-A3B-Instruct. We publicly release the WeMM-Video family along with our evaluation and reproduction pipeline to foster further research and development in the open-source community.",
-      "published": "2026-11-19T16:58:15Z",
-      "authors": [
-        "Changli Tang",
-        "Jie Yang",
-        "Tianyi Wang",
-        "Lei Li",
-        "Daoze Zhang",
-        "Zijie Xin",
-        "Zhan Liu",
-        "Li Li"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.26409",
-      "score": 27,
-      "status": "reviewed — out of scope: introduces the WeMM-Video model family and training pipeline; Sections 5.1–5.5 evaluate it on existing benchmarks rather than introducing a new benchmark or evaluation set."
-    },
-    {
-      "id": "2611.24706",
-      "title": "Can Omni-modal LLMs Understand Spoken Intentions?",
-      "abstract": "Omni-modal large language models (omni-modal LLMs) can respond to spoken requests directly through voice and video calls. Such requests rely on the scene shared by the user and the assistant, so the same utterance may call for different help or for no response. Most audio-visual benchmarks provide questions as separate text input, and interactive benchmarks mostly score a response as a whole. It thus remains unclear whether a model recognizes when the user is asking for help, and whether its reply meets the user's need once the request is recognized. We propose O-IN-Bench to evaluate how well omni-modal LLMs understand spoken intentions. A model watches a complete video with native speech and outputs one text response, or [SILENCE] when no response is needed. O-IN-Bench contains 1,000 Chinese and English samples in five categories and 16 subcategories. Contrastive pairs combine the same request with different scene conditions to test whether the response changes with the context. A sample-specific rubric judges language, intent, and content separately, and O-IN-Engine verifies each rubric against the video. Across 30 omni-modal model configurations, the best overall score is 59.6, achieved by Gemini3.7-Flash. Gemini3.7-Flash passes 74.4% of the intent judgments but only 42.6% of the content judgments. When the speech is a conversation between peers rather than a request to the assistant, even strong models often keep responding. When a reply must satisfy several people, the best score is only 25.9. These results indicate that recognizing a request and meeting its requirements are separate abilities, and O-IN-Bench measures each of them.",
-      "published": "2026-11-18T16:31:52Z",
-      "authors": [
-        "Zijie Xin",
-        "Tianyi Wang",
-        "Daoze Zhang",
-        "Jie Yang",
-        "Changli Tang",
-        "Qijie Wei",
-        "Fengyun Rao",
-        "Xirong Li"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.24706",
-      "score": 21,
-      "status": "reviewed — added: O-IN-Bench (o-in-bench); introduces native audio-video spoken-intention evaluation for general-purpose omni-modal models, with separate request, content and silence judgments."
-    },
-    {
-      "id": "2611.22480",
-      "title": "RehearsalBench: Can AI Predict What Happens When You Change a Company?",
-      "abstract": "Organizations increasingly ask AI systems what will happen if they change how they operate: which work to automate, which team to resize, what a voice agent will do to waiting times. We introduce RehearsalBench, a benchmark that measures whether AI models can diagnose an operation, choose an intervention, and forecast its consequences. Each model is placed in a simulated bank contact center fitted to real call-level records, sees only what a manager would see, and submits a plan and forecasts that are then played out across 200 seeded futures and three plausible versions of the organization. Decisions are scored in dollars at the stakeholders' stated valuations; forecasts are scored on the effect of each change relative to doing nothing. Ten models made 280 attempts across 14 organizations. The best model, GPT-6 Astra, improved on doing nothing by 6.8% of the no-change cost and made 77% less forecast error than a forecaster who always predicts no effect. On average, every model forecast the direction of every specified effect correctly, but models erred on the size of the same effects in the same direction, overstating a voice agent's effect on repeat contacts about five-fold. No model ever recommended holding off when doing nothing was the right choice. To test external validity, twelve models forecast 33 real organizational changes with known outcomes. Under verdict rules fixed in advance, the benchmark's forecast ranking agreed with the real-world ranking (Spearman $ρ= 0.92$, 95% lower bound 0.50). We report the result alongside an inconclusive first test, the analysis choices made after outcomes were seen, and evidence that part of the agreement reflects how well models size their uncertainty.",
-      "published": "2026-11-17T09:38:01Z",
-      "authors": [
-        "Mika Siddiqui",
-        "Tharaka Perera"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.22480",
-      "score": 39,
-      "status": "reviewed — out of scope: the evaluated LLMs read management reports and submit operational plans and forecasts; voice agents are simulated interventions, not evaluated speech-input/output systems (Sections 4.2 and 5)."
-    },
-    {
-      "id": "2611.22704",
-      "title": "Social Signal Bench: Evidence-Weighted Evaluation of Co-occurring Social Signals in Video and Audio",
-      "abstract": "Recognizing social signals such as interest and hesitation requires interpreting context-dependent behaviors that may co-occur in conversation. Existing affective computing benchmarks rarely evaluate such co-occurring signals, and conventional multi-label F1 overlooks semantic relationships and annotator disagreement. We introduce Social Signal Bench, a 47-hour densely annotated benchmark for the evaluation of social signal recognition and engagement, comprising two datasets: Social Signal Bench Video (25 hours), covering ten social signals in audiovisual recordings, and Social Signal Bench Audio (22 hours), covering six signals in audio-only recordings. Each dataset pairs a public training set of online conversational video, of which 10 hours are expert-annotated and the remainder pseudo-labeled, with a private expert-labeled test set spanning four conversational domains. We also propose Evidence-Weighted F1 (EW-F1), which weights reference labels by annotator evidence and assigns graded credit to semantically related predictions through optimal per-clip matching. Controlled perturbations demonstrate that EW-F1 distinguishes semantically related errors from unrelated ones, unlike conventional F1. Under a shared evaluation protocol, 7B open models post-trained on Social Signal Bench outperform general-purpose frontier models on video and match them on audio.",
-      "published": "2026-11-17T12:49:04Z",
-      "authors": [
-        "Siddharth Ravi",
-        "Anders R. Bargum",
-        "Hugo Anselme",
-        "Patrizio Cugia di Sant'Orsola",
-        "Alberto Cardaci",
-        "Flora Kincso Parragi",
-        "Vincent Borowiec",
-        "Line H. Clemmensen"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.22704",
-      "score": 21,
-      "status": "reviewed — added: Social Signal Bench (social-signal-bench); introduces audio and audiovisual social-signal evaluation for general-purpose multimodal models, with separate modality-specific tests."
-    },
-    {
-      "id": "2611.17955",
-      "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
-      "abstract": "Web agents powered by large language and vision-language models are increasingly applied to realistic browser work that spans heterogeneous applications, multimodal content, and stateful workflows. However, existing reproducible web-agent benchmarks cover only a small number of web applications drawn from a few software categories, and restrict modality to text and vision. Live benchmarks broaden site coverage but sacrifice reproducibility, since pages and data drift between runs. Moreover, existing benchmarks do not meaningfully evaluate whether agents can understand and use audio and video content embedded within web tasks. To address these gaps, we introduce WebArena-Pro, a benchmark comprising 300 tasks across 20 self-hosted web applications in six domain categories, spanning distinct interface conventions, workflows, and data models. Across the evaluated agents, the best performance is achieved by both Codex with GPT 6.1 Sol and Claude Code with Claude Opus 5.5 at 62.3%, followed by OpenCode with Kimi 3.1 Pro at 60.7%. The strongest GenericAgent configurations, Gemini 3.1 Pro omni and Gemma4 31B, both achieve 30.3%. Among reproducible, human-curated web agent benchmarks, WebArena-Pro provides the broadest application coverage and the most comprehensive multimodal support to date. The benchmark treats audio and video as core observations alongside text and vision, with dedicated actions for extracting information from each. WebArena-Pro runs each task in isolation and supports reproducible, parallel evaluation. Tasks are authored through a dedicated annotator interface, filtered by LLM-assisted triage, and finally validated by humans before release. Project page: https://webarena-pro.github.io",
-      "published": "2026-11-13T09:44:48Z",
-      "authors": [
-        "Imene Kerboua",
-        "Fatemeh Pesaran Zadeh",
-        "Xing Han Lù",
-        "Weijian Qi",
-        "Alexander Miller",
-        "Junyi Song",
-        "Yunjia Tian",
-        "Dongjin Kang"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.17955",
-      "score": 33,
-      "status": "reviewed — added: WebArena-Pro (webarena-pro); introduces an evaluation set or protocol used with general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.19202",
-      "title": "Omni-Workspace: Benchmarking Omni-Modal AI Assistants on Multimodal Workspace Tasks",
-      "abstract": "Omni-modal agents are expected to move beyond multimodal understanding toward completing complex tasks in realistic multimodal environments. In these settings, information is distributed across heterogeneous files and modalities, with cross-file and cross-modal dependencies requiring agents to continually coordinate perception, reasoning, and tool use as newly gathered evidence informs subsequent actions. However, existing omni-modal benchmarks primarily focus on multimodal perception and understanding, leaving complex task completion through sustained interaction with multimodal workspaces underexplored. We introduce Omni-Workspace, a benchmark comprising 380 deep-research-style tasks across four multimodal workspace types and two difficulty levels. These tasks require agents to inspect and process workspace files, retrieve external information when needed, integrate evidence across files and modalities, and produce artifacts satisfying explicit requirements. Evaluating 18 representative models reveals limitations in long-horizon multimodal workspace execution, with the best model scoring only 65.93 on average. Further analysis identifies multimodal context inflation and task-state drift as recurring challenges. Motivated by these findings, we further propose OmniFocus, a lightweight approach combining multimodal working-memory management with explicit task-state tracking to improve performance and efficiency. Omni-Workspace advances the evaluation and development of omni-modal agents toward autonomous completion of complex tasks in multimodal workspaces.",
-      "published": "2026-11-14T06:49:09Z",
-      "authors": [
-        "Yuhao Wang",
-        "Yucheng Zhao",
-        "Yiran Zhong",
-        "Feida Zhu",
-        "Hongcheng Liu",
-        "Qichao Wang",
-        "Ming Ma",
-        "Yu Wang"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.19202",
-      "score": 27,
-      "status": "reviewed — added: Omni-Workspace (omni-workspace); introduces an evaluation set or protocol used with general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.21001",
-      "title": "Does the Voice Matter? Evaluating Frustration Detection on Deployed Clinical Voice-Agent Calls",
-      "abstract": "Autonomous voice agents now conduct routine clinical follow-up calls, so some automated triage is unavoidable. A patient becoming frustrated is one thing that triage should catch. These systems typically read only the transcript the speech-to-text stage produces, not the voice, and whether that is enough is largely untested on real clinical speech. We study per-turn frustration detection on real patient calls from a deployed clinical voice agent: 150 turns from six calls labelled by three annotators, with a length-matched acted corpus as a control, and 714 turns from 30 calls. Patient turns are overwhelmingly short: across the deployed calls, roughly 59% are one or two words, against 13% in the full acted corpus, and a corpus accuracy gap remains even after the acted set is length-matched. On one-word turns, transcript-only detection does not exclude chance. Across five audio-capable language models, the transcript flags 3 or 4 of the 39 frustrated one-word turns in the 30 calls, and a classifier given only the word count reaches 57.3%. Whether audio helps depends on the model and on the instruction. Asked to attend to delivery, two Gemini 2.5 models gain 3.0 pp over the transcript across 30 calls (-1.0 to 7.5 pp). Of the turns they confidently clear, 6.9% were in fact frustrated for audio against 13.0% for the transcript, a difference of 6.1 pp (2.2 to 10.4 pp). Across the 30 calls, given one prompt identical for both inputs, no model's audio-text interval excludes zero. Under the input-specific prompts, a newer Gemini model and two smaller open models do worse with audio than with the transcript (-3.5, -8.6 and -10.6 pp). A WavLM probe trained on the clinical calls matches the best prompted model overall (71.6%) but misses every frustrated one-word turn in the 24 added calls. When a patient's turn is short, the transcript alone is not enough to rule out frustration.",
-      "published": "2026-11-16T12:27:56Z",
-      "authors": [
-        "Annika Michael",
-        "Zachary Ellis",
-        "Yuxiang Zhou",
-        "Samuel Thio",
-        "Yajie Vera He",
-        "Spencer Hazel",
-        "Jared Joselowitz"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.21001",
-      "score": 27,
-      "status": "reviewed — added: Clinical Voice-Agent Frustration Evaluation (clinical-frustration-evaluation); introduces an evaluation set or protocol used with general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.18112",
-      "title": "Any Channel Count, One Token Stream: Incorporating Spatial Audio Understanding and Reasoning into Large Audio-Language Models",
-      "abstract": "Audio phase relations encode source locations, yet existing large audio-language models (LALM) reduce audio to single-channel content to stabilise general audio understanding, leaving spatial information for direction, distance, and source-relation questions unused. We present SpheraAudio, which accepts recordings with any channel count -- mono, stereo, First-Order Ambisonics (FOA), or higher -- and maps them into a single token stream. A spatial encoder turns complex multichannel spectra into spatial tokens interleaved with audio tokens at corresponding temporal positions. Spatial Multimodal RoPE (SMRoPE) makes each token's modality identity and temporal slot visible to rotary attention without altering the language model's original RoPE. Training runs in three stages -- spatial-encoder pretraining, projector alignment, and joint supervised-and-reinforcement learning -- progressing from geometric supervision to language-based spatial decisions, with answers trained as explicit spatial chain-of-thought: step-by-step geometric reasoning over the heard scene. Current benchmarks tie questions to a fixed channel-count format and score answers without spatial reasoning evidence. We introduce SpheraQA, which spans mono, stereo, and FOA recordings and organises questions hierarchically from single-attribute perception through cross-source relations to multi-step reasoning, scored programmatically against simulated scene geometry and real-recording annotations with step-by-step solution references. Across SpheraQA and public spatial-audio benchmarks, SpheraAudio sets a new performance standard for spatial audio understanding. It supports high-precision localisation, tracking, and reasoning over static and moving sound sources while preserving strong general-audio capabilities. We will release code, SpheraQA, and evaluation metrics to support reproducibility.",
-      "published": "2026-11-13T12:35:41Z",
-      "authors": [
-        "Yuhuan You",
-        "Wenxiang Guo",
-        "Zhifang Guo",
-        "Yuxuan Wang",
-        "Jin Xu"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.18112",
-      "score": 24,
-      "status": "reviewed — added: SpheraQA (spheraqa); introduces an evaluation set or protocol used with general-purpose audio/spoken models."
-    },
-    {
-      "id": "2611.17573",
-      "title": "CamSpokenNLI: A Pilot Resource for Cross-Variety Transfer Evaluation in Cameroon Pidgin English and Camfranglais",
-      "abstract": "Cameroon Pidgin English (a West African Pidgin English variety) and Camfranglais are widely used in Cameroon, yet to our knowledge, neither has a dedicated spoken Natural Language Inference (NLI) resource. We introduce CamSpokenNLI, a pilot dataset of 114 scenario-matched spoken NLI items in each variety (228 in total), recorded by one native speaker from Buea. Each item pairs premise audio and text with a hypothesis, an NLI label, and English glosses. The author assigned labels, so the dataset is an exploratory resource rather than a mature benchmark. The NLI experiments use the reference text; the audio is evaluated separately. XLM-RoBERTa baselines with five-fold item-level cross-validation reach 44.7% on Pidgin and 46.2% on Camfranglais (chance 33.3%). Still, neither is statistically distinguishable from hypothesis-only input, so hypothesis wording may account for much of the accuracy. Under disjoint-item cross-variety transfer, where a test item's counterpart is never seen in training, accuracy is 40.1% (Pidgin to Camfranglais) and 45.6% (Camfranglais to Pidgin). A counterpart-leak audit raises this to 60-64%, illustrating how counterpart leakage can overstate transfer. Zero-shot Whisper transcription of the recordings performs poorly: the best word error rates are 66.6% for Pidgin and 45.5% for Camfranglais, and with automatic language identification, Whisper Large-v3 labels 93 of 114 Pidgin recordings as Yoruba or Swahili. Together, the results suggest that such resources need disjoint-item evaluation and hypothesis-only controls, and that speech recognition must be adapted to these varieties before spoken NLI can be tested end to end.",
-      "published": "2026-11-12T22:51:31Z",
-      "authors": [
-        "Tiani Pekins Ebika"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.17573",
-      "score": 21,
-      "status": "reviewed — out of scope: the NLI experiments use reference text with XLM-RoBERTa, and audio is evaluated separately with Whisper ASR; no general-purpose spoken-LLM or end-to-end spoken-NLI evaluation is reported (Sections 3–5)."
-    },
-    {
-      "id": "2611.20725",
-      "title": "Post-fusion Event-aware Time-Frequency Refinement for Audio Moment Retrieval",
-      "abstract": "Audio Moment Retrieval (AMR) aims to locate the temporal segment within a long audio recording that semantically corresponds to a natural-language query. This task is particularly challenging because query-related audio events are often sparsely distributed and embedded in complex acoustic environments, where background sounds and acoustically similar events can easily obscure the target moments. Existing methods mainly strengthen audio-text semantic interaction to enhance the query-related information in audio frames, but seldom refine the resulting audio representations before temporal localization, limiting their ability to accurately distinguish target events from irrelevant acoustic interference. To address this issue, we propose ETR-AMR, a post-fusion event-aware time-frequency refinement framework for AMR. Specifically, an event-aware time-frequency refinement (ETR) strategy is proposed after audio-text interaction to refine fused audio frame features before temporal moment localization. ETR consists of two complementary mechanisms: time frame gating and frequency refinement. The time frame gating mechanism estimates frame-wise event relevance to emphasize query-related audio frames and suppress redundant temporal responses, while frequency refinement applies learnable time-frequency reweighting to enhance discriminative event-related frequency patterns and reduce background-dominant interference. By jointly refining fused audio frame features in the temporal and frequency domains, ETR produces more discriminative event-aware features for accurate temporal boundary prediction. Experiments on four AMR datasets demonstrate that ETR-AMR achieves superior performance compared with existing methods, especially on the high-quality CASTELLA benchmark. Duration-wise analysis further confirms the effectiveness of ETR for medium and long audio moments.",
-      "published": "2026-11-16T08:31:04Z",
-      "authors": [
-        "Feiyang Xiao",
-        "Li'ang Luo",
-        "Kejia Zhang",
-        "Qiaoxi Zhu",
-        "Guangjun He",
-        "Pengming Feng",
-        "Jian Guan"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.20725",
-      "score": 21,
-      "status": "reviewed — out of scope: proposes an audio moment retrieval method evaluated on existing datasets, including CASTELLA; it does not introduce a new general-purpose spoken-LLM benchmark (Section 3.1)."
     }
   ],
-  "warnings": [
-    "query failed: HTTP Error 429: Unknown Error",
-    "query failed: HTTP Error 429: Unknown Error"
-  ]
+  "warnings": []
 }
