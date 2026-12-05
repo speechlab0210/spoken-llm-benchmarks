@@ -2,63 +2,73 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 421,
- "admitted": 127,
+ "admitted": 129,
  "entries": [
   {
    "id": "2612.06184",
    "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
    "published": "2026-12-03T18:10:17Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: DarijaEEG benchmarks EEG-based imagined/articulated-word decoding with signal representations and convolutional networks, not audio-input/output general-purpose spoken LLMs"
   },
   {
    "id": "2612.05869",
    "title": "TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks",
    "published": "2026-12-03T15:05:22Z",
    "score": 30,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: revises TurnBench scoring using voice-activity rules, VAP and logistic-regression turn detectors; no general-purpose spoken LLM is evaluated"
   },
   {
    "id": "2612.05860",
    "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
    "published": "2026-12-03T14:56:10Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: audioDIME adapts an attribution method and analyzes two models on the existing HumMusQA benchmark; it does not introduce a separate benchmark or standardized evaluation suite"
   },
   {
    "id": "2612.05855",
    "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
    "published": "2026-12-03T14:55:04Z",
    "score": 39,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "included — PunctumOmni-Bench: human-reviewed audiovisual questions with joint answer correctness and temporal evidence grounding for general omni models",
+   "catalogue_id": "punctumomni-bench"
   },
   {
    "id": "2612.05554",
    "title": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection",
    "published": "2026-12-03T12:08:30Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: TurnMaster evaluates dedicated end-of-turn detectors and streaming Conformer-Transducers, not general-purpose spoken LLMs"
   },
   {
    "id": "2612.04743",
    "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
    "published": "2026-12-02T23:21:47Z",
    "score": 36,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: FonBench evaluates dedicated Fongbe speech-recognition systems using transcription and tone errors, not general-purpose spoken LLMs"
   },
   {
    "id": "2612.04598",
    "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
    "published": "2026-12-02T20:21:39Z",
    "score": 42,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "included — AudioAgentBench: fixed-trace multi-turn speech-agent evaluation with tool use, state tracking and matched synthetic/human recordings",
+   "catalogue_id": "audioagentbench"
   },
   {
    "id": "2612.04530",
    "title": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
    "published": "2026-12-02T19:06:58Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: GASA evaluates specialized text-to-audio sound generators; audio-language models serve as judges rather than the target general-purpose spoken systems"
   },
   {
    "id": "2612.03656",
@@ -74,14 +84,16 @@
    "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
    "published": "2026-12-02T08:39:13Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: NativeFOA-Bench evaluates specialized spatial-audio editing, separation and reconstruction systems, not general-purpose spoken LLMs"
   },
   {
    "id": "2612.02824",
    "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
    "published": "2026-12-01T21:59:17Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Coh-Metrix is a linguistic text-analysis resource evaluated on written text; parliamentary speeches are analyzed as text, without spoken-LLM audio input/output"
   },
   {
    "id": "2612.02084",

@@ -28393,6 +28393,58 @@
     }
    ],
    "verify_note": "PDF v1 page 1 names and superscripts visually checked against HTML. Zihao Chen (Doshisha) and Frederic Li (DFKI) are equal contributors; the single lead uses the first listed author. Last author Kimiaki Shirahama is Doshisha. No country is printed. Current schema otherwise inherits headquarters for unknown occurrences, so geography is withheld without inventing a location."
+  },
+  "audioagentbench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 7,
+   "institutions": [
+    {
+     "inst": "the-intelligence-company",
+     "raw": "The Intelligence Company",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Author block visually checked in v1 PDF page 1 against HTML. All authors share this affiliation. No country is printed; geographic counting is withheld rather than inheriting a guessed headquarters."
+  },
+  "punctumomni-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 5,
+   "institutions": [
+    {
+     "inst": "aalto-university",
+     "raw": "Aalto University",
+     "unit": "Department of Computer Science",
+     "country": "FI",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": "Finland",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Author block visually checked in v1 PDF page 1 against HTML. All authors share this affiliation. Finland is printed; no city is printed."
   }
  },
  "models": {
@@ -34717,6 +34769,90 @@
    "evidence_url": "https://arxiv.org/html/2612.03656v1#A5.SS4",
    "evidence_quote": null,
    "note": "Section E.4 specifies WhisperX large-v3 (float16), pyannote VAD and wav2vec2 word alignment; clip-cropped timestamped transcript is passed to Qwen3-32B with thinking disabled. This is a pipeline of third-party components, not a new single releasing institution. The exact ASR configuration is retained rather than merged with generic Whisper cascades."
+  },
+  "ultravox-v0-7": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "fixie-ai",
+     "unit": null,
+     "raw": "Fixie.ai",
+     "lead": true,
+     "country": "US",
+     "city": "Seattle",
+     "lat": 47.66,
+     "lon": -122.31,
+     "placed": "default"
+    }
+   ],
+   "evidence_url": "https://github.com/fixie-ai/ultravox",
+   "evidence_quote": "Ultravox 0.7",
+   "note": "Official Fixie repository lists the 0.7 release. AudioAgentBench evaluates the hosted v0.7 service with service-supplied speech; checkpoint size is not specified. Kept separate from unversioned Ultravox. Existing institution normalization retained."
+  },
+  "nova-2-sonic": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "amazon",
+     "unit": null,
+     "raw": "Amazon",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-sonic.html",
+   "evidence_quote": "Nova 2 Sonic is Amazon's speech-to-speech foundation model",
+   "note": "AudioAgentBench names Nova Sonic 2; the official name is Nova 2 Sonic. Closed service internals remain unverified. Builder identity verified from its own official documentation; existing institutional country normalization retained, no new city added."
+  },
+  "glm-realtime-flash": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "zhipu-ai",
+     "unit": null,
+     "raw": "Zhipu AI",
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://github.com/MetaGLM/glm-realtime-sdk/blob/main/GLM-Realtime-doc-for-llm.md",
+   "evidence_quote": "智谱AI开放平台",
+   "note": "The official realtime SDK documents audio/text IO on the BigModel platform. Flash is the evaluated service name in AudioAgentBench; do not inherit GLM-4-Voice architecture or Tsinghua co-builder attribution. Builder identity verified from its own official documentation; existing institutional country normalization retained, no new city added."
+  },
+  "cascade:whisper-large-v3-turbo-gpt-4o": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.04598v1#A10",
+   "evidence_quote": null,
+   "note": "AudioAgentBench Appendix J: Whisper large-v3-turbo transcripts passed to GPT-4o. Synthetic/human input tracks are separate; original-text rows are excluded. A composite ASR/text pipeline has no single releasing institution."
+  },
+  "cascade:whisper-large-v3-turbo-gemini-2-5-flash": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.04598v1#A10",
+   "evidence_quote": null,
+   "note": "AudioAgentBench Appendix J: Whisper large-v3-turbo transcripts passed to Gemini 2.5 Flash. Synthetic/human input tracks are separate; original-text rows are excluded. A composite ASR/text pipeline has no single releasing institution."
+  },
+  "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.04598v1#A10",
+   "evidence_quote": null,
+   "note": "AudioAgentBench Appendix J: Whisper large-v3-turbo transcripts passed to Qwen2.5-72B-Instruct. Synthetic/human input tracks are separate; original-text rows are excluded. A composite ASR/text pipeline has no single releasing institution."
   }
  }
 }

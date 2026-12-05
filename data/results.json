@@ -166536,6 +166536,1334 @@
       "value": 0.9264,
       "source": "arXiv:2612.03656v1 Table 1 (PDF p8), Cascade ASR + Qwen3-32B row, BERTScore F1 (0–1) column; 1,974 clips, timestamped ASR transcript. Section 3.3 defines per-clip means and Hungarian caption matching; Section E.4 defines inference. No task-specific SFT/GRPO.",
       "source_url": "https://arxiv.org/pdf/2612.03656v1#page=8"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 80.3,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 80.3 +/- 2.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 82.1,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 60.2,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 86.4,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 86.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 75.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 80.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Ultravox v0.7 row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 78.2,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 78.2 +/- 2.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 79.6,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 56.2,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 82.0,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 86.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 63.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 75.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 2.5 Flash row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 78.1,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 78.1 +/- 2.4 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 80.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 47.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 87.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 87.6,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 68.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 74.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Grok Realtime row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 77.1,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 77.1 +/- 2.6 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 79.4,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 61.4,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 81.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 84.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 68.4,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 71.0,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GPT Realtime row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 73.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 73.9 +/- 3.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 75.3,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 55.8,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 76.5,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 82.5,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 61.3,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 70.3,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Gemini 3.1 Flash row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 60.8,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 60.8 +/- 2.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 63.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 44.1,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 60.0,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 75.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 39.8,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 61.6,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), Nova Sonic 2 row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "All-run overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 39.4,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, All-run overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol. Reported mean 39.4 +/- 2.7 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Core overall pass rate (%) [continuous; mixed TTS/human]",
+      "value": 38.7,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, Core overall column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Tool use pass rate (%) [continuous; mixed TTS/human]",
+      "value": 19.3,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, Tool use column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Instruction following pass rate (%) [continuous; mixed TTS/human]",
+      "value": 32.9,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, Instruction following column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "KB grounding pass rate (%) [continuous; mixed TTS/human]",
+      "value": 53.4,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, KB grounding column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "State tracking pass rate (%) [continuous; mixed TTS/human]",
+      "value": 16.6,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, State tracking column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Ambiguity handling pass rate (%) [continuous; mixed TTS/human]",
+      "value": 39.8,
+      "source": "arXiv:2612.04598v1 Table 3 (PDF p7), GLM Realtime Flash row, Ambiguity handling column. Overall: 60 runs/system, 420 total; diagnostic dimensions: 408-run subset. Core pools applicable tool/instruction/KB judgments. Default paper judge and conditional penalty protocol.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#S5.T3"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 27.8,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), GPT Realtime row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 59.4,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), GPT Realtime row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gpt-realtime",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 2.14,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), GPT Realtime row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 29.0,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Ultravox v0.7 row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 52.0,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Ultravox v0.7 row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "ultravox-v0-7",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 1.79,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Ultravox v0.7 row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 31.5,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Gemini 3.1 Flash row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 55.9,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Gemini 3.1 Flash row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-3-1-flash",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 1.77,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Gemini 3.1 Flash row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 32.6,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Gemini 2.5 Flash row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 57.6,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Gemini 2.5 Flash row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "gemini-live-2-5",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 1.77,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Gemini 2.5 Flash row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 32.3,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Grok Realtime row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 55.9,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Grok Realtime row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "grok",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 1.73,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Grok Realtime row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 45.2,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Nova Sonic 2 row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 74.6,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Nova Sonic 2 row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "nova-2-sonic",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 1.65,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), Nova Sonic 2 row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Next-turn failure after pass (%) [continuous; mixed TTS/human]",
+      "value": 73.6,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), GLM Realtime Flash row, Next-turn failure after pass (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Next-turn failure after fail (%) [continuous; mixed TTS/human]",
+      "value": 87.9,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), GLM Realtime Flash row, Next-turn failure after fail (%) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "glm-realtime-flash",
+      "metric": "Cascade lift (ratio) [continuous; mixed TTS/human]",
+      "value": 1.2,
+      "source": "arXiv:2612.04598v1 Table 10 (PDF p15), GLM Realtime Flash row, Cascade lift (ratio) column. 408-run diagnostic subset. Lift is P(next fail | fail)/P(next fail | pass); low lift can coexist with high baseline failure and is not itself better recovery.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A7.T10"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Overall pass rate (%) [continuous; ASR (TTS)]",
+      "value": 74.4,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (TTS) row, Overall column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 74.4 +/- 4.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Tool use pass rate (%) [continuous; ASR (TTS)]",
+      "value": 55.9,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (TTS) row, Tool use column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 55.9 +/- 9.4 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Instruction following pass rate (%) [continuous; ASR (TTS)]",
+      "value": 76.4,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (TTS) row, Instruction following column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 76.4 +/- 6.4 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "KB grounding pass rate (%) [continuous; ASR (TTS)]",
+      "value": 83.9,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (TTS) row, KB grounding column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 83.9 +/- 4.5 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Ambiguity handling pass rate (%) [continuous; ASR (TTS)]",
+      "value": 56.2,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (TTS) row, Ambiguity handling column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 56.2 +/- 12 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "State tracking pass rate (%) [continuous; ASR (TTS)]",
+      "value": 73.3,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (TTS) row, State tracking column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 73.3 +/- 7.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Overall pass rate (%) [continuous; ASR (human)]",
+      "value": 69.4,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (human) row, Overall column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 69.4 +/- 4.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Tool use pass rate (%) [continuous; ASR (human)]",
+      "value": 49.7,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (human) row, Tool use column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 49.7 +/- 8.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Instruction following pass rate (%) [continuous; ASR (human)]",
+      "value": 72.1,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (human) row, Instruction following column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 72.1 +/- 5.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "KB grounding pass rate (%) [continuous; ASR (human)]",
+      "value": 82.4,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (human) row, KB grounding column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 82.4 +/- 3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "Ambiguity handling pass rate (%) [continuous; ASR (human)]",
+      "value": 55.8,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (human) row, Ambiguity handling column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 55.8 +/- 8.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gpt-4o",
+      "metric": "State tracking pass rate (%) [continuous; ASR (human)]",
+      "value": 58.8,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), GPT-4o / ASR (human) row, State tracking column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 58.8 +/- 6.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Overall pass rate (%) [continuous; ASR (TTS)]",
+      "value": 73.1,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (TTS) row, Overall column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 73.1 +/- 6.5 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Tool use pass rate (%) [continuous; ASR (TTS)]",
+      "value": 54.6,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (TTS) row, Tool use column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 54.6 +/- 10.2 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Instruction following pass rate (%) [continuous; ASR (TTS)]",
+      "value": 74.6,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (TTS) row, Instruction following column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 74.6 +/- 7.6 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "KB grounding pass rate (%) [continuous; ASR (TTS)]",
+      "value": 87.3,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (TTS) row, KB grounding column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 87.3 +/- 5.7 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Ambiguity handling pass rate (%) [continuous; ASR (TTS)]",
+      "value": 78.0,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (TTS) row, Ambiguity handling column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 78 +/- 8.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "State tracking pass rate (%) [continuous; ASR (TTS)]",
+      "value": 56.0,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (TTS) row, State tracking column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 56 +/- 11.5 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Overall pass rate (%) [continuous; ASR (human)]",
+      "value": 74.5,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (human) row, Overall column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 74.5 +/- 3.9 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Tool use pass rate (%) [continuous; ASR (human)]",
+      "value": 55.6,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (human) row, Tool use column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 55.6 +/- 6.6 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Instruction following pass rate (%) [continuous; ASR (human)]",
+      "value": 75.5,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (human) row, Instruction following column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 75.5 +/- 5.4 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "KB grounding pass rate (%) [continuous; ASR (human)]",
+      "value": 88.5,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (human) row, KB grounding column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 88.5 +/- 2.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "Ambiguity handling pass rate (%) [continuous; ASR (human)]",
+      "value": 75.5,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (human) row, Ambiguity handling column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 75.5 +/- 6.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-gemini-2-5-flash",
+      "metric": "State tracking pass rate (%) [continuous; ASR (human)]",
+      "value": 58.5,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Gemini 2.5 Flash / ASR (human) row, State tracking column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 58.5 +/- 7.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Overall pass rate (%) [continuous; ASR (TTS)]",
+      "value": 64.0,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (TTS) row, Overall column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 64 +/- 10.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Tool use pass rate (%) [continuous; ASR (TTS)]",
+      "value": 28.0,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (TTS) row, Tool use column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 28 +/- 10.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Instruction following pass rate (%) [continuous; ASR (TTS)]",
+      "value": 66.4,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (TTS) row, Instruction following column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 66.4 +/- 11.1 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "KB grounding pass rate (%) [continuous; ASR (TTS)]",
+      "value": 76.1,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (TTS) row, KB grounding column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 76.1 +/- 10.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Ambiguity handling pass rate (%) [continuous; ASR (TTS)]",
+      "value": 65.8,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (TTS) row, Ambiguity handling column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 65.8 +/- 12.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "State tracking pass rate (%) [continuous; ASR (TTS)]",
+      "value": 49.8,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (TTS) row, State tracking column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 49.8 +/- 13.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Overall pass rate (%) [continuous; ASR (human)]",
+      "value": 57.3,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (human) row, Overall column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 57.3 +/- 6.2 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Tool use pass rate (%) [continuous; ASR (human)]",
+      "value": 23.5,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (human) row, Tool use column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 23.5 +/- 6 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Instruction following pass rate (%) [continuous; ASR (human)]",
+      "value": 60.0,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (human) row, Instruction following column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 60 +/- 6.6 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "KB grounding pass rate (%) [continuous; ASR (human)]",
+      "value": 73.0,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (human) row, KB grounding column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 73 +/- 5.8 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "Ambiguity handling pass rate (%) [continuous; ASR (human)]",
+      "value": 52.9,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (human) row, Ambiguity handling column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 52.9 +/- 8.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "cascade:whisper-large-v3-turbo-qwen2-5-72b-instruct",
+      "metric": "State tracking pass rate (%) [continuous; ASR (human)]",
+      "value": 44.4,
+      "source": "arXiv:2612.04598v1 Table 11 (PDF p16), Qwen2.5-72B-Instruct / ASR (human) row, State tracking column. Whisper large-v3-turbo transcription; 30 runs per model/input condition, same tools/KB and default paper judge. No original-text control merged. Reported mean 44.4 +/- 7.4 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A10.T11"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [ConversationBench; continuous; mixed TTS/human]",
+      "value": 27.9,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ConversationBench row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 27.9 +/- 12.9 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [ConversationBench; continuous; mixed TTS/human]",
+      "value": 42.9,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ConversationBench row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [ConversationBench; continuous; mixed TTS/human]",
+      "value": 20.4,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ConversationBench row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [ConversationBench; continuous; mixed TTS/human]",
+      "value": 41.1,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ConversationBench row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [ConversationBench; continuous; mixed TTS/human]",
+      "value": 21.2,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ConversationBench row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [ConversationBench; continuous; mixed TTS/human]",
+      "value": 8.8,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ConversationBench row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [AppointmentBench; continuous; mixed TTS/human]",
+      "value": 27.1,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AppointmentBench row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 27.1 +/- 9.4 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [AppointmentBench; continuous; mixed TTS/human]",
+      "value": 9.3,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AppointmentBench row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [AppointmentBench; continuous; mixed TTS/human]",
+      "value": 28.8,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AppointmentBench row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [AppointmentBench; continuous; mixed TTS/human]",
+      "value": 40.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AppointmentBench row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [AppointmentBench; continuous; mixed TTS/human]",
+      "value": 70.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AppointmentBench row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [AppointmentBench; continuous; mixed TTS/human]",
+      "value": 14.7,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AppointmentBench row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [AssistantBench; continuous; mixed TTS/human]",
+      "value": 42.8,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AssistantBench row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 42.8 +/- 11 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [AssistantBench; continuous; mixed TTS/human]",
+      "value": 7.7,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AssistantBench row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [AssistantBench; continuous; mixed TTS/human]",
+      "value": 45.8,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AssistantBench row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [AssistantBench; continuous; mixed TTS/human]",
+      "value": 56.1,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AssistantBench row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [AssistantBench; continuous; mixed TTS/human]",
+      "value": 38.8,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AssistantBench row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [AssistantBench; continuous; mixed TTS/human]",
+      "value": 43.1,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), AssistantBench row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [EventBench; continuous; mixed TTS/human]",
+      "value": 33.6,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), EventBench row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 33.6 +/- 4.9 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [EventBench; continuous; mixed TTS/human]",
+      "value": 12.4,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), EventBench row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [EventBench; continuous; mixed TTS/human]",
+      "value": 32.4,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), EventBench row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [EventBench; continuous; mixed TTS/human]",
+      "value": 55.5,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), EventBench row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [EventBench; continuous; mixed TTS/human]",
+      "value": 50.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), EventBench row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [EventBench; continuous; mixed TTS/human]",
+      "value": 12.4,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), EventBench row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [GroceryBench; continuous; mixed TTS/human]",
+      "value": 47.6,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), GroceryBench row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 47.6 +/- 6.6 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [GroceryBench; continuous; mixed TTS/human]",
+      "value": 7.7,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), GroceryBench row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [GroceryBench; continuous; mixed TTS/human]",
+      "value": 58.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), GroceryBench row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [GroceryBench; continuous; mixed TTS/human]",
+      "value": 68.7,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), GroceryBench row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [GroceryBench; continuous; mixed TTS/human]",
+      "value": 51.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), GroceryBench row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [GroceryBench; continuous; mixed TTS/human]",
+      "value": 43.8,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), GroceryBench row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [ProductBench; continuous; mixed TTS/human]",
+      "value": 45.4,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ProductBench row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 45.4 +/- 3.3 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [ProductBench; continuous; mixed TTS/human]",
+      "value": 4.2,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ProductBench row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [ProductBench; continuous; mixed TTS/human]",
+      "value": 58.7,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ProductBench row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [ProductBench; continuous; mixed TTS/human]",
+      "value": 53.5,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ProductBench row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [ProductBench; continuous; mixed TTS/human]",
+      "value": 40.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ProductBench row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [ProductBench; continuous; mixed TTS/human]",
+      "value": 34.3,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), ProductBench row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Overall pass rate (%) [All six; continuous; mixed TTS/human]",
+      "value": 37.4,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), All six row, Overall column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior. Reported mean 37.4 +/- 3.7 (95% CI half-width); stored value is the mean.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Tool use pass rate (%) [All six; continuous; mixed TTS/human]",
+      "value": 14.7,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), All six row, Tool use column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Instruction following pass rate (%) [All six; continuous; mixed TTS/human]",
+      "value": 37.0,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), All six row, Instruction following column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "KB grounding pass rate (%) [All six; continuous; mixed TTS/human]",
+      "value": 50.5,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), All six row, KB grounding column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "Ambiguity handling pass rate (%) [All six; continuous; mixed TTS/human]",
+      "value": 40.1,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), All six row, Ambiguity handling column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "audioagentbench",
+      "model": "step-audio-2-mini",
+      "metric": "State tracking pass rate (%) [All six; continuous; mixed TTS/human]",
+      "value": 23.9,
+      "source": "arXiv:2612.04598v1 Table 12 (PDF p17), All six row, State tracking column. Separate locally served Step-Audio-2-mini cohort: ten runs per task (five TTS, five human), 60 total. Same task schemas and primary judge; prompt/schema configuration can affect tool behavior.",
+      "source_url": "https://arxiv.org/html/2612.04598v1#A11.T12"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "gemini-2-5-pro",
+      "metric": "Answer accuracy (%) [base; audio+video]",
+      "value": 70.79,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Gemini-2.5-Pro row, Answer accuracy (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "gemini-2-5-pro",
+      "metric": "Temporal mIoU (%) [base; audio+video]",
+      "value": 24.61,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Gemini-2.5-Pro row, Temporal mIoU (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "gemini-2-5-pro",
+      "metric": "Joint@0.5 (%) [base; audio+video]",
+      "value": 17.09,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Gemini-2.5-Pro row, Joint@0.5 (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "gemini-3-5-flash",
+      "metric": "Answer accuracy (%) [base; audio+video]",
+      "value": 70.03,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Gemini-3.5-Flash row, Answer accuracy (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "gemini-3-5-flash",
+      "metric": "Temporal mIoU (%) [base; audio+video]",
+      "value": 32.75,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Gemini-3.5-Flash row, Temporal mIoU (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "gemini-3-5-flash",
+      "metric": "Joint@0.5 (%) [base; audio+video]",
+      "value": 26.28,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Gemini-3.5-Flash row, Joint@0.5 (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "qwen2-5-omni",
+      "metric": "Answer accuracy (%) [base; audio+video]",
+      "value": 48.09,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Qwen2.5-Omni row, Answer accuracy (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "qwen2-5-omni",
+      "metric": "Temporal mIoU (%) [base; audio+video]",
+      "value": 8.08,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Qwen2.5-Omni row, Temporal mIoU (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "qwen2-5-omni",
+      "metric": "Joint@0.5 (%) [base; audio+video]",
+      "value": 2.93,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Qwen2.5-Omni row, Joint@0.5 (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "minicpm-o-4-5",
+      "metric": "Answer accuracy (%) [base; audio+video]",
+      "value": 63.52,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), MiniCPM-o-4.5 row, Answer accuracy (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "minicpm-o-4-5",
+      "metric": "Temporal mIoU (%) [base; audio+video]",
+      "value": 5.25,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), MiniCPM-o-4.5 row, Temporal mIoU (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "minicpm-o-4-5",
+      "metric": "Joint@0.5 (%) [base; audio+video]",
+      "value": 1.53,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), MiniCPM-o-4.5 row, Joint@0.5 (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "uni-moe-2-omni",
+      "metric": "Answer accuracy (%) [base; audio+video]",
+      "value": 52.04,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Uni-MoE-2.0-Omni row, Answer accuracy (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "uni-moe-2-omni",
+      "metric": "Temporal mIoU (%) [base; audio+video]",
+      "value": 13.45,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Uni-MoE-2.0-Omni row, Temporal mIoU (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "uni-moe-2-omni",
+      "metric": "Joint@0.5 (%) [base; audio+video]",
+      "value": 6.76,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Uni-MoE-2.0-Omni row, Joint@0.5 (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "qwen3-omni",
+      "metric": "Answer accuracy (%) [base; audio+video]",
+      "value": 57.78,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Qwen3-Omni row, Answer accuracy (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "qwen3-omni",
+      "metric": "Temporal mIoU (%) [base; audio+video]",
+      "value": 8.66,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Qwen3-Omni row, Temporal mIoU (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
+    },
+    {
+      "benchmark": "punctumomni-bench",
+      "model": "qwen3-omni",
+      "metric": "Joint@0.5 (%) [base; audio+video]",
+      "value": 3.32,
+      "source": "arXiv:2612.05855v1 Table 2 (PDF p5), Qwen3-Omni row, Joint@0.5 (%) column. 784 human-reviewed questions; no PunctumOmni fine-tuning. Joint requires a correct answer and temporal IoU >= 0.5. Qwen3 base is 30B-A3B-Instruct; all three metrics use the printed percent scale.",
+      "source_url": "https://arxiv.org/html/2612.05855v1#S5.T2"
     }
   ]
 }

@@ -13796,6 +13796,72 @@
       "data": "https://github.com/Frederic-Li-Hanchen/medinstructbench/tree/main/data",
       "summary": "Evaluates whether general omni models can identify and describe successive instructions in medical teaching videos. A step starts at its first appearance in narration, visible action or on-screen text; evaluation separates timing, step granularity and caption similarity.",
       "note": "Imported 36 v1 Table 1 cells for zero-shot Qwen2.5-Omni-3B/7B and two precisely specified WhisperX large-v3 + Qwen text-model cascades. Raw audio+video and timestamped transcripts remain separate. Qwen3-32B thinking is disabled; native Qwen models use 0.2 fps, greedy decoding, repetition penalty 1.2 and a 2,048-token limit. Task-specific SFT/GRPO adapters and dedicated temporal or vision-only baselines are not assigned to these base records. Caption scores average Hungarian-matched steps per clip, then clips; unmatched steps can inflate caption metrics. Merged IoU can reach 1 for a single whole-clip prediction, so it should be read alongside boundary and granularity metrics. Signed step-count difference targets zero, not the largest value. Invalid or empty outputs receive zero temporal/caption scores and zero predicted steps. Labels combine human anchors, model refinement and human verification; accepted clips were only spot-checked, and 60 test clips have no human anchor. Some comparator prompts were selected on 100 test clips. The repository provides code, annotations and model outputs; source YouTube videos are not redistributed and the experiments were not rerun. PDF affiliations are confirmed, but no occurrence countries are printed, so geographic counts exclude this entry without inferring headquarters. These captioning scores do not establish clinical safety."
+    },
+    {
+      "id": "audioagentbench",
+      "name": "AudioAgentBench",
+      "full_title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "arxiv_id": "2612.04598",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04598",
+      "aka": [],
+      "categories": [
+        "voice-agent",
+        "dialogue",
+        "instruction-following"
+      ],
+      "tasks": [
+        "spoken tool use",
+        "cross-turn state tracking",
+        "ambiguity handling",
+        "knowledge grounding",
+        "instruction following"
+      ],
+      "size": "6 fixed conversations, 221 turns (25–75 per task); matched TTS/human audio; 420 realtime runs, with 408 runs/14,907 turns in the diagnostic subset",
+      "io": "prerecorded user speech plus tool schemas and knowledge base → spoken response and structured tool events across a continuous session",
+      "metrics": [
+        "overall and dimension pass rates (%)",
+        "conditional next-turn failure (%)",
+        "cascade lift (ratio)"
+      ],
+      "code": "https://github.com/Design-Arena/audio-agent-bench",
+      "data": "https://huggingface.co/datasets/arcada-labs/audio-agent-bench-suite",
+      "summary": "Tests voice agents on scheduling, personal assistance, event planning, grocery orders, product comparison and conference assistance. A turn-level judge credits appropriately timed tool calls and attributes downstream errors to their causes, with separate rules for fabricated facts.",
+      "note": "Imported 148 v1 cells from Tables 3, 10, 11 and 12. Table 3 overall averages 60 runs per realtime system; other dimensions and cascade statistics use the 408-run diagnostic subset, excluding 12 runs without scoreable turns. Table 11 keeps Whisper large-v3-turbo transcripts from synthetic and human speech separate, with 30 runs per condition; original-text controls are not audio results. Step-Audio-2-mini has its own 60-run cohort. Source text preserves every reported 95% CI half-width. All rates remain percentages; cascade lift remains a ratio and is not a ranking of recovery quality. Continuous and golden-context rehydrated runs are not merged. Gemini 2.5/3.1 results refer to Live endpoints; Ultravox is v0.7; Grok is the paper's unversioned realtime service, not an inferred newer release. Ultravox emits text with service-supplied speech. Closed-service internals are unverified. Fixed English traces do not test adaptive users or barge-in, speaker coverage is narrow, and automated judgment has only a small human pilot. The top four overall confidence intervals overlap. The paper prints The Intelligence Company without a country; its geographic attribution is withheld. Experiments were not rerun."
+    },
+    {
+      "id": "punctumomni-bench",
+      "name": "PunctumOmni-Bench",
+      "full_title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "arxiv_id": "2612.05855",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05855",
+      "aka": [
+        "PunctumOmni"
+      ],
+      "categories": [
+        "audio-grounding",
+        "reasoning",
+        "long-form"
+      ],
+      "tasks": [
+        "audiovisual multiple-choice question answering",
+        "temporal evidence grounding",
+        "joint answer and evidence evaluation"
+      ],
+      "size": "784 human-reviewed test questions from 675 videos; separate training set of 27,672 questions from 20,767 videos",
+      "io": "video with audio plus a four-choice question → supporting temporal interval and answer option",
+      "metrics": [
+        "answer accuracy (%)",
+        "temporal mIoU (%)",
+        "Joint@0.5 (%)"
+      ],
+      "code": "https://github.com/abdurad/PunctumOmni",
+      "data": "https://huggingface.co/datasets/abdurad/PunctumOmni",
+      "summary": "Evaluates whether general omni models both answer an audiovisual question and locate the interval that supports it. The held-out, human-reviewed benchmark is separated by source videos from the training data; joint credit requires a correct answer and temporal IoU of at least 0.5.",
+      "note": "Imported 18 v1 Table 2 cells for six unadapted general omni models, keeping all three metrics on the printed percentage scale. Qwen3-Omni refers to the 30B-A3B-Instruct base, not Thinking. Task-specific PunctumOmni SFT/RL variants, visual-only systems and unmatched specialized model/agent records are not assigned to base models. Table 6 combines SFT values and base subscripts and is not treated as a single result. The dataset uses ChronusAV captions and source partitions, open-weight question generation/refinement, text-only shortcut screening and human review of a random retained test subset. Stronger answer accuracy does not establish accurate evidence grounding. The official repository confirms benchmark annotations and evaluation code are available; training annotations, video download and training/data-construction code remain forthcoming as checked 2026-12-06. Aalto University, Finland is printed; no city is inferred. Experiments were not rerun."
     }
   ]
 }

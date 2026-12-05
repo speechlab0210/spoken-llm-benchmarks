@@ -1,6 +1,11 @@
 {
  "entries": [
   {
+   "date": "2026-12-06",
+   "change": "Reviewed all 10 candidates from the recovered arXiv crawl: added AudioAgentBench and PunctumOmni-Bench; excluded eight papers outside the general spoken-LLM benchmark scope. Imported 166 source-verified result cells, preserving continuous-session cohorts, synthetic/human transcript tracks, confidence-interval context and base-versus-fine-tuned models. Added three service/version records and three precise ASR pipelines, plus two printed institutional identities without inventing cities or missing countries. Totals: 508 benchmarks, 271 model/pipeline records and 19,955 cells.",
+   "source": "arXiv:2612.04598v1 Tables 3, 10, 11, 12 (PDF pp7,15–17) and arXiv:2612.05855v1 Table 2 (PDF p5); printed author blocks (p1), official project repositories and provider model documentation."
+  },
+  {
    "date": "2026-12-04",
    "change": "Reviewed the one candidate returned by a partial arXiv crawl and added MedInstructBench. Imported 36 source-verified Table 1 cells for two zero-shot native omni models and two exact WhisperX transcript cascades. Added a distinct Qwen2.5-Omni-3B record and two composite pipeline records, keeping 3B/7B, native audio/video, transcript input and task-specific fine-tuning separate. Recorded four printed institutional identities without guessing countries. The two failed crawl queries returned HTTP 429; this review does not claim complete daily coverage. Totals: 506 benchmarks, 265 model/pipeline records and 19,789 result cells.",
    "source": "arXiv:2612.03656v1 Sections 3, 5.1–5.3, Appendix A/E.4; Table 1 (PDF p8); author block (p1). Official benchmark repository and Qwen/Qwen2.5-Omni-3B model card/license checked. No extra arXiv search query."
