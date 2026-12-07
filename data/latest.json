@@ -1,9 +1,47 @@
 {
-  "fetched_at": "2026-12-06T22:31:38Z",
+  "fetched_at": "2026-12-07T22:27:50Z",
   "window_days": 10,
-  "scanned": 111,
-  "flagged_today": 0,
+  "scanned": 106,
+  "flagged_today": 2,
   "candidates": [
+    {
+      "id": "2612.07578",
+      "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+      "abstract": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. Probing frozen hidden states across four paradigms (MiniCPM-o~4.5, Freeze-Omni, Moshi, and 13B Lychee-FD), we uncover a universal Representation--Execution Gap: internal activations already cleanly separate genuine turn transitions from distractions during both model and user speech, yet native decoders project this awareness into opposite execution errors. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing neutral frames untouched---mapped directly to native Speak<->Listen actions. Evaluated across the full DuplexAct benchmark on all four backbones, BRIDGE consistently improves turn-taking execution, joint task accuracy, and timing alignment across both conversational halves and generalizes zero-shot to unseen pragmatic conditions.",
+      "published": "2026-12-04T14:45:29Z",
+      "authors": [
+        "Haoyu Zhang",
+        "Jiajun Deng",
+        "Zongxian Yang",
+        "Yulong Chen",
+        "Zinco J",
+        "Yifan Zhang"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.07578",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.06721",
+      "title": "Rethinking Text-First Pretraining for Audio Language Models",
+      "abstract": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this sequential allocation is more effective than learning both modalities from the beginning requires a controlled comparison. We therefore compare text-first continued pretraining (CPT) with joint text--audio pretraining from scratch (SPT) under matched end-to-end training budgets. We conduct a controlled sweep over training budgets, text--audio mixture ratios, and model scales while holding the decoder-only architecture and data sources fixed across CPT and SPT. Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT. Because cumulative text--audio allocations are matched, the observed gap cannot be explained by the budget consumed by text replay alone. Instead, the results highlight the importance of when the text-only and audio-side objectives are introduced during training. SPT's advantage, however, does not appear to arise from simple positive cross-modal transfer, as the two objectives can still interfere. Together, these findings are consistent with the view that allowing both objectives to shape the model throughout training supports a better balance between text and audio capabilities. This trend extends to a Mixture-of-Experts architecture and a speech-generation objective, and persists after supervised fine-tuning on speech question answering.",
+      "published": "2026-12-04T02:24:37Z",
+      "authors": [
+        "Joosung Lee",
+        "Shukjae Choi",
+        "Cheonbok Park",
+        "Shinyoung Joo",
+        "Hwiyeol Jo",
+        "Soyoon Kim",
+        "Joonsuk Park",
+        "Jeonghoon Kim"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.06721",
+      "score": 21,
+      "status": "new — under review"
+    },
     {
       "id": "2612.04598",
       "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
@@ -996,36 +1034,6 @@
       "url": "https://arxiv.org/abs/2611.27810",
       "score": 42,
       "status": "reviewed — added: SLP-Bench (slp-bench); evaluates the factuality and consistency of acoustic claims made by general-purpose reasoning audio language models against clinician ratings."
-    },
-    {
-      "id": "2611.27059",
-      "title": "NightmareDiscourseBench: A Benchmark Dataset for Fictional Direct Discourse Identification Pipelines",
-      "abstract": "In this paper we introduce a new benchmark dataset, NightmareDiscourseBench, for testing NLP pipelines that identify forms of direct discourse in English-language fiction. We first review existing publicly available benchmarks (providing summary statistics and reviewing available metadata) for this task, identifying theoretical inconsistency and exclusive focus on speech as primary issues in this domain. We then overview our narrative theory-based framework for classifying and evaluating different forms of direct discourse, and finally describe NightmareDiscourseBench, a new benchmark test set of 12 text samples accompanied by metadata pertinent to the task of direct discourse identification.",
-      "published": "2026-11-20T03:27:29Z",
-      "authors": [
-        "Claudia Carroll",
-        "Gabi Kirilloff",
-        "Dashiell Leigh"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.27059",
-      "score": 36,
-      "status": "reviewed — out of scope: evaluates direct-discourse identification in written fiction with BookNLP; the input is text, not speech, and the evaluated pipeline is not a general-purpose spoken LLM (Sections 4–5)."
-    },
-    {
-      "id": "2611.27215",
-      "title": "Neural Defend Ranks #1 in Global Audio Deepfake Detection Benchmark - ARCAS on the Podonos Independent Leaderboard",
-      "abstract": "Commercial detectors of AI-generated audio are usually promoted with results on internal test sets that buyers cannot inspect. Independent benchmarks with private labels give a more reliable comparison. We report the results of Neural Defend's ARCAS foundation models on the Podonos audio deepfake detection benchmark, an independent leaderboard that scores commercial detection APIs and open-source detectors on one held-out set of real speech and speech from current text-to-speech and voice-cloning systems, delivered in six file formats, against labels that only Podonos holds. In the release of 29 October 2026, which covers 28 systems from 16 commercial vendors and the leading open models, ARCAS 290M and the smaller ARCAS 90M share first place, ahead of every other commercial system, including Resemble AI, Hiya, Pindrop, Hive, and Reality Defender. Both models make fewer errors than any other system by a statistically clear margin, keep false positives and false negatives in balance at their default threshold, process every submitted file without rejection, and sit on the accuracy--latency frontier of the leaderboard. As for every commercial system added since Podonos retired its API runner, the ARCAS predictions were submitted by Neural Defend and scored by Podonos against its private labels. We describe the benchmark's construction and protocol in full, reproduce the complete leaderboard and its history across five releases, and analyse error balance, statistical separation, speed, and the gap between commercial and open-source detectors. The results agree with the companion evaluation of ARCAS 290M on the complete test sets of ten public benchmarks and establish ARCAS as the most accurate AI-generated audio detector evaluated on this independent benchmark.",
-      "published": "2026-11-20T07:07:38Z",
-      "authors": [
-        "Sivashankar Selvarajan",
-        "Piyush Verma",
-        "Sumit Singh"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.27215",
-      "score": 21,
-      "status": "reviewed — out of scope: evaluates dedicated audio-deepfake detectors on the Podonos leaderboard, not general-purpose spoken LLMs (Sections 3.4 and 5.2–5.3)."
     }
   ],
   "warnings": []
