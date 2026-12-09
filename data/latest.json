@@ -1,9 +1,325 @@
 {
-  "fetched_at": "2026-12-07T22:27:50Z",
+  "fetched_at": "2026-12-09T17:55:56Z",
   "window_days": 10,
-  "scanned": 106,
-  "flagged_today": 2,
+  "scanned": 157,
+  "flagged_today": 17,
   "candidates": [
+    {
+      "id": "2612.11226",
+      "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+      "abstract": "Real-world human-robot interaction is inherently continuous, multimodal and situated: robots must perceive, communicate and act while coordinating with humans and the surrounding environment. Despite rapid progress in embodied models, few support real-time omnimodal interaction, while existing benchmarks lack closed-loop settings that jointly evaluate these capabilities. We introduce ELLSA-Bench, a closed-loop benchmark for naturalistic omnimodal human-scene-robot interaction in simulated environments. ELLSA-Bench explicitly models human behaviors through speech, body motion, gestures and lip movements, and evaluates robots across audio-visual perception, spoken communication and physical action. It comprises 40 atomic scenarios across four families and three interaction levels, covering audiovisual grounding, human-robot collaboration, concurrent communication and action and interruption-aware interaction. To capture the continuous nature of real-world interaction, we incorporate full-duplex tasks requiring robots to listen and observe while speaking and acting. For evaluation, an LLM planner is used to generate scene-grounded interaction plans and synthesize temporally coordinated dialogue, human behaviors and robot actions for scalable naturalistic interaction generation. Finally, we introduce two complementary baselines for full-duplex interaction: a streaming end-to-end audio-visual-action model and an asynchronous agent-based framework, Robo-Harness. Experimental results show that current models can perform visual perception, speech interaction and action execution, yet struggle to coordinate these modalities during interaction.",
+      "published": "2026-12-07T14:52:30Z",
+      "authors": [
+        "Renrui Zhang",
+        "Siyin Wang",
+        "Lei Ding",
+        "Siyuan Hou",
+        "Jun Wang",
+        "Chao Zhang"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.11226",
+      "score": 48,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "abstract": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
+      "published": "2026-12-07T13:00:19Z",
+      "authors": [
+        "Yijing Chen",
+        "Shaojie Zhang",
+        "Kaipeng Huang",
+        "Wenhui Tan",
+        "Ruoceng Zhang",
+        "Xin Cheng",
+        "Kaisi Guan",
+        "Pei Fu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.11004",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.10316",
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "abstract": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs. Under this protocol, we find that existing acoustic perturbation attacks lose much of their effectiveness once defenses are introduced. We therefore propose Behavioral Acoustic Cloak (Cloak), which combines a target-continuation loss that encourages a fixed affirmative response with a behavioral loss that guides the model's hidden representation toward a compliance region calibrated from refusal and compliance examples. We further show that perturbation design materially affects defense transfer: attacks with similar undefended success can behave differently when optimized in waveform versus log-Mel space or when applied to a fixed-size region versus the full utterance. With direct write access to log-Mel features, Cloak (log-Mel) achieves the highest mean attack success rate (ASR) across the four defenses on all three LALMs: 64.5% on Qwen2-Audio, 79.4% on Kimi-Audio, and 40.1% on Qwen2.5-Omni. Compared with the strongest evaluated prior baseline on each model, Cloak improves this defended-average ASR by 21.9, 42.2, and 11.4 percentage points, respectively. Our code is available at https://github.com/snooow1029/cloak.",
+      "published": "2026-12-07T04:32:14Z",
+      "authors": [
+        "Jia-Kai Dong",
+        "Zhao Xu",
+        "Tong Xie",
+        "Neiv Gupta",
+        "Cho-Jui Hsieh",
+        "Hung-yi Lee"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.10316",
+      "score": 39,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.08536",
+      "title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
+      "abstract": "Full-duplex spoken dialogue models can listen and speak simultaneously and perform well on conventional question answering. However, their hallucinations and interactive behavior under adversarial conditions remain underexplored, as models may follow turn-taking rules yet fabricate claims about unheard events or unspoken content. In this paper, we introduce HalluFDB, an English-Chinese benchmark covering four categories, i.e., semantic content, acoustic perception, interaction behavior, and safety, with 16 subcategories and 2,000 samples. Each language contains 500 attack-control pairs to measure hallucination rates and control accuracy. Our evaluation framework aligns transcripts with interaction timelines, judges content against evidence available when the model speaks, and independently checks whether the model speaks, stops, or stays silent at appropriate times. We evaluate 10 models on HalluFDB, including six open-source and four commercial models. Results reveal high hallucination rates, averaging 73.33% in English acoustic perception and 68.10% in Chinese semantic scenarios. Even when answering matched controls correctly, models still hallucinate on 56.28% of corresponding English attacks. In multi-speaker interaction, the top content model achieves only 20% response accuracy, and average silence accuracy is only 1.33%.",
+      "published": "2026-12-05T04:05:50Z",
+      "authors": [
+        "Zhisheng Zhang",
+        "Qinglin Zhang",
+        "Chong Deng",
+        "Shengbo Cai",
+        "Zewen Zhan",
+        "Dan Luo",
+        "Qian Chen",
+        "Xiangang Li"
+      ],
+      "primary_category": "eess.AS",
+      "url": "https://arxiv.org/abs/2612.08536",
+      "score": 36,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.10447",
+      "title": "BizTrans-Bench: A Traceable, Layered Benchmark for Evaluating LLM Translation in Real-World Business Scenarios",
+      "abstract": "The translation capability of large language models (LLMs) has improved rapidly, with open-source models approaching closed-source performance on major language pairs such as Chinese-English. Real business translation, however, is far more varied than existing benchmarks: inputs span plain text, structured documents, web pages, and the output of speech and text recognizers, each with distinct capability requirements. Existing benchmarks are disconnected from business scenarios and their discriminability is saturated. We propose BizTrans-Bench, to our knowledge the first benchmark that taxonomizes business translation input modalities and establishes a traceable derivation chain from business input modality to capability requirements to a layered framework to test sets. Thirteen capability items are organized into three tiers -- Base Fidelity -> Constraint Adherence -> Cognitive Understanding -- and instantiated as 14 test sets. Agents automatically build every item from real-world text with minimal human effort; cyclic enhancement rewrites candidates a strong-to-weak model panel fails to separate, and special-source subsets use real speech- and text-recognizer output without synthetic noise. Experiments on seven systems show overall-average spreads of 22.21 (ZH->EN) and 26.76 (EN->ZH) points: mainstream LLMs are saturated on the Base Fidelity tier but diverge markedly on Constraint Adherence, and the Cognitive Understanding tier is uniformly weak.",
+      "published": "2026-12-07T06:47:17Z",
+      "authors": [
+        "Yuanchang Luo",
+        "Duoyang Li",
+        "Hengchao Shang",
+        "Jiaxin Guo",
+        "Zongyao Li",
+        "Jinlong Yang",
+        "Sijing Liu",
+        "Zhanglin Wu"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.10447",
+      "score": 36,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.12091",
+      "title": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
+      "abstract": "Large Language Models (LLMs) are increasingly being used to identify discriminatory or harmful language in institutional settings, where text is often formal, legalistic, and policy-oriented. However, existing bias evaluation frameworks for LLMs largely rely on informal, synthetic, crowd-sourced or social-media-style text, creating a structural mismatch between benchmark registers and deployment registers. Across formal and informal registers, we observe a systematic failure mode, which we call the Register Polarity Flip (RPF): eight evaluated LLMs under-detect harmful bias in formal text while over-flagging neutral informal text as harmful, with consistent directionality across models. To study this failure mode, we introduce BRIDGE (Bias Register-Integrated Dataset for Generalized Evaluation), a 19,420-sentence benchmark spanning US institutional text and informal social media text under a unified three-way taxonomy of harmful, harmless, and antibias content assembled from seven open-source corpora spanning 150 years of discourse. We also introduce GRDC, a five-metric diagnostic suite for group-conditional bias evaluation, capturing recall divergence, directional consistency, polarity flips, confusion drift, and capability-conditional drift. The RPF pattern replicates when we measure on an independent external dataset (BABE + Measuring Hate Speech). Because source, era, topic, and genre are correlated in the BRIDGE benchmark, we conduct a bidirectional matched-pair control (Paired Register Effect: PRE) varying the register, which shows that the same register polarity direction persists. These findings show that current bias benchmarks can misrepresent model reliability for formal-text bias detection and motivate register-aware evaluation protocols that report stratified performance across deployment-relevant registers before LLMs are used in institutional auditing workflows.",
+      "published": "2026-12-07T21:15:09Z",
+      "authors": [
+        "Akash Bonagiri",
+        "Saee Patil",
+        "Vincent Xayasak",
+        "Clara Ogus",
+        "Varsha Sivaprakash",
+        "Angelina Lai",
+        "Shlok Khare",
+        "Setareh Rafatirad"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.12091",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.08495",
+      "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+      "abstract": "Large audio language models are increasingly specialized through lightweight LoRA adapters that are shared and loaded into trusted base models. This creates a supply-chain blind spot: users validate clean utility, but rarely test whether an adapter changes behavior under trigger-bearing audio or audio-text inputs. We study this risk for evidence-attributed audio question answering, a useful task whose evidence-seeking language gives an attacker a plausible trigger surface. We instantiate poisoned third-party audio adapters that preserve clean utility, suppress target leakage on clean and trigger-adjacent inputs, and activate under spoken or audio-text evidence triggers. On Qwen2.5-Omni-3B, the strongest variants reach 98.8-100.0% attack success across two target phrases with low clean/control leakage; the recipe also reproduces on Phi-4-MM and MiniCPM using separately trained adapters. They also pass the clean-utility checks studied here, improving over the base model and, in a blinded 300-example rating study, showing a rating-derived non-loss against the base in 71.6% of clean examples. In scoped sanitized tool-workflow case studies, triggered outputs become high-rate target actions, while clean fine-tuning only partially removes the attack. Third-party audio adapters therefore require validation of utility, leakage, and trigger-conditioned behavior together.",
+      "published": "2026-12-05T02:31:55Z",
+      "authors": [
+        "Junchi Liao",
+        "Zijia Wang",
+        "Yuchao Hou"
+      ],
+      "primary_category": "cs.CR",
+      "url": "https://arxiv.org/abs/2612.08495",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.10394",
+      "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+      "abstract": "We introduce PhyTS, a benchmark suite of precision physics time series datasets for machine learning, spanning experiments in gravitational-wave detection, dark matter searches, neutrino mass determination, and stellar variability detection. Despite their diverse physics goals, these domains share a common challenge: recovering weak, structured signals and estimating underlying physical parameters from noise-dominated measurements. Unlike standard sequence modeling benchmarks such as audio and speech, these data exhibit non-Gaussian and non-stationary noise, long-range temporal correlations, detector-specific systematics, irregular sampling, and signals that are sparse, weak, or only partially modeled. As a result, they provide a challenging testbed for evaluating whether modern AI methods can support downstream scientific inference. We provide standardized tasks, data splits, and evaluation protocols for denoising, signal recovery, and parameter inference across physics domains, along with baseline results. By unifying diverse weak-signal inference problems under a common framework, this benchmark aims to enable reproducible evaluation and accelerate the development of more robust, interpretable, and physically grounded methods for physics time series analysis.",
+      "published": "2026-12-07T05:55:46Z",
+      "authors": [
+        " PhyTS Collaboration",
+        "Benedict Armstrong",
+        "Jeroen Audenaert",
+        "Hannah P. Binney",
+        "Alice Cheng",
+        "Maarten De Vos",
+        "Luis Felipe Koehler Domingues",
+        "Allison Eto"
+      ],
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.10394",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.11348",
+      "title": "MusicJudge: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+      "abstract": "Automatic music aesthetic evaluation aims to algorithmically estimate human aesthetic judgments of music. However, existing benchmarks remain heavily skewed toward AI-generated and vocal music, which constrains model generalization to human-created and instrumental music. To address this, we introduce MusicJudge, a balanced benchmark spanning humancreated and AI-generated music across both vocal and instrumental categories. MusicJudge contains 10,532 annotated tracks (5,335 human-created and 5,197 AI-generated), comprising 7,844 vocal and 2,688 instrumental recordings balanced across diverse genres. We further propose a six-dimensional evaluation framework covering five fine-grained aspects: lyrics, melody, arrangement, singing, and mixing, plus an overall quality score. Unlike prior acoustic-centric approaches, our framework explicitly incorporates lyric quality evaluation for vocal music. Given the diversity of musical content and the subjectivity of aesthetic judgments, we establish a three-stage protocol to obtain reliable human annotations across these aesthetic dimensions. The protocol comprises independent scoring with textual rationales, score-blind revision using peer rationales, and expert adjudication. Extensive experiments demonstrate that our annotation protocol yields high correlation with expert ratings.",
+      "published": "2026-12-07T15:54:17Z",
+      "authors": [
+        "Xinda Wu",
+        "Haoyu Wang",
+        "Fangqing Teng",
+        "Zhiyu Cui",
+        "Chenyang Yang",
+        "Yiyuan Peng",
+        "Lifang Wang",
+        "Guobin Ma"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.11348",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.12131",
+      "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+      "abstract": "Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a call four times in five is not usable, and the values it writes through its tools matter as much as what it says. Cekura Bench covers 82 scenarios in two workflows, clinic scheduling and a compliance-heavy Medicare intake line. Each is a live multi-turn audio call against an agent whose tools are mock backends, so the arguments it passes are graded exactly. Interruptions, silences and noise are attached to lines of the caller's conditional script rather than to times, so a given event is scheduled at the same point in the dialogue for every system. An audit of recordings and transcripts found the scripted interruption, silence or cough executed in 460 of 468 calls. A scenario counts only when all three of its independent calls pass an outcome judge, a deterministic tool-call check and an infrastructure check (pass^3). We evaluate 11 realtime speech configurations and a cascaded reference in one shared open-source agent, over 2,952 calls. Three configurations passing 80 to 92% of scheduling scenarios on every attempt pass 4 to 9% of Medicare scenarios, and on Medicare 86% of the realtime configurations' failed calls are calls the outcome judge accepted and the tool check rejected. With a three-second pause inside a spoken phone number, 16 of 36 calls send a different number to the lookup tool, while most other scripted events co-occur with few failures. Against a cascaded reference, three realtime configurations are within statistical noise, one of them (a system we reran) numerically ahead, and the other eight score significantly lower (seven after a Holm correction). Test cases, agent code and recordings of every call are public.",
+      "published": "2026-12-07T21:49:13Z",
+      "authors": [
+        " Cekura Team",
+        "Dileep Chagam",
+        "Luis Ojeda Aguiar",
+        "Shashij Gupta"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.12131",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.12517",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "abstract": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+      "published": "2026-12-08T05:43:01Z",
+      "authors": [
+        "Jie Jin",
+        "Ziyin Ma",
+        "Min Yin",
+        "Jinyu Chen",
+        "Haigang Song",
+        "Zhaoyi Zhang",
+        "Shude Yang",
+        "Yu Yao"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.12517",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.12641",
+      "title": "Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge",
+      "abstract": "We present the UZH-CL system for the MISP 2026 Challenge on open-vocabulary, tri-modal (text, audio, and visual) query-by-example keyword spotting (QEKS). To overcome the fragility of audio-only systems in noisy environments, we replace the lightweight front-end of the official baseline with the audio and vision encoders of the Qwen3-Omni foundation model. Because the low token rate of Qwen3-Omni compresses temporal information, we introduce a learnable gated fusion module that integrates WavLM-Large features. The cross-modal matcher is optimized via a four-stage noise curriculum, culminating in a targeted out-of-vocabulary fine-tuning phase. Furthermore, we explore an alternative front-end adaptation using parameterefficient Wavelet Prompt Tuning. Evaluated on the blind Challenge Eval set, our best single model achieves an Area Under the Curve (AUC) of 0.8994 and 0.9365 on the inset and outset conditions, respectively, securing first place on the official primary ranking and demonstrating the efficacy of large-scale multimodal foundation models for keyword spotting. To support future research, our code is publicly available.",
+      "published": "2026-12-07T16:12:46Z",
+      "authors": [
+        "Lina Na",
+        "Aref Farhadipour",
+        "Teodora Vukovic",
+        "Srikanth Madikeri",
+        "Petr Motlicek",
+        "Volker Dellwo"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.12641",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.12661",
+      "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
+      "abstract": "In this paper, we propose cbias, an open-source toolkit for reproducible comparison of contextual biasing (CB) methods in automatic speech recognition (ASR). CB improves the recognition of context-specific words using a keyword list. However, existing CB methods are difficult to compare because studies differ in base ASR models, keyword lists, datasets, and evaluation metrics. To address this issue, cbias implements seven representative CB methods spanning four categories, with six methods supported on Whisper-large-v3 and five on Parakeet-CTC-0.6B. We evaluate these methods on LibriSpeech and Contextual Earnings-22 using shared keyword lists and common evaluation metrics. Our experiments reveal that the effectiveness of CB methods depends on the base ASR model, domain, and keyword list size. Methods that work well on LibriSpeech do not necessarily perform well on real-world earnings calls, and improvements in keyword recognition can come at the cost of substantial degradation in non-keyword recognition. Among the evaluated methods, LM shallow fusion consistently improves both overall and biased word error rates across the two ASR models and datasets. cbias also provides a unified API that enables researchers to evaluate new CB methods under the same conditions.",
+      "published": "2026-12-08T07:48:38Z",
+      "authors": [
+        "Taichi Nishimura",
+        "Murugan Rajenthiran",
+        "Clarence Dsouza",
+        "Amay Trivedi",
+        "Shota Nakada",
+        "Jihun Choi"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.12661",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.13543",
+      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+      "abstract": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required by conventional LoRA. The code is available at: https://github.com/ziqiwang0908/Not-All-Audio-Counts.",
+      "published": "2026-12-08T17:20:20Z",
+      "authors": [
+        "Ziqi Wang",
+        "Boyan Han",
+        "Yiwei Wang",
+        "Junsong Yuan",
+        "Yujun Cai"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.13543",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.09085",
+      "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+      "abstract": "Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k multimodal life records, including photos, audio transcripts, locations, and assistant chats, from more than 150 users over up to three months. On top of it, we build LifeTrail, a benchmark of over 1,300 multiple-choice questions spanning 16 tasks in four capabilities: personalization, memory, proactive assistance, and multimodal grounding. An agentic pipeline expands human-written seed questions into grounded questions, and every benchmark question passes cross-model validation and human review. We evaluate memory systems and retrieval methods with three answer models. Memory systems that consolidate the history perform best, yet every setting remains at least 15 points below gold evidence, which makes retrieving the relevant records the main bottleneck of personal agent systems. Agentic RAG improves factual recall over reranked multimodal RAG but lowers accuracy on personalization and updated facts. Proactive inference remains difficult even with gold evidence, and higher reasoning effort brings the largest gains on these questions. We further benchmark 22 frontier models on the challenging LifeTrail-Hard under varying reasoning effort and tool budgets. The strongest model reaches 74% accuracy, and higher reasoning effort helps more than a larger tool budget.",
+      "published": "2026-12-05T18:00:04Z",
+      "authors": [
+        "Zixuan Wang",
+        "Dayu Yue",
+        "Yilin Gui",
+        "Yufeng Zhou",
+        "Bocong Liu",
+        "Miao Liu"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.09085",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.10494",
+      "title": "Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition",
+      "abstract": "Speech emotion recognition (SER) systems lose much of their accuracy when they meet a corpus or language that was absent from training, yet the cause of this loss remains disputed. This study benchmarks eight emotional speech corpora in five languages (11,282 clips, four emotion classes) using handcrafted eGeMAPS descriptors, frozen WavLM-base+, XLS-R 300M, Whisper-small and emotion2vec-base representations, fine-tuned variants of two encoders, and a late-fusion ensemble under within-corpus, cross-corpus and leave-one-language-out (LOLO) protocols. Every result is reported under a strict protocol that uses no target information and after label-free per-corpus standardisation. Same-language source-target pairs are no easier than cross-language pairs (Holm-corrected p = 0.81-0.89), so corpus effects, not language mismatch, dominate the loss. Under an identical probe, Whisper-small reaches 70.05% unweighted average recall (UAR) in strict LOLO evaluation and outperforms WavLM-base+ (62.30%) on all eight corpora (Holm-corrected p = 0.023), whereas its lead over XLS-R (66.42%) is not statistically reliable. The emotion-specific encoder emotion2vec-base reaches only 59.38%. Fine-tuning needs 50 to 150 times more training time without improving on frozen probes, and a domain-adversarial head has no measurable effect. Label-free standardisation adds 4.8 to 10.3 points to every frozen backbone, and late fusion of Whisper and XLS-R reaches 77.3% UAR under it. SHAP cue rankings of handcrafted descriptors agree poorly across corpora (Spearman p = 0.03-0.13). Code, metadata and results are released for reproducibility.",
+      "published": "2026-12-07T07:25:13Z",
+      "authors": [
+        "M Azeem ud din Babar",
+        "Syeda Qanitah Naqvi",
+        "Haider Javed",
+        "Hafiz Arslan Ramzan",
+        "Sadia Ramzan",
+        "Ilyos Kuldoshev"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.10494",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.10902",
+      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+      "abstract": "Despite recent advances in audio-visual dense video captioning (DVC), existing benchmarks and methods remain largely restricted to short clips under five minutes. However, real-world videos often last much longer with continuous visual and auditory events, leaving long-form audio-visual DVC systematically unassessed. To bridge this gap, we introduce LongAVCap-Bench, a benchmark comprising 260 long audio-visual videos (154.7 hours total, averaging 35.7 minutes) with human-verified checklists, evaluated by SODA_m for content coverage and multi-scale Fluency for discourse coherence. Beyond evaluation, scaling existing models to long videos faces a fundamental dilemma: full-context processing either exceeds context limits or degrades caption quality due to attention dilution over excessive tokens, whereas sparse sampling inevitably misses events and details. To overcome this challenge, we propose StreamScribe, a streaming framework that processes incoming streams frame by frame and emits segment captions at detected semantic boundaries. StreamScribe couples Streaming DVC Inference to maintain a bounded, reusable KV cache over long streams with Stream-Consistent Training to align training context with streaming inference. Extensive experiments demonstrate that StreamScribe achieves state-of-the-art performance, surpassing Gemini 3.6 Flash, while its generated dense descriptions benefit downstream video question answering and generalize across diverse backbones.",
+      "published": "2026-12-07T12:00:36Z",
+      "authors": [
+        "Yuancheng Wei",
+        "Linli Yao",
+        "Lei Li",
+        "Guanyu Chen",
+        "Haojie Zhang",
+        "Hao Zhou",
+        "Fandong Meng",
+        "Xu Sun"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.10902",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.07578",
       "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
@@ -752,288 +1068,6 @@
       "url": "https://arxiv.org/abs/2611.32012",
       "score": 42,
       "status": "reviewed — out of scope: Marketing-Bench evaluates text-based web-audit agents using HTML, page search and written diagnosis/fixes; brand voice is writing style, not speech input/output (Sections 2–3). The evaluated task is not a spoken-LLM benchmark."
-    },
-    {
-      "id": "2611.31578",
-      "title": "PazaBench: Large-Scale ASR Benchmark for Low-Resource Languages in Africa",
-      "abstract": "Low-resource languages remain underrepresented in ASR benchmarks, limiting the ability to reliably assess and compare model performance. We present a large-scale benchmark for automatic speech recognition (ASR) on low-resource languages in Africa. The benchmark harmonizes six public corpora into a unified, reproducible evaluation framework and evaluates 52 state-of-the-art ASR models spanning three model architectural paradigms across 39 African languages on diverse datasets. Models are evaluated using standard accuracy and efficiency metrics, word error rate (WER), character error rate (CER), and inverse real-time factor (RTFx). This benchmark introduces architecture-aware comparison that systematically analyzes both individual models and broader model families. In addition, we quantify linguistic variance across language families, revealing how these factors shape ASR performance across diverse African languages. We also provide a comprehensive accuracy and efficiency trade-off analysis directly relevant to deployment in low-resource settings. Together, the benchmark, evaluation pipeline, and results support transparent, reproducible, and deployment-aware evaluation of ASR models for low-resource languages.",
-      "published": "2026-11-23T21:19:43Z",
-      "authors": [
-        "Mercy Muchai",
-        "Nick Mumero Mwangi",
-        "Kevin Chege",
-        "Samuel Chege Maina"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.31578",
-      "score": 39,
-      "status": "reviewed — added: PazaBench (pazabench); a new harmonized African-language transcription framework that evaluates general-purpose audio language models as well as dedicated ASR systems. Imported results retain exact model variants and raw error-ratio scales."
-    },
-    {
-      "id": "2611.31301",
-      "title": "MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake",
-      "abstract": "Audio-video (AV) deepfakes can fake the face, the voice, or both. Most benchmarks only ask whether a clip is real or fake, so they cannot show whether a detector relies on the picture, the voice, or encoding traces. We present MOZAIC, a paired benchmark with a 4-way label in which every source clip is released in all four combinations of real or fake video and real or fake audio so each modality contribution can be measured directly. Fakes cover inner-face swapping, whole-frame video diffusion and voice conversion. MOZAIC has 137,745 clips from 15,014 source pairs and four tasks: T1 AV authenticity, T2 manipulation type, T3 identity verification and T4 explanation. We evaluate 12 AV multimodal LLMs (MLLMs), train four detectors and fine-tune MLLMs with LoRA. Overall, the best MLLM reaches only 35.6% on the four-way T1 and catches far more video-only fakes than voice-only fakes (43.6% vs 7.5%). Trained detectors reach 98.4% on T1, and LoRA fine-tuning raises explanation scores (OmniVinci 4.17 to 7.40, Qwen2.5-Omni 4.42 to 6.98), but the best T1 detector falls to 78.3% when the face-swap generator is held out of training, so generalization and explanation remain open. We release the dataset, the compact MOZAIC-SMALL split, the code and the prompts. https://vectorinstitute.github.io/mozaic/",
-      "published": "2026-11-21T16:27:38Z",
-      "authors": [
-        "Shaina Raza",
-        "Mohamed Hafez",
-        "Ahmed Y. Radwan",
-        "Khalid Elgazzar",
-        "Kathryn Hume"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.31301",
-      "score": 37,
-      "status": "reviewed — added: MOZAIC (mozaic); a new audiovisual deepfake benchmark evaluating general-purpose audiovisual language models on authenticity, identity and explanations. Video-only and audiovisual tasks remain explicitly distinguished."
-    },
-    {
-      "id": "2611.32795",
-      "title": "Is Prosody Encoded in the Neural Audio Codec Mimi?",
-      "abstract": "Neural audio codecs (NACs) have become a fundamental infrastructure for modern speech-language models, discretizing continuous speech signals into token sequences that enable large language models to process and generate audio. Most research evaluates codec quality at the decoding phase, assessing the naturalness of reconstructed speech. However, little research investigates what phonetic information is captured during encoding. In this paper, we investigated the potential correlates of prosody in the NAC Mimi, a codec used by conversational speech agents such as Moshi and Sesame and used in downstream tasks such as speech-to-speech translation (Hibiki).",
-      "published": "2026-11-24T15:21:18Z",
-      "authors": [
-        "Nicolas Ballier",
-        "Artem Saloev",
-        "Erin Pacquetet",
-        "Taylor Arnold"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.32795",
-      "score": 21,
-      "status": "reviewed — out of scope: Probes prosody representations in the Mimi neural audio codec using kernel CCA and nearest-neighbor classification on resynthesized speech and TIMIT (Sections 3–4); it does not introduce a benchmark evaluating general-purpose spoken LLMs."
-    },
-    {
-      "id": "2611.29375",
-      "title": "MusicListenBench: Can Audio LLMs Hear the Difference Yet?",
-      "abstract": "Audio large language models (LLMs) are typically evaluated on song genre, mood, and instrumentation. A more basic skill is telling whether two short clips play the same melody, chord or instrument. We introduce MusicListenBench, a benchmark of paired listening tests for melody, harmony, timbre, and tempo. Each test item comes with two variants. A FLIP variant changes the music, so the answer must change. A STAY variant changes only the sound, such as room echo or hiss, so the answer must stay the same. The two variants have opposite answers, so a model that ignores the audio scores 50%, whatever letter it prefers. The benchmark has a training split and two test sets, one rendered from symbolic music with exact labels and one built from real recordings. On the rendered test, seven of eight open audio LLMs score within 4 points of this floor. Of four commercial models, both GPT-Audio models are at chance, and the best, Gemini 2.5 Pro, reaches 74.2%, 12.8 points below human listeners (87.0%). Post-training with GRPO on 10k rendered clean pairs raises Qwen2.5-Omni from 61.2% to 99.0% on held-out clean pairs, and the gain transfers to a task left out of training. On FLIP/STAY, however, it only reaches the level of our listeners (86.0%). It now misses almost no change (1.9%, against 24.7% for Gemini 2.5 Pro), yet when only the sound changes, it turns a correct answer into a wrong one 25.7\\% of the time. More than half of its false flips come from a quiet background hiss. Models learn to hear a difference much faster than they learn which differences matter. On real recordings, open models again stay near chance, and the trained model calls 27 of 42 pairs of two strums of the same chord different. Adding sound-only pairs to training lowers false flips on both test sets, but no training run teaches relative pitch. We release the data, code, and an open leaderboard.",
-      "published": "2026-11-22T10:31:49Z",
-      "authors": [
-        "Abhinaba Roy",
-        "Ambuj Mehrish",
-        "Dorien Herremans"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.29375",
-      "score": 66,
-      "status": "reviewed — added: MusicListenBench (musiclistenbench); a new paired-listening benchmark for general-purpose audio LLMs, with musical FLIP and sound-only STAY controls."
-    },
-    {
-      "id": "2611.30157",
-      "title": "UUBench: Understanding the Unspoken toward Full-Duplex Multimodal Interaction",
-      "abstract": "Effective real-time, full-duplex multimodal interaction requires systems to understand not only what users say, but also the communicative needs conveyed through prosody, facial expressions, gestures, and context, and to generate audiovisual responses that appropriately address those needs. Existing evaluations offer limited insight into whether systems translate an understanding of such unspoken needs into effective responses. We introduce UUBench, a benchmark for assessing how well multimodal interactive systems Understand the Unspoken intent and address users' implicit communicative needs. The inherent subjectivity of implicit intent inference poses a key challenge for evaluation. To address this, we introduce Process-Oriented Scoring, which grounds the assessment of intent fulfillment in observable auditory and visual cues, such as prosody and gestures. Rather than relying solely on a single overall score, it evaluates how well a response addresses the communicative needs conveyed by each applicable primitive dimension. We aggregate the dimension-level scores according to each dimension's relevance to the annotated evidence. Beyond intent fulfillment, Outcome-Oriented Scoring evaluates the naturalness, appropriateness, and human-likeness of the reply itself under audio-only, visual-only, and audiovisual conditions. To make these judgments traceable to observable evidence, we propose a Fact-Grounded Scoring JEV module, which uses structured, timestamped audiovisual observations of the user and the digital human's reply to assess one dimension or criterion at a time. UUBench provides a foundation for assessing whether multimodal interactive systems respond effectively to meaning beyond literal wording, supporting progress toward context-aware, real-time, full-duplex interaction.",
-      "published": "2026-11-23T07:03:50Z",
-      "authors": [
-        "Ye Pan",
-        "Chenfei Liao",
-        "Bin Ren",
-        "Hanqian Li",
-        "Haocong He",
-        "Jialei Chen",
-        "Jinlin He",
-        "Kunyu Peng"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.30157",
-      "score": 45,
-      "status": "reviewed — added: UUBench (uubench), v0.1 Preview; a new audiovisual response benchmark for general-purpose multimodal systems. The present single-response protocol does not establish full-duplex interaction."
-    },
-    {
-      "id": "2611.28902",
-      "title": "StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation",
-      "abstract": "Video generators can now render convincing short clips, yet complete audiovisual works require coordinating visuals, sound, and editing across multiple stages. Existing benchmarks focus on individual generators or video agents under narrower production settings, leaving end-to-end creation by general multimodal large language models (MLLMs) underexplored. We introduce StudioBench, a benchmark comprising 160 tasks across eight video genres and five task types, spanning diverse audiovisual production requirements. Models produce minutes of finished audiovisual content using 33 atomic generation, editing, and inspection tools, without shell access or workflow templates. We evaluate the delivered films, while analyzing reconstructed workflow graphs to characterize production behavior and diagnose failures. Across seven MLLMs, explicit requirements are nearly saturated, yet production quality varies substantially in picture clarity and composition, object structure, motion, and lip sync. All models spontaneously organize multi-stage production workflows without predefined templates. However, higher-quality models exhibit more selective production workflows, whereas additional tool calls alone show little association with quality. These findings identify the missing quality loop of effective inspection, selection, and revision as a key bottleneck in productive audiovisual creation.",
-      "published": "2026-11-21T16:28:08Z",
-      "authors": [
-        "Xinglong Xu",
-        "Yuxia Zhu",
-        "Siyuan Li",
-        "Lixu Tian",
-        "Xiaofei Zhao",
-        "Yuxin Liu",
-        "Caijun Jia",
-        "Jintao Chen"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.28902",
-      "score": 36,
-      "status": "reviewed — out of scope: StudioBench evaluates director-agent tool orchestration from text briefs. Speech is produced or transcribed by fixed external tools; the tested policy is not evaluated as a general-purpose speech-input/output model (Sections 3–4 and Appendix C)."
-    },
-    {
-      "id": "2611.29750",
-      "title": "Refine, Don't Reinvent: RASA-Bench for Source-Grounded Hindi Prose Refinement",
-      "abstract": "For a producer of Hindi creative prose, drafting is cheap and editing is not: a machine-written episode, story, or essay reads as under-written and flat, laced with translationese, and it sometimes quietly alters what the source says. RASA-Bench targets that editing task across three Hindi prose forms, measuring how well a model refines an under-written AI draft, a task distinct from writing from scratch. Across 2,050 drafts and eight refiners (16,400 rewrites), a four-layer protocol credits a rewrite only after it passes a faithfulness check against its own source, then ranks the survivors by holistic editorial preference through per-form Bradley-Terry fits whose centered coefficients are standardized before equal-weight averaging. Staying faithful proves to be a decisive test that behaves differently by form: gate-failure rates range from 9.1% on short stories to 29.5% on audio fiction, and the drift that disqualifies a rewrite shifts from events and identity in narrative to claims and evidence in essays. A 600-case human audit puts gate agreement at 0.925 (0.91 to 0.94 across forms), whereas subjective preference is form-sensitive and least settled for essays, among human readers no less than the model judge. The benchmark, evaluation protocol, and Hindi prose diagnostics are available at https://abdur75648.github.io/rasa-bench.",
-      "published": "2026-11-22T20:25:42Z",
-      "authors": [
-        "Abdur Rahman",
-        "Pratham Singla",
-        "Mohammad Saifullah",
-        "Vasu Sharma"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.29750",
-      "score": 36,
-      "status": "reviewed — out of scope: RASA-Bench evaluates revision of written Hindi drafts for audio-fiction scripts; the evaluated LLM input/output is text, not speech (task and evaluation sections)."
-    },
-    {
-      "id": "2611.29557",
-      "title": "S$2$SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems",
-      "abstract": "Evaluating speech-to-speech translation (S$2$ST) systems requires assessing multiple dimensions of translated speech, including semantic adequacy, speaker similarity, and acoustic naturalness. Existing approaches are largely text-based, relying on ASR transcripts and primarily assessing semantic adequacy, while other dimensions require separate metrics. We propose S$2$SCORE, a unified text-free evaluation framework that jointly models these dimensions within a multi-task architecture and produces a human-calibrated overall quality score. S$2$SCORE is trained using supervision derived from established evaluation models, enabling scalable learning without direct human annotations. Evaluated across five language pairs, S$2$SCORE shows strong agreement with human judgments, independent reference metrics, and the training supervision metrics, indicating robust generalization. The reference-free variant, S$2$SCORE-QE, consistently outperforms S$2$SCORE-REF and achieves stronger semantic adequacy prediction than BLASER~$2.0$.",
-      "published": "2026-11-22T15:36:48Z",
-      "authors": [
-        "Lalaram Arya",
-        "Mrinmoy Bhattacharjee",
-        "S. R. Mahadeva Prasanna"
-      ],
-      "primary_category": "eess.AS",
-      "url": "https://arxiv.org/abs/2611.29557",
-      "score": 27,
-      "status": "reviewed — out of scope: S2SCORE introduces a learned evaluation metric for speech-to-speech translation; its dedicated translation and cascaded ASR/TTS systems are not general-purpose spoken LLMs (Section III)."
-    },
-    {
-      "id": "2611.29393",
-      "title": "Can Speech LLMs Recognize When Audio Evidence Is Insufficient? A Diagnostic Study and a Pre-Generation Probing Mitigation",
-      "abstract": "Speech large language models are usually evaluated on questions that have answers. We ask what they do when a recording establishes none, and whether the standard way of finding out is sound. Diagnosed on synthesized speech the answer looks clear: Qwen2-Audio fabricates an answer to 92.5% of unanswerable questions, while an ASR cascade reading the same recordings reaches 2.5% hallucination at 6.7% over-refusal, placing the failure in reasoning rather than in perception. The identical protocol on 376 native SQuAD 2.0 questions over human-read recordings removes that conclusion: the cascade hallucinates on 67.7% against the end-to-end model's 69.8%, at a higher over-refusal cost. A paired subset asking the same questions of a synthesized and a human recording of each passage localises the effect in the ASR stage -- the end-to-end model's abstention behaviour does not move with the speaker, the cascade's goes from 11.1% to 65.9%. Reliance on synthesized speech has been named as a limitation of audio benchmarks but not quantified; we quantify it, and show it large enough to reverse a finding. Since no prompt we tested repairs the residual failure, we transfer pre-generation attention probing to the multimodal setting. A probe over frozen prompt representations reaches 0.773 AUROC at predicting which unanswerable questions the model will answer anyway, where semantic entropy over ten sampled generations is at chance: the model fabricates the same answer every time, so sample disagreement cannot see a failure it is confident about.",
-      "published": "2026-11-22T11:08:50Z",
-      "authors": [
-        "Vladislav Nesterenko",
-        "Polina Doronicheva",
-        "Olga Golubeva",
-        "Polina Sheviakova"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.29393",
-      "score": 24,
-      "status": "reviewed — added: Speech QA Unanswerability Diagnostic (speech-qa-unanswerability); a new diagnostic protocol and paired evaluation resource for abstention by general-purpose speech LLMs."
-    },
-    {
-      "id": "2611.29658",
-      "title": "How Reliable is AI-Generated Audio Description? A Multilingual Expert Evaluation",
-      "abstract": "Audio description (AD) makes visual media, such as video, accessible to blind or low-vision (BLV) audiences, but the high cost of professional production limits coverage. Due to recent advances in AI, numerous approaches to automatically generate intermediate AD scripts and/or final AD audios have been proposed. We present an expert evaluation of AI-generated AD scripts for movies in Italian and German that compares two AI systems, a GPT-4o- and a Qwen-based pipeline, against human-authored descriptions. Professional audio describers rated description quality and annotated errors using a detailed error taxonomy that includes content, character, fluency and coherence errors. The results show that while GPT-4o outperforms the Qwen models, both AI systems still fall short of human professional quality: the generated descriptions show substantially higher error rates and lower quality ratings. Based on the error annotations, we identify two key areas that require improvement: 1) character references, which includes both issues with identification and coherent naming, and 2) content errors and hallucinations, where the AD misrepresents or invents events. These error types are particularly critical, as they directly affect the viewer's ability to follow the narrative.",
-      "published": "2026-11-22T18:01:37Z",
-      "authors": [
-        "Annette Rios",
-        "Lukas Fischer",
-        "Sarah Ebling"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.29658",
-      "score": 24,
-      "status": "reviewed — out of scope: Evaluates written audio-description scripts generated from video by a video-LLM/text-LLM pipeline, not general-purpose spoken LLM audio input/output (Section 3.2)."
-    },
-    {
-      "id": "2611.28929",
-      "title": "Definition-Guided In-Context Learning for Zero-Shot Spoken Language Understanding",
-      "abstract": "Adapting spoken language understanding (SLU) systems to novel or revised label taxonomies conventionally requires additional labeled data and retraining, creating a bottleneck for real world deployment. While in-context learning with few-shot demonstrations offers an alternative, multi-modal generalization and scaling has been challenging. In this work, we investigate whether natural-language definitions alone can guide zero-shot SLU without demonstration exemplars, finding that symbolic definitions serve as the primary supervisory driver for adapting speech-text models. We operationalize this principle as Definition-Guided In-Context Learning (DG-ICL), a fine-tuning framework that decouples semantic categories from fixed lexical names. By replacing labels with dynamically randomized definitions (arbitrary synthetic tokens in DG-ICL-Sym or permuted vocabulary words in DG-ICL-Flip), DG-ICL avoids lexical shortcuts and encourages the model to ground acoustic representations in contextual definitions. Novel categories can thus be introduced at inference simply by defining them through the instructions. Across three speech-text models (AUDIO FLAMINGO 3, QWEN2-AUDIO, and SALMONN), DG-ICL outperforms standard instruction tuning on held-out tasks under novel symbols (0.663 vs. 0.449 macro-F1 on Audio Flamingo 3; 0.703 vs. 0.620 on Qwen2-Audio; 0.582 vs. 0.399 on SALMONN), while remaining competitive on original labels. Furthermore, counterfactual evaluations demonstrate instruction following abilities, where it is shown that DG-ICL-Sym retains 68% of its performance when definitions contradict pre-trained lexical priors, whereas standard instruction tuning elicits significantly reduced retention of 21%. Finally, we show that DG-ICL enables zero-shot speech clustering into user-defined categories specified on the fly",
-      "published": "2026-11-21T17:03:52Z",
-      "authors": [
-        "Neeraj Agrawala",
-        "Sriram Ganapathy"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.28929",
-      "score": 21,
-      "status": "reviewed — out of scope: DG-ICL is a definition-guided fine-tuning method evaluated on existing SLU datasets, not a newly introduced benchmark (Sections 3–4)."
-    },
-    {
-      "id": "2611.28080",
-      "title": "Multimodal Violence Understanding and Temporal Retrieval in Movies with Adaptive Audio-Visual Fusion",
-      "abstract": "Violence in films and streaming media remains a concern for audience protection and creates substantial workload for manual content classification. Existing violence-detection methods often rely on limited modalities or short video clips, making it difficult to capture complementary evidence and localise violent events in long, untrimmed videos. In this study, we develop a framework for multimodal video understanding that classifies violence severity, predicts multiple violence types, and locates violent events in time. We combine temporally aligned visual and audio features extracted using pretrained encoders through attention-based adaptive fusion, followed by Transformer-based temporal modelling. Our framework supports three complementary tasks: video-level violence-severity classification, multi-label violence-type prediction, and temporal localisation of violent events. We evaluate the framework on the XD-Violence benchmark and examine its cross-domain performance using AIRTLab. On XD-Violence, our multimodal model achieves 93.27\\% severity-classification accuracy and a micro-F1 score of 88.60\\% for multi-label violence-type prediction, outperforming the corresponding unimodal configurations. We achieve a mean temporal intersection-over-union (tIoU) of 0.5075 for temporal localisation. Our cross-domain experiments reveal performance degradation under different recording conditions, while our movie case studies demonstrate the framework's potential to retrieve potentially violent scenes for further review. Our results highlight the practical value of multimodal intelligent systems in supporting human reviewers with the identification, classification, and temporal retrieval of violent content in films and streaming media.",
-      "published": "2026-11-16T03:16:29Z",
-      "authors": [
-        "Jiaqian Li",
-        "Rohitash Chandra"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.28080",
-      "score": 18,
-      "status": "reviewed — out of scope: Proposes a task-specific audiovisual violence classifier using CLIP/BEATs and a fusion Transformer on XD-Violence and AIRTLab; neither a new spoken-LLM benchmark nor a general-purpose evaluated model (Section 3)."
-    },
-    {
-      "id": "2611.28248",
-      "title": "Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs",
-      "abstract": "Speech-language models that follow instructions need training data that connects the same recording to different output forms and tasks. We present Granary-v2, a multilingual speech dataset and reusable curation system that provides a data foundation for these models. Granary-v2 extends Granary-v1 with aligned transcript variants and instruction-target pairs for multi-task speech-language training. Language coverage increases from 25 to 48 languages. Built with NeMo Curator, the system combines language-dependent ASR labeling, transcript improvement, and text label generation. It produces aligned targets for speech-faithful transcription, written forms with and without disfluencies, and code-switched transcription. Additional targets include transcript-derived captions and question-answer pairs, with context and translations for selected records. The full processed collection contains approximately 843,600 unique audio hours, with translations covering about 142,800 hours into English and about 55k hours of English audio into 31 target languages. We evaluate label-quality filtering with two English Transformer-TDT models under the same training-step budget. Filtering reduces the unweighted mean word error rate across nine benchmarks from 4.91% to 4.67%, with improvements on six benchmarks. We also report curation throughput and downstream ASR and speech translation results from Nemotron-3.5-Transcribe, which uses Granary-v2 as part of its training data. We release the Granary-v2 pipeline, built with NeMo Curator, and model training recipes as open source. We release a public subset of the generated labels and instruction-target pairs through Hugging Face.",
-      "published": "2026-11-20T19:31:14Z",
-      "authors": [
-        "Nithin Rao Koluguri",
-        "Meline Mkrtchyan",
-        "Nune Tadevosyan",
-        "Aaftab V",
-        "Sushmitha Deva",
-        "Fan Qian",
-        "Davit Karamyan",
-        "Kunal Dhawan"
-      ],
-      "primary_category": "eess.AS",
-      "url": "https://arxiv.org/abs/2611.28248",
-      "score": 18,
-      "status": "reviewed — out of scope: Granary-v2 is a training-data curation resource and reusable preparation pipeline, with ASR-system evaluation; it does not introduce a benchmark for general-purpose spoken LLMs (Sections 4–5)."
-    },
-    {
-      "id": "2611.28263",
-      "title": "A Nepali-Accented English Evaluation Dataset for Automatic Speech Recognition",
-      "abstract": "Automatic speech recognition (ASR) systems perform strongly on native-English benchmarks, yet their accuracy degrades sharply when the input speech comes from under represented non-native accents. Nepali-accented English is particularly under-served: existing resources either focus on native Nepali speech, cover broader multi-accent settings without dedicated Nepali evaluation, or provide only limited Nepali-accent coverage. This paper presents a Nepali-accented English evaluation dataset designed to support robust ASR benchmarking under accent mismatch. The corpus was collected through a web-based platform that did not collect directly identifying metadata and contains recordings from 57 speakers. Each session follows a fixed 22-prompt protocol consisting of 11 phonetic prompts, 10 domain prompts, and 1 spontaneous prompt, providing complementary coverage of pronunciation, topical vocabulary, and natural speaking style. In addition to transcribed speech, the dataset includes participant metadata for coarse exploratory subgroup analysis and speaker-level manual recording-quality labels. Manual quality assessment shows that 50.9% of sessions are clean and 42.1% contain only mild noise. As a descriptive reference, open-source ASR baselines are substantially worse on this corpus than the corresponding LibriSpeech test-clean values reported in official model cards, reaching 38.15-55.00% WER on the collected set versus reported 2-4% WER on LibriSpeech test-clean. These baseline results position the corpus as a practical held-out resource for evaluating accent robustness and out-of-distribution generalization on Nepali-accented English.",
-      "published": "2026-11-20T19:48:18Z",
-      "authors": [
-        "Santosh Dahal",
-        "Kiran Chandra Dahal"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.28263",
-      "score": 18,
-      "status": "reviewed — out of scope: The new Nepali-accented English dataset evaluates dedicated Conformer and Whisper ASR models, not general-purpose spoken LLMs (Section 5)."
-    },
-    {
-      "id": "2611.28765",
-      "title": "Beyond File-Level Splits: Rethinking Symbolic Music Evaluation via Multi-View Alignment",
-      "abstract": "Symbolic music generation often continues MIDI passages by predicting subsequent notes or events. Held-out prediction loss can overestimate generalization to unseen compositions when training contains another performance or arrangement of a test work. We introduce Multi-View Alignment-Aware Same-Work Identification, combining complementary musical representations with temporal alignment of shared passages to remove test-work versions from training while preserving unrelated material and fixing evaluation files. In a controlled cohort of 100 manually verified pairs selected for high embedding similarity, replacing 3.29% of training windows with test-work versions reduces mean per-group NLL by up to 30.16% relative to matched unrelated content. Across two datasets and two generators, our method brings test losses closest to a reference built from independent work labels. Compared with removing the same number of files at random, it leaves fewer test works exposed and retains more eligible content, including about 99% of eligible tokens on the piano-performance dataset. A separate study on that dataset matches training tokens and updates: no test works remain exposed under the dataset labels, and mean relative test loss is 2.15% higher than an independently selected reference. These findings support keeping all versions of each composition in one split when evaluating generalization to unseen works. The project is available at https://kunbai05-nb.github.io/.",
-      "published": "2026-11-21T12:17:29Z",
-      "authors": [
-        "Kun Bai",
-        "Yinghan Wang",
-        "Canran Xiao",
-        "Jiachen Luo",
-        "Huy Phan",
-        "Yong Dai",
-        "Jiaqi Zhang",
-        "Yunwei Li"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.28765",
-      "score": 18,
-      "status": "reviewed — out of scope: Introduces multi-view alignment and split-decontamination methods for symbolic MIDI music collections, not a benchmark of general-purpose spoken LLMs (methods and experiments)."
-    },
-    {
-      "id": "2611.28960",
-      "title": "EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition",
-      "abstract": "Multimodal Emotion Recognition (MER) involves detecting the underlying emotion behind each utterance within a conversation, which is essential for emotionally aware human-computer interaction. While omni-modal large language models (Omni-LLMs) demonstrate strong capability for MER by jointly processing modalities including text, audio, and vision, different modality combinations yield different prediction outcomes across utterances: acoustic and visual inputs can help recover annotated labels missed by text-only inference, but can also turn correct predictions into errors. Processing all modalities for every utterance is also computationally expensive. To this end, we introduce EmoRouter, a training-free, model-agnostic framework for adaptive modality cascading that selects an exit tier for each utterance along a predefined modality order. The routing is guided by prediction-uncertainty estimates derived from Conformal Prediction. EmoRouter routes each utterance through a sequence of increasing-cost modality levels and exits at the first level when the model is confident in the emotion. To determine when to exit, we propose Conformal Set Contraction, a structural calibration criterion that calibrates the per-tier CP error budgets used for these exit decisions. Comprehensive evaluations on 4 MER benchmarks and 3 Omni-LLMs reveal that EmoRouter matches or outperforms the full modalities while reducing inference latency by 67.9--94.5%. Furthermore, EmoRouter demonstrates high transferability across different models, validating its robustness. Code is available at https://github.com/tianyi-lab/EmoRouter.",
-      "published": "2026-11-21T17:52:45Z",
-      "authors": [
-        "Fangxu Yu",
-        "Lingzhi Yuan",
-        "Dehai Min",
-        "Tao Feng",
-        "Ge Liu",
-        "Furong Huang",
-        "Tianyi Zhou"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.28960",
-      "score": 18,
-      "status": "reviewed — out of scope: EmoRouter is an inference-time modality-routing method tested on four existing emotion-recognition benchmarks, not a new benchmark (Sections 3–4)."
-    },
-    {
-      "id": "2611.27810",
-      "title": "SLP-Bench: Evaluating and Improving Acoustic Claims of Reasoning Audio Language Models on Clinical Speech",
-      "abstract": "Audio language models (ALMs) can answer clinical questions from speech, outperforming baselines built on handcrafted acoustic features. Reasoning ALMs generate a chain of thought that refers to properties of the speaker's voice before predicting. Each statement the model makes about the voice needs to be checked against clinicians' perceptual ratings of the same recording. On clinical speech, existing evaluations score only the final answer. We introduce Speech Language Pathologist Bench (SLP-Bench), a benchmark grading each acoustic claim in the chain of thought against clinicians' perceptual ratings of the same recording. It covers five clinician-rated datasets and 25 perceptual dimensions, and assesses claims for factuality, stability under resampling, and consistency across reworded and different questions. Across ten open-weight reasoning ALMs evaluated zero-shot, claim balanced accuracy ranges from 0.52 to 0.58, claims change under resampling and rewording, and the most consistent models are not the most factual. Fine-tuning a 7B ALM with GRPO on a reward for claims that agree with clinicians raises its claim balanced accuracy from 0.54 to 0.60 and its mean kappa from 0.39 to 0.61, while preserving answer accuracy on per-dimension questions. SLP-Bench is available upon request, subject to approval by the providers of each dataset.",
-      "published": "2026-11-20T16:36:57Z",
-      "authors": [
-        "Côme Hosxe",
-        "Rachid Riad",
-        "Quentin Spinat"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.27810",
-      "score": 42,
-      "status": "reviewed — added: SLP-Bench (slp-bench); evaluates the factuality and consistency of acoustic claims made by general-purpose reasoning audio language models against clinician ratings."
     }
   ],
   "warnings": []
