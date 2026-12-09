@@ -982,7 +982,7 @@ function benchCard(b){
       if(!v.publishable) bits.push('<span class="ven-flag">the second read could not confirm this &#8212; not counted</span>');
       rows.push(['Published in', head+(bits.length? '<div class="ven-ev">'+bits.join(' &middot; ')+'</div>':'')]);
     } else if(v.status==='preprint'){
-      rows.push(['Published in','<span class="ven-ev">no publication found as of '+esc(VS.as_of||'')+
+      rows.push(['Published in','<span class="ven-ev">publication not verified as of '+esc(v.checked_at||VS.as_of||'')+
         ' &#8212; arXiv preprint'+(url? ' ('+link(url,'checked here')+')':'')+'</span>']);
     } else {
       rows.push(['Published in','<span class="ven-flag">unresolved</span>'+

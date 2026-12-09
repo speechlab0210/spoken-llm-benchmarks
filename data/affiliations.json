@@ -28445,6 +28445,322 @@
     }
    ],
    "verify_note": "Author block visually checked in v1 PDF page 1 against HTML. All authors share this affiliation. Finland is printed; no city is printed."
+  },
+  "ellsa-bench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 6,
+   "institutions": [
+    {
+     "inst": "institute-of-automation-chinese-academy-of-sciences",
+     "raw": "Institute of Automation, Chinese Academy of Sciences",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "wuhan-university",
+     "raw": "Wuhan University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "hithink",
+     "raw": "Hithink",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution."
+  },
+  "av-duplexbench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 10,
+   "institutions": [
+    {
+     "inst": "renmin-university-of-china",
+     "raw": "Renmin University of China",
+     "unit": "Gaoling School of Artificial Intelligence",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "xiaomi",
+     "raw": "Xiaomi",
+     "unit": "MiLM Plus",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution."
+  },
+  "hallufdb": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 9,
+   "institutions": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua University",
+     "unit": "Shenzhen International Graduate School",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Group",
+     "unit": "Alibaba Token Foundry",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution."
+  },
+  "cekura-bench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 3,
+   "institutions": [
+    {
+     "inst": "cekura",
+     "raw": "Cekura",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution. Cekura Team is a collective byline plus three named authors."
+  },
+  "longavcap-bench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 8,
+   "institutions": [
+    {
+     "inst": "peking-university",
+     "raw": "Peking University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "the-university-of-hong-kong",
+     "raw": "The University of Hong Kong",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "south-china-university-of-technology",
+     "raw": "South China University of Technology",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "tencent",
+     "raw": "Tencent",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution."
+  },
+  "untrusted-audio-adapters": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 3,
+   "institutions": [
+    {
+     "inst": "university-of-electronic-science-and-technology-of-china",
+     "raw": "University of Electronic Science and Technology of China",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "university-of-oxford",
+     "raw": "University of Oxford",
+     "unit": "HAI Lab",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "shanxi-normal-university",
+     "raw": "Shanxi Normal University",
+     "unit": "Shanxi Key Laboratory of Cryptography and Data Security; School of Computer Science and Artificial Intelligence",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution."
   }
  },
  "models": {
@@ -34853,6 +35169,353 @@
    "evidence_url": "https://arxiv.org/html/2612.04598v1#A10",
    "evidence_quote": null,
    "note": "AudioAgentBench Appendix J: Whisper large-v3-turbo transcripts passed to Qwen2.5-72B-Instruct. Synthetic/human input tracks are separate; original-text rows are excluded. A composite ASR/text pipeline has no single releasing institution."
+  },
+  "gemini-live-3-8": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "unit": null,
+     "raw": "Google",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://aistudio.google.com/docs/models/gemini-3.8-live",
+   "evidence_quote": "gemini-3.8-live",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "gemini-live-3-8-extended-thinking": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "unit": null,
+     "raw": "Google",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking",
+   "evidence_quote": "gemini-3.8-live-extended-thinking",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "gemini-live-4": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "unit": null,
+     "raw": "Google",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://aistudio.google.com/docs/models/gemini-4-live",
+   "evidence_quote": "gemini-4-live",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "gemini-3-6-flash": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "unit": null,
+     "raw": "Google",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://deepmind.google/models/model-cards/gemini-3-6-flash/",
+   "evidence_quote": "Gemini 3.6 Flash",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "gpt-live-1": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "openai",
+     "unit": null,
+     "raw": "OpenAI",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://developers.openai.com/api/docs/models/gpt-live-1",
+   "evidence_quote": "gpt-live-1",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "gpt-realtime-2-1": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "openai",
+     "unit": null,
+     "raw": "OpenAI",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1",
+   "evidence_quote": "gpt-realtime-2.1",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "gpt-realtime-2-1-mini": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "openai",
+     "unit": null,
+     "raw": "OpenAI",
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
+   "evidence_quote": "gpt-realtime-2.1-mini",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "qwen-audio-3-1-realtime-plus": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "unit": null,
+     "raw": "Alibaba Group",
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://help.aliyun.com/en/model-studio/qwen-audio-realtime-user-guides",
+   "evidence_quote": "qwen-audio-3.1-realtime-plus",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "seeduplex-1-2-6-1": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "bytedance",
+     "unit": null,
+     "raw": "ByteDance",
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://docs.volcengine.com/docs/doubao-voice/end-to-end-real-time-voice-full-duplex-version",
+   "evidence_quote": "1.2.6.1",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "seed-realtime-1-0": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "bytedance",
+     "unit": null,
+     "raw": "ByteDance",
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+   "evidence_quote": "SeedRealtime",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "phonic-v1": {
+   "status": "ok",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "phonic",
+     "unit": null,
+     "raw": "Phonic",
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://phonic.ai/blog/phonic-1",
+   "evidence_quote": "Phonic-1",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Service/version kept separate from unversioned or older model names. Closed-service internals not independently verified."
+  },
+  "realtime-venus-omni": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "ant-group",
+     "unit": null,
+     "raw": "Ant Group",
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    },
+    {
+     "inst": "tsinghua-university",
+     "unit": null,
+     "raw": "Tsinghua University",
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none"
+    }
+   ],
+   "evidence_url": "https://realtime-venus.github.io/",
+   "evidence_quote": "Venus Team, Ant Group; Tsinghua University",
+   "note": "Builder identity checked in its own official documentation/project. Existing institutional normalization retained; no new location inferred. Omni 9B audio-visual checkpoint, not Audio or the external Harness."
+  },
+  "cascade:ellsa-robo-harness-gpt-5-6-luna": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11226v1#A7",
+   "evidence_quote": null,
+   "note": "ELLSA full system with causal oracle-ASR, visual state, synthesized speech and robot actions; not a bare backbone score. No single builder assigned to the composite."
+  },
+  "cascade:ellsa-robo-harness-gpt-5-6-terra": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11226v1#A7",
+   "evidence_quote": null,
+   "note": "ELLSA full system with causal oracle-ASR, visual state, synthesized speech and robot actions; not a bare backbone score. No single builder assigned to the composite."
+  },
+  "cascade:ellsa-robo-harness-gemini-3-8-flash": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11226v1#A7",
+   "evidence_quote": null,
+   "note": "ELLSA full system with causal oracle-ASR, visual state, synthesized speech and robot actions; not a bare backbone score. No single builder assigned to the composite."
+  },
+  "cascade:ellsa-robo-harness-claude-sonnet-5": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11226v1#A7",
+   "evidence_quote": null,
+   "note": "ELLSA full system with causal oracle-ASR, visual state, synthesized speech and robot actions; not a bare backbone score. No single builder assigned to the composite."
+  },
+  "cascade:ellsa-robo-harness-deepseek-v4-1-flash": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11226v1#A7",
+   "evidence_quote": null,
+   "note": "ELLSA full system with causal oracle-ASR, visual state, synthesized speech and robot actions; not a bare backbone score. No single builder assigned to the composite."
+  },
+  "cascade:av-duplexbench-qwen3-omni": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11004v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Paper Section 4.1 cascaded implementation with external speech modules and/or turn controllers. Qwen3, JoyAI and AURA add vLLM-Omni VAD logic. No result assigned to the bare backbone."
+  },
+  "cascade:av-duplexbench-joyai-vl-interaction": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11004v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Paper Section 4.1 cascaded implementation with external speech modules and/or turn controllers. Qwen3, JoyAI and AURA add vLLM-Omni VAD logic. No result assigned to the bare backbone."
+  },
+  "cascade:av-duplexbench-minicpm-o-2-6": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11004v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Paper Section 4.1 cascaded implementation with external speech modules and/or turn controllers. Qwen3, JoyAI and AURA add vLLM-Omni VAD logic. No result assigned to the bare backbone."
+  },
+  "cascade:av-duplexbench-aura": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.11004v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Paper Section 4.1 cascaded implementation with external speech modules and/or turn controllers. Qwen3, JoyAI and AURA add vLLM-Omni VAD logic. No result assigned to the bare backbone."
+  },
+  "cascade:cekura-gpt-live-1-gpt-6-sol": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.12131v1#A3.T12",
+   "evidence_quote": null,
+   "note": "Cekura Table 12 complete voice-agent configuration. Reasoning, turn detection and commit provenance remain source-specific; not a bare text model score."
+  },
+  "cascade:cekura-deepslate-opal-elevenlabs": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.12131v1#A3.T12",
+   "evidence_quote": null,
+   "note": "Cekura Table 12 complete voice-agent configuration. Reasoning, turn detection and commit provenance remain source-specific; not a bare text model score."
+  },
+  "cascade:deepgram-flux-gpt-4-1-elevenlabs-flash-v2-5": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.12131v1#A3.T12",
+   "evidence_quote": null,
+   "note": "Cekura Table 12 complete voice-agent configuration. Reasoning, turn detection and commit provenance remain source-specific; not a bare text model score."
   }
  }
 }

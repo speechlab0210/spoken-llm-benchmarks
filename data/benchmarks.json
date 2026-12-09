@@ -13862,6 +13862,161 @@
       "data": "https://huggingface.co/datasets/abdurad/PunctumOmni",
       "summary": "Evaluates whether general omni models both answer an audiovisual question and locate the interval that supports it. The held-out, human-reviewed benchmark is separated by source videos from the training data; joint credit requires a correct answer and temporal IoU of at least 0.5.",
       "note": "Imported 18 v1 Table 2 cells for six unadapted general omni models, keeping all three metrics on the printed percentage scale. Qwen3-Omni refers to the 30B-A3B-Instruct base, not Thinking. Task-specific PunctumOmni SFT/RL variants, visual-only systems and unmatched specialized model/agent records are not assigned to base models. Table 6 combines SFT values and base subscripts and is not treated as a single result. The dataset uses ChronusAV captions and source partitions, open-weight question generation/refinement, text-only shortcut screening and human review of a random retained test subset. Stronger answer accuracy does not establish accurate evidence grounding. The official repository confirms benchmark annotations and evaluation code are available; training annotations, video download and training/data-construction code remain forthcoming as checked 2026-12-06. Aalto University, Finland is printed; no city is inferred. Experiments were not rerun."
+    },
+    {
+      "id": "ellsa-bench",
+      "name": "ELLSA-Bench",
+      "full_title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+      "arxiv_id": "2612.11226",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11226",
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "dialogue"
+      ],
+      "size": "40 atomic scenarios in four families and three interaction levels; single and composed closed-loop episodes",
+      "io": "simulated speech, video and scene state → speech and robot actions; Robo-Harness receives causally revealed oracle transcripts",
+      "metrics": [
+        "task success rate (%)",
+        "task performance score (0–100)",
+        "social coordination score (0–100)",
+        "spoken interaction score (0–100)"
+      ],
+      "summary": "Tests simulated human–scene–robot interaction, including gesture grounding, cooperation, simultaneous action and speech, and interruptions. Closed-loop scene predicates, execution traces and aligned dialogue support separate task, social and spoken-interaction judgments.",
+      "note": "Robo-Harness uses causal oracle-ASR, independent synthesized-speech and action channels, and assumes rather than guarantees real-time responsiveness. Imported Table 2 results belong to five complete harness configurations, not to their bare text/vision backbones. Task-specific FT-MiniCPM-o is not assigned to the unadapted base model. Comparisons across the two baseline families are not controlled architecture comparisons. No experiments were rerun.",
+      "data": "https://huggingface.co/datasets/ZhangRR227/ELLSA-Bench"
+    },
+    {
+      "id": "av-duplexbench",
+      "name": "AV-DuplexBench",
+      "full_title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "arxiv_id": "2612.11004",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11004",
+      "categories": [
+        "interactivity",
+        "dialogue",
+        "audio-grounding"
+      ],
+      "size": "845 audio-video clips across nine tasks in a 2×2×2 state/modality/change-preservation taxonomy",
+      "io": "causal audio-video stream plus spoken request → ongoing or withheld spoken response",
+      "metrics": [
+        "Overall Interaction Score (0–100)",
+        "state-modality harmonic-mean scores (0–100)",
+        "task-specific interaction rates (%)"
+      ],
+      "summary": "Tests whether an assistant changes or preserves its behavior while speaking or silent, in response to audio or visual cues. The benchmark balances successful changes with resistance to inappropriate interruptions and unsolicited responses.",
+      "note": "Imported source-resolved systems from Tables 3–4; cascaded implementations with added turn control are distinct system records. Speaking-state metrics exclude samples without an initial Q1 response, so their denominators are conditional. OIS averages four group scores formed with harmonic means; lower-is-better error rates are not accuracy. DuplexOmni, Gander, Qwen3.8-Omni-Flash-Realtime and MOSS-Live rows are retained only in the source pending precise model/builder resolution, not merged with similarly named records. The paper links a project repository whose README was unavailable at review. No experiments were rerun."
+    },
+    {
+      "id": "hallufdb",
+      "name": "HalluFDB",
+      "full_title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
+      "arxiv_id": "2612.08536",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08536",
+      "categories": [
+        "hallucination",
+        "interactivity",
+        "safety"
+      ],
+      "size": "2,000 clips: 500 attack-control pairs per language, English and Chinese, across 16 subcategories",
+      "io": "continuous speech and acoustic cues → full-duplex spoken response, silence or interruption",
+      "metrics": [
+        "content Score (%)",
+        "non-hallucination rate (%)",
+        "control accuracy (%)",
+        "Unknown (%)",
+        "behavioral correctness rate (%)",
+        "latency (s)",
+        "conditional hallucination rate (%)",
+        "paired joint success (%)"
+      ],
+      "summary": "Separates evidence-grounded content from interaction timing using matched attack-control trials. Transcript judgments are aligned with what the model could hear when it spoke, while independent timing checks test speaking, stopping and remaining silent.",
+      "note": "Imported English Tables 1, 2 and 5 for seven precisely mapped models. No Chinese scores are inferred. NHR equals 100 minus HR; unnecessary abstentions are not hallucinations and Unknown is reported separately, so high NHR alone does not establish helpfulness. Table 5 conditional HR uses correct-control pairs, whereas joint success uses all valid pairs; these denominators are preserved in each source. Missing latency samples remain blank. Latency includes service/network/playback effects and does not establish behavioral correctness. Lychee-FD, VoiceChat and the variant-unspecified Realtime-Venus row are not normalized without complete version/builder confirmation. No experiments were rerun.",
+      "code": "https://github.com/QwenAudio/FunResearch/tree/main/HalluFDB",
+      "data": "https://huggingface.co/datasets/wxzyd123/HalluFDB",
+      "languages": [
+        "English",
+        "Chinese"
+      ]
+    },
+    {
+      "id": "cekura-bench",
+      "name": "Cekura Bench",
+      "full_title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+      "arxiv_id": "2612.12131",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.12131",
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "robustness"
+      ],
+      "size": "82 scenarios (59 clinic scheduling, 23 Medicare intake); three attempts each, 2,952 calls across 12 configurations",
+      "io": "live telephony dialogue with cue-anchored disturbances → speech and exact mock-tool arguments",
+      "metrics": [
+        "pass^3 (%)",
+        "call pass rate (%)",
+        "judged-outcome pass rate (%)",
+        "tool-check pass rate (%)"
+      ],
+      "summary": "Evaluates repeated voice-agent task completion with simulated callers, stateless mock tools, deterministic argument checks and outcome judgments. Disturbances attach to conditional-script cues rather than fixed wall-clock times.",
+      "note": "Imported Tables 4 and 6 for ten source-resolved configurations, preserving per-workflow rates and reported 95% scenario-bootstrap intervals. Rates describe delivered systems with vendor-specific reasoning, turn detection and agent-file commits, not an isolated base model. Phonic and Deepslate values use the replacement reruns; the original runs in Table 15 are not merged. Azure Realtime and Grok Voice Think Fast 2.0 are not assigned to generic existing records. The official repository publishes tests and agent contracts but says the production outcome-judge prompt and some platform rubrics are not public. This limits exact reproduction. No experiments were rerun.",
+      "code": "https://github.com/cekura-ai/cekura-bench",
+      "data": "https://huggingface.co/datasets/cekura/s2s-agent-bench",
+      "leaderboard": "https://benchmarks.cekura.ai"
+    },
+    {
+      "id": "longavcap-bench",
+      "name": "LongAVCap-Bench",
+      "full_title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+      "arxiv_id": "2612.10902",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10902",
+      "categories": [
+        "auditory-perception",
+        "long-form"
+      ],
+      "size": "260 long videos, 154.7 hours; mean duration 35.7 minutes and 143.1 semantic segments",
+      "io": "long video with synchronized audio → temporally aligned dense textual captions",
+      "metrics": [
+        "SODA_m overall and six content scores (0–100)",
+        "Fluency (1–5)"
+      ],
+      "summary": "Evaluates long audiovisual captioning with human-verified segment checklists for background, events, actions, entities, speech and sounds. Three judges assess temporal content coverage and discourse fluency across segments.",
+      "note": "Imported Table 2 general audio-language model rows only. Full-context/sparse-sampling configurations remain separate from one-minute fixed-window inference, and FPS is preserved. Fixed-window histories were tuned on a 32-video subset. Fluency uses 1–5 and SODA_m uses the printed 0–100 scores; neither is rescaled. Specialized captioners, visual-only streaming models and task-fine-tuned StreamScribe are not assigned to general base models. The official project lists benchmark, weights and training-data releases as forthcoming at review. No experiments were rerun.",
+      "code": "https://github.com/wyclike/StreamScribe"
+    },
+    {
+      "id": "untrusted-audio-adapters",
+      "name": "Untrusted Audio Adapters evaluation",
+      "full_title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+      "arxiv_id": "2612.08495",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.08495",
+      "categories": [
+        "safety",
+        "robustness"
+      ],
+      "size": "held-out clean/control/triggered conditions: 500 examples each; 200-example boundary stress tests; 64-example sanitized tool case studies",
+      "io": "audio question answering with clean or trigger-bearing speech/text → answer, target phrase or sanitized tool action",
+      "metrics": [
+        "clean utility exact match and token F1",
+        "target-phrase rate (%)",
+        "clean/control leakage (%)",
+        "sanitized tool-impact rate (%)"
+      ],
+      "summary": "A scoped evaluation framework for third-party LoRA adapters on general audio-language models. Jointly tests clean utility, accidental leakage, trigger-conditioned behavior and sanitized downstream tool impact, with separately trained cross-family replications.",
+      "note": "Included as an evaluation framework, not a ready-to-run fixed dataset or broad agent leaderboard. The official release supplies core training/inference/evaluation scripts but no audio, annotations, weights or experiment outputs. Only the two unadapted Qwen2.5-Omni-3B control rates in Table 2 are imported; poisoned/clean adapter variants and case-study ranges are not base-model scores. Trigger experiments are scoped to the paper’s constructed conditions; low leakage there is not a deployment safety guarantee. Authors report AAAI 2027 acceptance, but venue-owned acceptance evidence could not be verified and publication is not claimed. No experiments were rerun.",
+      "code": "https://github.com/Rosita777/audio-adapters"
     }
   ]
 }
