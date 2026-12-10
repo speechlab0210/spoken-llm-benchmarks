@@ -14017,6 +14017,88 @@
       "summary": "A scoped evaluation framework for third-party LoRA adapters on general audio-language models. Jointly tests clean utility, accidental leakage, trigger-conditioned behavior and sanitized downstream tool impact, with separately trained cross-family replications.",
       "note": "Included as an evaluation framework, not a ready-to-run fixed dataset or broad agent leaderboard. The official release supplies core training/inference/evaluation scripts but no audio, annotations, weights or experiment outputs. Only the two unadapted Qwen2.5-Omni-3B control rates in Table 2 are imported; poisoned/clean adapter variants and case-study ranges are not base-model scores. Trigger experiments are scoped to the paper’s constructed conditions; low leakage there is not a deployment safety guarantee. Authors report AAAI 2027 acceptance, but venue-owned acceptance evidence could not be verified and publication is not claimed. No experiments were rerun.",
       "code": "https://github.com/Rosita777/audio-adapters"
+    },
+    {
+      "id": "duplexworld-omni",
+      "name": "DuplexWorld-Omni",
+      "full_title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "arxiv_id": "2612.14354",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14354",
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "audio-grounding"
+      ],
+      "size": "360 three-stage tasks and 1,080 cues across five live simulated worlds; three runs per task",
+      "io": "streaming speech, environmental audio and video → speech and tools that change a shared environment",
+      "metrics": [
+        "stage/task completion (%)",
+        "cue handling (%)",
+        "TOR@2 (%)",
+        "backchannel selectivity (%)",
+        "median latency (s)",
+        "UTMOSv2"
+      ],
+      "summary": "Tests full-duplex conversation, audiovisual cue handling and tool use in live computer-use, smart-home, Minecraft, pedestrian-navigation and in-car environments. Tasks and cues are graded separately using state, actions and transcript assertions.",
+      "note": "Tables 3–5 preserve eight speech-system configurations; the text-only control is excluded. GPT Live, Gander, Realtime Venus and DuplexOmni use GPT-6 Astra at medium reasoning effort; these are complete harness records, not bare-model scores. The audio-only ablation is separate. Table 3 point estimates retain printed 95% intervals in their sources; zero outcomes use one-sided Wilson upper bounds. Missing cue scores remain blank. Late/unreached cues count as failed, inapplicable cues are excluded, and metrics average runs within tasks then tasks. Conversational fluency and task success are distinct. No experiments were rerun.",
+      "code": "https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni"
+    },
+    {
+      "id": "asyncvoicebench",
+      "name": "AsyncVoiceBench",
+      "full_title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+      "arxiv_id": "2612.14829",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14829",
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "dialogue"
+      ],
+      "size": "100 English episodes from 29 templates; 456 recorded user utterances, 26 min 14 s",
+      "io": "continuous recorded speech and asynchronous sandbox events → speech and task-lifecycle operations",
+      "metrics": [
+        "ToolSel F1 (0–1)",
+        "ArgAcc (0–1)",
+        "Pass@1 (0–1)",
+        "RespQual (0–1)",
+        "Natural (0–1)",
+        "follow-up answer rate (%)",
+        "median follow-up latency (s)"
+      ],
+      "summary": "Evaluates concurrent task delegation, updates, inspection and cancellation while conversation continues. Frozen task materials and controlled background events test out-of-order results, failures and follow-up responses.",
+      "note": "Imported Table 3 full-system results only; Full-Duplex-Bench v3 scores and architectural ablations are separate. X-Live Base/Dual are complete ASR–frontend–TTS systems with a GPT-6 Astra medium backend, not the text-only frontend checkpoints. Other rows retain their AVB adapter configurations. ToolSel is effect-level F1; RespQual and Natural are transcript-judge scores mapped to 0–1, not acoustic quality. FU-Ans uses valid follow-ups; FU-Lat is the median for substantive grounded answers, so low latency alone does not imply reliable responses. English only; no experiments were rerun.",
+      "code": "https://github.com/HengtaoWu/xlive/tree/main/benchmark",
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "id": "tc-sparq",
+      "name": "TC-SpARQ",
+      "full_title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
+      "arxiv_id": "2612.14905",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14905",
+      "categories": [
+        "auditory-perception",
+        "reasoning",
+        "audio-grounding"
+      ],
+      "size": "57,718 train / 4,792 dev / 4,687 test / 1,556 held-out three-interferer QA instances; 10-second binaural scenes",
+      "io": "binaural scene, explicit target-event query and multiple-choice question → answer option",
+      "metrics": [
+        "task accuracy (%)",
+        "static/dynamic macro accuracy (%)",
+        "audio/spatial ablation and choice-permutation controls"
+      ],
+      "summary": "Tests target-specific spatial reasoning across 12 static and dynamic question types, absent events and interfering sounds. A held-out three-interferer split and input-removal controls probe generalization and shortcut use.",
+      "note": "Imported Table 4 general audio-language baselines and separately named task-tuned versions. MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct and MiDashengLM-7B receive averaged mono audio; tuned MOSS, BAT and SMOSS records are not scores of their unadapted backbones. Test-3Intf static/dynamic scores are unweighted task-macro averages; missing or unparseable answers are incorrect. HRTF subjects are shared across splits. The official repository currently provides code only: benchmark data and trained checkpoints are forthcoming. Authors claim AAAI 2027; venue-owned acceptance was not independently verified. No experiments were rerun.",
+      "code": "https://github.com/jackykj/TC-SpARQ"
     }
   ]
 }

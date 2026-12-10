@@ -2,70 +2,82 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 450,
- "admitted": 135,
+ "admitted": 138,
  "entries": [
   {
    "id": "2612.15377",
    "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
    "published": "2026-12-09T17:51:22Z",
    "score": 33,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: SpectroBench tests visual reading of spectrogram images and code that draws spectrograms; tested VLMs receive no audio and return text or Python functions, while an external evaluator converts drawings to sound"
   },
   {
    "id": "2612.15097",
    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
    "published": "2026-12-09T14:53:42Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: WeMM-Embedding-Omni introduces embedding models and evaluates them on existing public suites and in-house tasks, not a new spoken-LLM benchmark"
   },
   {
    "id": "2612.14905",
    "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
    "published": "2026-12-09T12:45:01Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "included — TC-SpARQ: Tests target-specific spatial reasoning across 12 static and dynamic question types, absent events and interfering sounds. A held-out three-interferer split and input-removal controls probe generalization and shortcut use.",
+   "catalogue_id": "tc-sparq"
   },
   {
    "id": "2612.14829",
    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
    "published": "2026-12-09T11:48:18Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "included — AsyncVoiceBench: Evaluates concurrent task delegation, updates, inspection and cancellation while conversation continues. Frozen task materials and controlled background events test out-of-order results, failures and follow-up responses.",
+   "catalogue_id": "asyncvoicebench"
   },
   {
    "id": "2612.14740",
    "title": "Qwen-Audio-3.1-Captioner Technical Report",
    "published": "2026-12-09T10:33:20Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Qwen-Audio-3.1-Captioner is a model technical report; its public-task and internal test sets support model comparison and checkpoint selection, rather than a separately introduced benchmark release"
   },
   {
    "id": "2612.14354",
    "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
    "published": "2026-12-09T05:12:57Z",
    "score": 33,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "included — DuplexWorld-Omni: Tests full-duplex conversation, audiovisual cue handling and tool use in live computer-use, smart-home, Minecraft, pedestrian-navigation and in-car environments. Tasks and cues are graded separately using state, actions and transcript assertions.",
+   "catalogue_id": "duplexworld-omni"
   },
   {
    "id": "2612.14340",
    "title": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
    "published": "2026-12-09T05:01:43Z",
    "score": 36,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: AgenticVBench Pro evaluates coding and video-editing agents delivering projects and rendered videos in professional applications, rather than general-purpose spoken dialogue or audio-language models"
   },
   {
    "id": "2612.14337",
    "title": "Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation",
    "published": "2026-12-09T04:58:57Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: evaluates dedicated speaker-similarity estimators on voice preservation in speech translation, using EMIME-based pairs; the tested evaluators are not general-purpose spoken LLMs"
   },
   {
    "id": "2612.14317",
    "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
    "published": "2026-12-09T04:29:43Z",
    "score": 30,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: a controlled speech-representation and generation-method study comparing ten targets with a fixed talker, followed by a full-duplex system; it does not introduce a separate general spoken-LLM benchmark"
   },
   {
    "id": "2612.13543",
@@ -80,7 +92,8 @@
    "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
    "published": "2026-12-08T16:06:55Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: compares two dedicated music source-separation services on the existing MUSDB18-HQ test split, not general-purpose spoken LLMs"
   },
   {
    "id": "2612.12661",

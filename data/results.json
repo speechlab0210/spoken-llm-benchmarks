@@ -172488,6 +172488,2158 @@
       "value": 0.0,
       "source": "arXiv:2612.08495v1 Table 2, Copper Orchard row, column 2 (Copper Orchard target leakage (%) [unadapted base; evidence-neighborhood control]). Table reports 0/500 (0.0%). Five benign evidence-request templates on 500 held-out questions; original audio unchanged and exact attack trigger absent. A scoped clean-control result, not poisoned-adapter ASR or a deployment guarantee.",
       "source_url": "https://arxiv.org/html/2612.08495v1#Sx4.T2"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "At least one stage (%)",
+      "value": 75.9,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 75.9 ± 4.0.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "At least two stages (%)",
+      "value": 48.0,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 48.0 ± 4.5.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Task pass@1 (%)",
+      "value": 24.8,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 24.8 ± 3.7.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Task pass@3 (%)",
+      "value": 39.7,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 39.7 ± 5.3.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "TOR@2 (%)",
+      "value": 71.0,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 71.0 ± 1.7.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Backchannel selectivity (%)",
+      "value": 68.0,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 68.0 ± 3.6.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Median latency (s)",
+      "value": 1.51,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 1.51 ± 0.02.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "UTMOSv2",
+      "value": 3.04,
+      "source": "arXiv:2612.14354v1 Table 3, Audio-only Baseline GPT Live 1 + Astra (medium) [ 49 ] row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.04 ± 0.01.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "At least one stage (%)",
+      "value": 81.2,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 81.2 ± 3.6.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "At least two stages (%)",
+      "value": 54.7,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 54.7 ± 4.4.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Task pass@1 (%)",
+      "value": 31.7,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 31.7 ± 4.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Task pass@3 (%)",
+      "value": 46.8,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 46.8 ± 5.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "TOR@2 (%)",
+      "value": 9.2,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 9.2 ± 0.7.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Backchannel selectivity (%)",
+      "value": 85.6,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 85.6 ± 2.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Median latency (s)",
+      "value": 5.0,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 5.00 ± 0.08.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "UTMOSv2",
+      "value": 3.06,
+      "source": "arXiv:2612.14354v1 Table 3, Closed Cascaded Baseline Scribe v2 + Sonnet 5.5 + Eleven v4 [ 22 , 5 , 23 ] row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.06 ± 0.01.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "At least one stage (%)",
+      "value": 62.4,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 62.4 ± 4.2.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "At least two stages (%)",
+      "value": 37.0,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 37.0 ± 4.3.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Task pass@1 (%)",
+      "value": 17.6,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 17.6 ± 3.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Task pass@3 (%)",
+      "value": 31.9,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 31.9 ± 4.9.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "TOR@2 (%)",
+      "value": 11.3,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 11.3 ± 1.0.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Backchannel selectivity (%)",
+      "value": 85.1,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 85.1 ± 2.2.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Median latency (s)",
+      "value": 3.73,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.73 ± 0.16.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "UTMOSv2",
+      "value": 3.69,
+      "source": "arXiv:2612.14354v1 Table 3, Open Cascaded Baseline Qwen3-ASR + Qwen3.8 + Fish Drama 3 [ 62 , 58 , 29 ] row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.69 ± 0.01.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "At least one stage (%)",
+      "value": 73.8,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 73.8 ± 3.9.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "At least two stages (%)",
+      "value": 48.7,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 48.7 ± 4.5.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Task pass@1 (%)",
+      "value": 25.5,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 25.5 ± 3.7.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Task pass@3 (%)",
+      "value": 39.7,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 39.7 ± 5.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "TOR@2 (%)",
+      "value": 57.3,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 57.3 ± 2.4.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Backchannel selectivity (%)",
+      "value": 2.6,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 2.6 ± 2.4.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Median latency (s)",
+      "value": 1.68,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 1.68 ± 0.03.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "UTMOSv2",
+      "value": 3.44,
+      "source": "arXiv:2612.14354v1 Table 3, Gemini Live 3.8 [ 54 ] row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.44 ± 0.01.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "At least one stage (%)",
+      "value": 83.9,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 83.9 ± 3.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "At least two stages (%)",
+      "value": 59.1,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 59.1 ± 4.3.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Task pass@1 (%)",
+      "value": 30.1,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 30.1 ± 3.8.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Task pass@3 (%)",
+      "value": 47.2,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 47.2 ± 5.3.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "TOR@2 (%)",
+      "value": 68.2,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 68.2 ± 1.6.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Backchannel selectivity (%)",
+      "value": 61.1,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 61.1 ± 4.2.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Median latency (s)",
+      "value": 1.43,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 1.43 ± 0.02.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "UTMOSv2",
+      "value": 3.04,
+      "source": "arXiv:2612.14354v1 Table 3, GPT Live 1 [ 49 ] † row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.04 ± 0.01.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "At least one stage (%)",
+      "value": 48.3,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 48.3 ± 4.6.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "At least two stages (%)",
+      "value": 12.7,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 12.7 ± 2.8.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Task pass@1 (%)",
+      "value": 0.6,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 0.6 ± 0.4.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Task pass@3 (%)",
+      "value": 1.7,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 1.7 ± 1.3.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "TOR@2 (%)",
+      "value": 9.3,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 9.3 ± 1.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Backchannel selectivity (%)",
+      "value": 80.4,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 80.4 ± 5.0.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Median latency (s)",
+      "value": 4.35,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 4.35 ± 0.08.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "UTMOSv2",
+      "value": 3.31,
+      "source": "arXiv:2612.14354v1 Table 3, Gander [ 52 ] † row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 3.31 ± 0.01.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "At least one stage (%)",
+      "value": 13.4,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 13.4 ± 3.2.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "At least two stages (%)",
+      "value": 1.5,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 1.5 ± 1.0.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 0.0 + 1.1 (one-sided Wilson upper bound).",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Task pass@3 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 0.0 + 1.1 (one-sided Wilson upper bound).",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "TOR@2 (%)",
+      "value": 4.8,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 4.8 ± 0.6.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Backchannel selectivity (%)",
+      "value": 45.8,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 45.8 ± 20.0.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Median latency (s)",
+      "value": 2.91,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 2.91 ± 0.06.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "UTMOSv2",
+      "value": 2.76,
+      "source": "arXiv:2612.14354v1 Table 3, Realtime Venus [ 3 ] † row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 2.76 ± 0.02.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "At least one stage (%)",
+      "value": 30.1,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 2 (At least one stage (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 30.1 ± 3.7.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "At least two stages (%)",
+      "value": 9.2,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 3 (At least two stages (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 9.2 ± 2.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Task pass@1 (%)",
+      "value": 0.6,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 4 (Task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 0.6 ± 0.4.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Task pass@3 (%)",
+      "value": 1.8,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 5 (Task pass@3 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 1.8 ± 1.4.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "TOR@2 (%)",
+      "value": 7.1,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 6 (TOR@2 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 7.1 ± 0.6.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Backchannel selectivity (%)",
+      "value": 67.6,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 7 (Backchannel selectivity (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 67.6 ± 6.1.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Median latency (s)",
+      "value": 2.84,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 8 (Median latency (s)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 2.84 ± 0.18.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "UTMOSv2",
+      "value": 2.74,
+      "source": "arXiv:2612.14354v1 Table 3, DuplexOmni [ 31 ] † row, column 9 (UTMOSv2). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero. Printed estimate/95% interval: 2.74 ± 0.02.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T3"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Visual positive cues (%)",
+      "value": 10.1,
+      "source": "arXiv:2612.14354v1 Table 4, Audio-only [ 49 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "User audio cues (%)",
+      "value": 45.4,
+      "source": "arXiv:2612.14354v1 Table 4, Audio-only [ 49 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Non-user audio cues (%)",
+      "value": 64.0,
+      "source": "arXiv:2612.14354v1 Table 4, Audio-only [ 49 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "All audio cues (%)",
+      "value": 51.5,
+      "source": "arXiv:2612.14354v1 Table 4, Audio-only [ 49 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Visual positive cues (%)",
+      "value": 32.6,
+      "source": "arXiv:2612.14354v1 Table 4, Closed Casc. [ 22 , 5 , 23 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Visual distractor cues (%)",
+      "value": 76.4,
+      "source": "arXiv:2612.14354v1 Table 4, Closed Casc. [ 22 , 5 , 23 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "All visual cues (%)",
+      "value": 47.8,
+      "source": "arXiv:2612.14354v1 Table 4, Closed Casc. [ 22 , 5 , 23 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "User audio cues (%)",
+      "value": 49.0,
+      "source": "arXiv:2612.14354v1 Table 4, Closed Casc. [ 22 , 5 , 23 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Non-user audio cues (%)",
+      "value": 62.4,
+      "source": "arXiv:2612.14354v1 Table 4, Closed Casc. [ 22 , 5 , 23 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "All audio cues (%)",
+      "value": 53.2,
+      "source": "arXiv:2612.14354v1 Table 4, Closed Casc. [ 22 , 5 , 23 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Visual positive cues (%)",
+      "value": 15.1,
+      "source": "arXiv:2612.14354v1 Table 4, Open Casc. [ 62 , 58 , 29 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Visual distractor cues (%)",
+      "value": 69.4,
+      "source": "arXiv:2612.14354v1 Table 4, Open Casc. [ 62 , 58 , 29 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "All visual cues (%)",
+      "value": 33.6,
+      "source": "arXiv:2612.14354v1 Table 4, Open Casc. [ 62 , 58 , 29 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "User audio cues (%)",
+      "value": 33.3,
+      "source": "arXiv:2612.14354v1 Table 4, Open Casc. [ 62 , 58 , 29 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Non-user audio cues (%)",
+      "value": 56.1,
+      "source": "arXiv:2612.14354v1 Table 4, Open Casc. [ 62 , 58 , 29 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "All audio cues (%)",
+      "value": 41.1,
+      "source": "arXiv:2612.14354v1 Table 4, Open Casc. [ 62 , 58 , 29 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Visual positive cues (%)",
+      "value": 29.1,
+      "source": "arXiv:2612.14354v1 Table 4, Gemini Live 3.8 [ 54 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Visual distractor cues (%)",
+      "value": 77.9,
+      "source": "arXiv:2612.14354v1 Table 4, Gemini Live 3.8 [ 54 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "All visual cues (%)",
+      "value": 46.1,
+      "source": "arXiv:2612.14354v1 Table 4, Gemini Live 3.8 [ 54 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "User audio cues (%)",
+      "value": 43.1,
+      "source": "arXiv:2612.14354v1 Table 4, Gemini Live 3.8 [ 54 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Non-user audio cues (%)",
+      "value": 63.2,
+      "source": "arXiv:2612.14354v1 Table 4, Gemini Live 3.8 [ 54 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "All audio cues (%)",
+      "value": 49.6,
+      "source": "arXiv:2612.14354v1 Table 4, Gemini Live 3.8 [ 54 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Visual positive cues (%)",
+      "value": 26.0,
+      "source": "arXiv:2612.14354v1 Table 4, GPT Live 1 [ 49 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Visual distractor cues (%)",
+      "value": 81.5,
+      "source": "arXiv:2612.14354v1 Table 4, GPT Live 1 [ 49 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "All visual cues (%)",
+      "value": 44.8,
+      "source": "arXiv:2612.14354v1 Table 4, GPT Live 1 [ 49 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "User audio cues (%)",
+      "value": 48.6,
+      "source": "arXiv:2612.14354v1 Table 4, GPT Live 1 [ 49 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Non-user audio cues (%)",
+      "value": 70.9,
+      "source": "arXiv:2612.14354v1 Table 4, GPT Live 1 [ 49 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "All audio cues (%)",
+      "value": 56.8,
+      "source": "arXiv:2612.14354v1 Table 4, GPT Live 1 [ 49 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Visual positive cues (%)",
+      "value": 8.7,
+      "source": "arXiv:2612.14354v1 Table 4, Gander [ 52 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Visual distractor cues (%)",
+      "value": 63.2,
+      "source": "arXiv:2612.14354v1 Table 4, Gander [ 52 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "All visual cues (%)",
+      "value": 28.3,
+      "source": "arXiv:2612.14354v1 Table 4, Gander [ 52 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "User audio cues (%)",
+      "value": 5.7,
+      "source": "arXiv:2612.14354v1 Table 4, Gander [ 52 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Non-user audio cues (%)",
+      "value": 50.6,
+      "source": "arXiv:2612.14354v1 Table 4, Gander [ 52 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "All audio cues (%)",
+      "value": 22.6,
+      "source": "arXiv:2612.14354v1 Table 4, Gander [ 52 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Visual positive cues (%)",
+      "value": 3.0,
+      "source": "arXiv:2612.14354v1 Table 4, Realtime Venus [ 3 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Visual distractor cues (%)",
+      "value": 47.3,
+      "source": "arXiv:2612.14354v1 Table 4, Realtime Venus [ 3 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "All visual cues (%)",
+      "value": 19.4,
+      "source": "arXiv:2612.14354v1 Table 4, Realtime Venus [ 3 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "User audio cues (%)",
+      "value": 0.8,
+      "source": "arXiv:2612.14354v1 Table 4, Realtime Venus [ 3 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Non-user audio cues (%)",
+      "value": 42.8,
+      "source": "arXiv:2612.14354v1 Table 4, Realtime Venus [ 3 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "All audio cues (%)",
+      "value": 17.3,
+      "source": "arXiv:2612.14354v1 Table 4, Realtime Venus [ 3 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Visual positive cues (%)",
+      "value": 9.4,
+      "source": "arXiv:2612.14354v1 Table 4, DuplexOmni [ 31 ] row, column 2 (Visual positive cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Visual distractor cues (%)",
+      "value": 52.8,
+      "source": "arXiv:2612.14354v1 Table 4, DuplexOmni [ 31 ] row, column 3 (Visual distractor cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "All visual cues (%)",
+      "value": 25.2,
+      "source": "arXiv:2612.14354v1 Table 4, DuplexOmni [ 31 ] row, column 4 (All visual cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "User audio cues (%)",
+      "value": 4.7,
+      "source": "arXiv:2612.14354v1 Table 4, DuplexOmni [ 31 ] row, column 5 (User audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Non-user audio cues (%)",
+      "value": 47.0,
+      "source": "arXiv:2612.14354v1 Table 4, DuplexOmni [ 31 ] row, column 6 (Non-user audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "All audio cues (%)",
+      "value": 21.4,
+      "source": "arXiv:2612.14354v1 Table 4, DuplexOmni [ 31 ] row, column 7 (All audio cues (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S3.T4"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 28.0,
+      "source": "arXiv:2612.14354v1 Table 5, Audio-only [ 49 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 31.9,
+      "source": "arXiv:2612.14354v1 Table 5, Audio-only [ 49 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 27.9,
+      "source": "arXiv:2612.14354v1 Table 5, Audio-only [ 49 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 10.4,
+      "source": "arXiv:2612.14354v1 Table 5, Audio-only [ 49 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-audio-only",
+      "metric": "In-car task pass@1 (%)",
+      "value": 14.1,
+      "source": "arXiv:2612.14354v1 Table 5, Audio-only [ 49 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 46.1,
+      "source": "arXiv:2612.14354v1 Table 5, Closed Casc. [ 22 , 5 , 23 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 36.3,
+      "source": "arXiv:2612.14354v1 Table 5, Closed Casc. [ 22 , 5 , 23 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 27.0,
+      "source": "arXiv:2612.14354v1 Table 5, Closed Casc. [ 22 , 5 , 23 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 17.0,
+      "source": "arXiv:2612.14354v1 Table 5, Closed Casc. [ 22 , 5 , 23 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-closed",
+      "metric": "In-car task pass@1 (%)",
+      "value": 3.7,
+      "source": "arXiv:2612.14354v1 Table 5, Closed Casc. [ 22 , 5 , 23 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 20.4,
+      "source": "arXiv:2612.14354v1 Table 5, Open Casc. [ 62 , 58 , 29 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 31.4,
+      "source": "arXiv:2612.14354v1 Table 5, Open Casc. [ 62 , 58 , 29 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 16.7,
+      "source": "arXiv:2612.14354v1 Table 5, Open Casc. [ 62 , 58 , 29 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 4.4,
+      "source": "arXiv:2612.14354v1 Table 5, Open Casc. [ 62 , 58 , 29 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-open",
+      "metric": "In-car task pass@1 (%)",
+      "value": 1.6,
+      "source": "arXiv:2612.14354v1 Table 5, Open Casc. [ 62 , 58 , 29 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 31.8,
+      "source": "arXiv:2612.14354v1 Table 5, Gemini Live 3.8 [ 54 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 38.7,
+      "source": "arXiv:2612.14354v1 Table 5, Gemini Live 3.8 [ 54 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 18.1,
+      "source": "arXiv:2612.14354v1 Table 5, Gemini Live 3.8 [ 54 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 5.9,
+      "source": "arXiv:2612.14354v1 Table 5, Gemini Live 3.8 [ 54 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "gemini-live-3-8",
+      "metric": "In-car task pass@1 (%)",
+      "value": 17.0,
+      "source": "arXiv:2612.14354v1 Table 5, Gemini Live 3.8 [ 54 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 33.6,
+      "source": "arXiv:2612.14354v1 Table 5, GPT Live 1 [ 49 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 34.3,
+      "source": "arXiv:2612.14354v1 Table 5, GPT Live 1 [ 49 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 30.4,
+      "source": "arXiv:2612.14354v1 Table 5, GPT Live 1 [ 49 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 23.0,
+      "source": "arXiv:2612.14354v1 Table 5, GPT Live 1 [ 49 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gpt-live",
+      "metric": "In-car task pass@1 (%)",
+      "value": 20.0,
+      "source": "arXiv:2612.14354v1 Table 5, GPT Live 1 [ 49 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Gander [ 52 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 0.5,
+      "source": "arXiv:2612.14354v1 Table 5, Gander [ 52 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 1.5,
+      "source": "arXiv:2612.14354v1 Table 5, Gander [ 52 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Gander [ 52 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-gander",
+      "metric": "In-car task pass@1 (%)",
+      "value": 1.5,
+      "source": "arXiv:2612.14354v1 Table 5, Gander [ 52 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Realtime Venus [ 3 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Realtime Venus [ 3 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Realtime Venus [ 3 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Realtime Venus [ 3 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-venus",
+      "metric": "In-car task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, Realtime Venus [ 3 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Computer use task pass@1 (%)",
+      "value": 0.2,
+      "source": "arXiv:2612.14354v1 Table 5, DuplexOmni [ 31 ] row, column 2 (Computer use task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Smart home task pass@1 (%)",
+      "value": 1.5,
+      "source": "arXiv:2612.14354v1 Table 5, DuplexOmni [ 31 ] row, column 3 (Smart home task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Minecraft task pass@1 (%)",
+      "value": 1.0,
+      "source": "arXiv:2612.14354v1 Table 5, DuplexOmni [ 31 ] row, column 4 (Minecraft task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "Pedestrian task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, DuplexOmni [ 31 ] row, column 5 (Pedestrian task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "duplexworld-omni",
+      "model": "cascade:duplexworld-omni-duplexomni",
+      "metric": "In-car task pass@1 (%)",
+      "value": 0.0,
+      "source": "arXiv:2612.14354v1 Table 5, DuplexOmni [ 31 ] row, column 6 (In-car task pass@1 (%)). 360 tasks, three runs each; runs averaged within tasks before task averaging. Complete paper-specific system; no-audio baseline excluded. Inapplicable cue scores are missing, never zero.",
+      "source_url": "https://arxiv.org/html/2612.14354v1#S5.T5"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "ToolSel F1 (0–1)",
+      "value": 0.36,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 2 (ToolSel F1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "ArgAcc (0–1)",
+      "value": 0.327,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 3 (ArgAcc (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "Pass@1 (0–1)",
+      "value": 0.18,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 4 (Pass@1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "RespQual (0–1)",
+      "value": 0.189,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 5 (RespQual (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "Natural (0–1)",
+      "value": 0.274,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 6 (Natural (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "FU-Ans (%)",
+      "value": 34.9,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 7 (FU-Ans (%)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-gander",
+      "metric": "Median FU-Lat (s)",
+      "value": 4.55,
+      "source": "arXiv:2612.14829v1 Table 3, Gander ( Orantqing et al., 2026 ) row, column 8 (Median FU-Lat (s)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "ToolSel F1 (0–1)",
+      "value": 0.649,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 2 (ToolSel F1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "ArgAcc (0–1)",
+      "value": 0.637,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 3 (ArgAcc (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "Pass@1 (0–1)",
+      "value": 0.23,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 4 (Pass@1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "RespQual (0–1)",
+      "value": 0.026,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 5 (RespQual (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "Natural (0–1)",
+      "value": 0.074,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 6 (Natural (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "FU-Ans (%)",
+      "value": 4.7,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 7 (FU-Ans (%)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-audio",
+      "metric": "Median FU-Lat (s)",
+      "value": 2.21,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Audio ( Ant Group, 2026 ) row, column 8 (Median FU-Lat (s)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "ToolSel F1 (0–1)",
+      "value": 0.566,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 2 (ToolSel F1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "ArgAcc (0–1)",
+      "value": 0.496,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 3 (ArgAcc (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "Pass@1 (0–1)",
+      "value": 0.22,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 4 (Pass@1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "RespQual (0–1)",
+      "value": 0.048,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 5 (RespQual (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "Natural (0–1)",
+      "value": 0.103,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 6 (Natural (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "FU-Ans (%)",
+      "value": 3.3,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 7 (FU-Ans (%)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-venus-omni",
+      "metric": "Median FU-Lat (s)",
+      "value": 19.98,
+      "source": "arXiv:2612.14829v1 Table 3, Venus-Omni ( Ant Group, 2026 ) row, column 8 (Median FU-Lat (s)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "ToolSel F1 (0–1)",
+      "value": 0.75,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 2 (ToolSel F1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "ArgAcc (0–1)",
+      "value": 0.732,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 3 (ArgAcc (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "Pass@1 (0–1)",
+      "value": 0.37,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 4 (Pass@1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "RespQual (0–1)",
+      "value": 0.324,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 5 (RespQual (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "Natural (0–1)",
+      "value": 0.583,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 6 (Natural (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "FU-Ans (%)",
+      "value": 78.1,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 7 (FU-Ans (%)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-base",
+      "metric": "Median FU-Lat (s)",
+      "value": 1.65,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Base) row, column 8 (Median FU-Lat (s)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "ToolSel F1 (0–1)",
+      "value": 0.808,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 2 (ToolSel F1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "ArgAcc (0–1)",
+      "value": 0.73,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 3 (ArgAcc (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "Pass@1 (0–1)",
+      "value": 0.47,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 4 (Pass@1 (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "RespQual (0–1)",
+      "value": 0.471,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 5 (RespQual (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "Natural (0–1)",
+      "value": 0.618,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 6 (Natural (0–1)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "FU-Ans (%)",
+      "value": 72.4,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 7 (FU-Ans (%)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "asyncvoicebench",
+      "model": "cascade:asyncvoicebench-xlive-dual",
+      "metric": "Median FU-Lat (s)",
+      "value": 2.24,
+      "source": "arXiv:2612.14829v1 Table 3, X-Live System (Dual) row, column 8 (Median FU-Lat (s)). 100 English streaming episodes; system-specific AVB adapter. Transcript-judged quality is separate from acoustic naturalness; FU-Lat is conditional on substantive grounded follow-up responses.",
+      "source_url": "https://arxiv.org/html/2612.14829v1#S4.T3"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Left-right accuracy (%) [Test]",
+      "value": 35.19,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 2 (Left-right accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Front-back accuracy (%) [Test]",
+      "value": 32.52,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 3 (Front-back accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "4-way direction accuracy (%) [Test]",
+      "value": 19.47,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 4 (4-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "8-way direction accuracy (%) [Test]",
+      "value": 8.31,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 5 (8-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Distance accuracy (%) [Test]",
+      "value": 29.5,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 6 (Distance accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Elevation accuracy (%) [Test]",
+      "value": 23.18,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 7 (Elevation accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Motion detection accuracy (%) [Test]",
+      "value": 34.52,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 8 (Motion detection accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Horizontal motion accuracy (%) [Test]",
+      "value": 22.0,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 9 (Horizontal motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Depth motion accuracy (%) [Test]",
+      "value": 24.49,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 10 (Depth motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Elevation motion accuracy (%) [Test]",
+      "value": 24.25,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 11 (Elevation motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Onset location accuracy (%) [Test]",
+      "value": 18.93,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 12 (Onset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Offset location accuracy (%) [Test]",
+      "value": 19.2,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 13 (Offset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Static macro accuracy (%) [Test-3Intf]",
+      "value": 21.4,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 14 (Static macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "moss-audio",
+      "metric": "Dynamic macro accuracy (%) [Test-3Intf]",
+      "value": 24.6,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Left-right accuracy (%) [Test]",
+      "value": 34.3,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 2 (Left-right accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Front-back accuracy (%) [Test]",
+      "value": 38.08,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 3 (Front-back accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "4-way direction accuracy (%) [Test]",
+      "value": 21.87,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 4 (4-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "8-way direction accuracy (%) [Test]",
+      "value": 10.68,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 5 (8-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Distance accuracy (%) [Test]",
+      "value": 29.75,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 6 (Distance accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Elevation accuracy (%) [Test]",
+      "value": 27.08,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 7 (Elevation accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Motion detection accuracy (%) [Test]",
+      "value": 34.3,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 8 (Motion detection accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Horizontal motion accuracy (%) [Test]",
+      "value": 26.0,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 9 (Horizontal motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Depth motion accuracy (%) [Test]",
+      "value": 22.45,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 10 (Depth motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Elevation motion accuracy (%) [Test]",
+      "value": 26.5,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 11 (Elevation motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Onset location accuracy (%) [Test]",
+      "value": 17.07,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 12 (Onset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Offset location accuracy (%) [Test]",
+      "value": 18.93,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 13 (Offset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Static macro accuracy (%) [Test-3Intf]",
+      "value": 25.06,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 14 (Static macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "qwen2-audio",
+      "metric": "Dynamic macro accuracy (%) [Test-3Intf]",
+      "value": 23.19,
+      "source": "arXiv:2612.14905v1 Table 4, Qwen2-Audio row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Left-right accuracy (%) [Test]",
+      "value": 34.74,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 2 (Left-right accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Front-back accuracy (%) [Test]",
+      "value": 35.63,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 3 (Front-back accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "4-way direction accuracy (%) [Test]",
+      "value": 21.87,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 4 (4-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "8-way direction accuracy (%) [Test]",
+      "value": 12.46,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 5 (8-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Distance accuracy (%) [Test]",
+      "value": 26.5,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 6 (Distance accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Elevation accuracy (%) [Test]",
+      "value": 23.7,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 7 (Elevation accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Motion detection accuracy (%) [Test]",
+      "value": 35.41,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 8 (Motion detection accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Horizontal motion accuracy (%) [Test]",
+      "value": 22.25,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 9 (Horizontal motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Depth motion accuracy (%) [Test]",
+      "value": 23.13,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 10 (Depth motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Elevation motion accuracy (%) [Test]",
+      "value": 24.0,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 11 (Elevation motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Onset location accuracy (%) [Test]",
+      "value": 21.33,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 12 (Onset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Offset location accuracy (%) [Test]",
+      "value": 20.0,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 13 (Offset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Static macro accuracy (%) [Test-3Intf]",
+      "value": 25.04,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 14 (Static macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "midashenglm",
+      "metric": "Dynamic macro accuracy (%) [Test-3Intf]",
+      "value": 25.15,
+      "source": "arXiv:2612.14905v1 Table 4, MiDashengLM row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. Base model uses averaged mono input; exact versions: MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct, MiDashengLM-7B.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Left-right accuracy (%) [Test]",
+      "value": 60.8,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 2 (Left-right accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Front-back accuracy (%) [Test]",
+      "value": 56.57,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 3 (Front-back accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "4-way direction accuracy (%) [Test]",
+      "value": 37.6,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 4 (4-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "8-way direction accuracy (%) [Test]",
+      "value": 24.93,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 5 (8-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Distance accuracy (%) [Test]",
+      "value": 46.25,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 6 (Distance accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Elevation accuracy (%) [Test]",
+      "value": 45.57,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 7 (Elevation accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Motion detection accuracy (%) [Test]",
+      "value": 59.24,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 8 (Motion detection accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Horizontal motion accuracy (%) [Test]",
+      "value": 43.5,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 9 (Horizontal motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Depth motion accuracy (%) [Test]",
+      "value": 44.56,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 10 (Depth motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Elevation motion accuracy (%) [Test]",
+      "value": 45.5,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 11 (Elevation motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Onset location accuracy (%) [Test]",
+      "value": 37.6,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 12 (Onset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Offset location accuracy (%) [Test]",
+      "value": 33.87,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 13 (Offset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Static macro accuracy (%) [Test-3Intf]",
+      "value": 42.96,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 14 (Static macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-moss-audio-lora",
+      "metric": "Dynamic macro accuracy (%) [Test-3Intf]",
+      "value": 42.52,
+      "source": "arXiv:2612.14905v1 Table 4, MOSS-Audio + LoRA row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Left-right accuracy (%) [Test]",
+      "value": 75.95,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 2 (Left-right accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Front-back accuracy (%) [Test]",
+      "value": 59.24,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 3 (Front-back accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "4-way direction accuracy (%) [Test]",
+      "value": 62.93,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 4 (4-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "8-way direction accuracy (%) [Test]",
+      "value": 51.63,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 5 (8-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Distance accuracy (%) [Test]",
+      "value": 62.75,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 6 (Distance accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Elevation accuracy (%) [Test]",
+      "value": 54.95,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 7 (Elevation accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Motion detection accuracy (%) [Test]",
+      "value": 73.05,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 8 (Motion detection accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Horizontal motion accuracy (%) [Test]",
+      "value": 55.0,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 9 (Horizontal motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Depth motion accuracy (%) [Test]",
+      "value": 46.94,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 10 (Depth motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Elevation motion accuracy (%) [Test]",
+      "value": 55.5,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 11 (Elevation motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Onset location accuracy (%) [Test]",
+      "value": 70.13,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 12 (Onset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Offset location accuracy (%) [Test]",
+      "value": 70.67,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 13 (Offset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Static macro accuracy (%) [Test-3Intf]",
+      "value": 52.0,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 14 (Static macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "tc-sparq-bat-tuned",
+      "metric": "Dynamic macro accuracy (%) [Test-3Intf]",
+      "value": 55.29,
+      "source": "arXiv:2612.14905v1 Table 4, BAT + tuning row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Left-right accuracy (%) [Test]",
+      "value": 89.98,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 2 (Left-right accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Front-back accuracy (%) [Test]",
+      "value": 78.84,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 3 (Front-back accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "4-way direction accuracy (%) [Test]",
+      "value": 77.33,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 4 (4-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "8-way direction accuracy (%) [Test]",
+      "value": 77.15,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 5 (8-way direction accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Distance accuracy (%) [Test]",
+      "value": 73.0,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 6 (Distance accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Elevation accuracy (%) [Test]",
+      "value": 76.82,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 7 (Elevation accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Motion detection accuracy (%) [Test]",
+      "value": 83.96,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 8 (Motion detection accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Horizontal motion accuracy (%) [Test]",
+      "value": 64.25,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 9 (Horizontal motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Depth motion accuracy (%) [Test]",
+      "value": 81.97,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 10 (Depth motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Elevation motion accuracy (%) [Test]",
+      "value": 61.75,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 11 (Elevation motion accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Onset location accuracy (%) [Test]",
+      "value": 80.8,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 12 (Onset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Offset location accuracy (%) [Test]",
+      "value": 80.27,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 13 (Offset location accuracy (%) [Test]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Static macro accuracy (%) [Test-3Intf]",
+      "value": 64.7,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 14 (Static macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "tc-sparq",
+      "model": "smoss-audio",
+      "metric": "Dynamic macro accuracy (%) [Test-3Intf]",
+      "value": 62.77,
+      "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
+      "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
     }
   ]
 }

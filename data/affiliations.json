@@ -28761,6 +28761,132 @@
     }
    ],
    "verify_note": "v1 PDF page 1 visually checked against HTML author block, including numbered author-to-institution markers. No separate country or postal location is printed; institutional names alone are not used to invent geographic attribution."
+  },
+  "duplexworld-omni": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 7,
+   "institutions": [
+    {
+     "inst": "university-of-maryland-college-park",
+     "raw": "University of Maryland, College Park",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "centific-global-solutions",
+     "raw": "Centific Global Solutions",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML, including numbered author affiliations. No separate country/location printed; unknown geography retained instead of assuming institutional headquarters. The first author lists Maryland first and Centific second; lead is the single primary affiliation, while first_author preserves both affiliations."
+  },
+  "asyncvoicebench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 5,
+   "institutions": [
+    {
+     "inst": "shanghai-jiao-tong-university",
+     "raw": "Shanghai Jiao Tong University",
+     "unit": "MoE Key Lab of Artificial Intelligence; X-LANCE Lab",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "shanghai-innovation-institute",
+     "raw": "Shanghai Innovation Institute",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "none",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML, including numbered author affiliations. No separate country/location printed; unknown geography retained instead of assuming institutional headquarters."
+  },
+  "tc-sparq": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 9,
+   "institutions": [
+    {
+     "inst": "university-of-surrey",
+     "raw": "University of Surrey",
+     "unit": null,
+     "country": "GB",
+     "city": "Guildford",
+     "lat": 51.24,
+     "lon": -0.59,
+     "placed": "printed",
+     "printed_city": "Guildford",
+     "printed_country": "United Kingdom",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "guangxi-university",
+     "raw": "Guangxi University",
+     "unit": null,
+     "country": "CN",
+     "city": "Nanning",
+     "lat": 22.84,
+     "lon": 108.29,
+     "placed": "printed",
+     "printed_city": "Nanning",
+     "printed_country": "China",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "v1 PDF page 1 visually checked against HTML, including numbered author affiliations. Guildford, United Kingdom and Nanning, China are explicitly printed; coordinates reuse existing normalized institution sites."
   }
  },
  "models": {
@@ -35516,6 +35642,225 @@
    "evidence_url": "https://arxiv.org/html/2612.12131v1#A3.T12",
    "evidence_quote": null,
    "note": "Cekura Table 12 complete voice-agent configuration. Reasoning, turn detection and commit provenance remain source-specific; not a bare text model score."
+  },
+  "cascade:duplexworld-omni-audio-only": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:duplexworld-omni-closed": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:duplexworld-omni-open": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:duplexworld-omni-gpt-live": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:duplexworld-omni-gander": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:duplexworld-omni-venus": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:duplexworld-omni-duplexomni": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14354v1#A4",
+   "evidence_quote": null,
+   "note": "Full evaluated configuration in Appendix D, including audio/video transport, turn control and delegated reasoning; no single builder assigned. Audio-only removes all frames and visual tool returns; other records retain audiovisual input. Closed/open cascades use the versions and settings in Section 4 and Appendix D."
+  },
+  "cascade:asyncvoicebench-gander": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14829v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Complete AVB system evaluated through its asynchronous adapter against the shared sandbox. X-Live includes Qwen3-ASR, Smart Turn, Breeze TTS and GPT-6 Astra medium backend; Gander/Venus follow their official pipelines with sandbox adapters. No assignment to bare model checkpoint or to a different benchmark harness."
+  },
+  "cascade:asyncvoicebench-venus-audio": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14829v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Complete AVB system evaluated through its asynchronous adapter against the shared sandbox. X-Live includes Qwen3-ASR, Smart Turn, Breeze TTS and GPT-6 Astra medium backend; Gander/Venus follow their official pipelines with sandbox adapters. No assignment to bare model checkpoint or to a different benchmark harness."
+  },
+  "cascade:asyncvoicebench-venus-omni": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14829v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Complete AVB system evaluated through its asynchronous adapter against the shared sandbox. X-Live includes Qwen3-ASR, Smart Turn, Breeze TTS and GPT-6 Astra medium backend; Gander/Venus follow their official pipelines with sandbox adapters. No assignment to bare model checkpoint or to a different benchmark harness."
+  },
+  "cascade:asyncvoicebench-xlive-base": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14829v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Complete AVB system evaluated through its asynchronous adapter against the shared sandbox. X-Live includes Qwen3-ASR, Smart Turn, Breeze TTS and GPT-6 Astra medium backend; Gander/Venus follow their official pipelines with sandbox adapters. No assignment to bare model checkpoint or to a different benchmark harness."
+  },
+  "cascade:asyncvoicebench-xlive-dual": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.14829v1#S4.SS1",
+   "evidence_quote": null,
+   "note": "Complete AVB system evaluated through its asynchronous adapter against the shared sandbox. X-Live includes Qwen3-ASR, Smart Turn, Breeze TTS and GPT-6 Astra medium backend; Gander/Venus follow their official pipelines with sandbox adapters. No assignment to bare model checkpoint or to a different benchmark harness."
+  },
+  "tc-sparq-moss-audio-lora": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "university-of-surrey",
+     "raw": "University of Surrey",
+     "unit": null,
+     "country": "GB",
+     "city": "Guildford",
+     "lat": 51.24,
+     "lon": -0.59,
+     "placed": "printed",
+     "printed_city": "Guildford",
+     "printed_country": "United Kingdom",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "guangxi-university",
+     "raw": "Guangxi University",
+     "unit": null,
+     "country": "CN",
+     "city": "Nanning",
+     "lat": 22.84,
+     "lon": 108.29,
+     "placed": "printed",
+     "printed_city": "Nanning",
+     "printed_country": "China",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.14905v1#S5",
+   "evidence_quote": "We additionally include MOSS-Audio + LoRA; BAT + tuning is our task-tuned BAT baseline.",
+   "note": "Task-specific adaptation introduced by the TC-SpARQ authors at University of Surrey and Guangxi University; kept separate from original MOSS-Audio or BAT builders and checkpoints."
+  },
+  "tc-sparq-bat-tuned": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "university-of-surrey",
+     "raw": "University of Surrey",
+     "unit": null,
+     "country": "GB",
+     "city": "Guildford",
+     "lat": 51.24,
+     "lon": -0.59,
+     "placed": "printed",
+     "printed_city": "Guildford",
+     "printed_country": "United Kingdom",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "guangxi-university",
+     "raw": "Guangxi University",
+     "unit": null,
+     "country": "CN",
+     "city": "Nanning",
+     "lat": 22.84,
+     "lon": 108.29,
+     "placed": "printed",
+     "printed_city": "Nanning",
+     "printed_country": "China",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.14905v1#S5",
+   "evidence_quote": "We additionally include MOSS-Audio + LoRA; BAT + tuning is our task-tuned BAT baseline.",
+   "note": "Task-specific adaptation introduced by the TC-SpARQ authors at University of Surrey and Guangxi University; kept separate from original MOSS-Audio or BAT builders and checkpoints."
+  },
+  "smoss-audio": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "university-of-surrey",
+     "raw": "University of Surrey",
+     "unit": null,
+     "country": "GB",
+     "city": "Guildford",
+     "lat": 51.24,
+     "lon": -0.59,
+     "placed": "printed",
+     "printed_city": "Guildford",
+     "printed_country": "United Kingdom",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "guangxi-university",
+     "raw": "Guangxi University",
+     "unit": null,
+     "country": "CN",
+     "city": "Nanning",
+     "lat": 22.84,
+     "lon": 108.29,
+     "placed": "printed",
+     "printed_city": "Nanning",
+     "printed_country": "China",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.14905v1#S5",
+   "evidence_quote": "We additionally include MOSS-Audio + LoRA; BAT + tuning is our task-tuned BAT baseline.",
+   "note": "Task-specific adaptation introduced by the TC-SpARQ authors at University of Surrey and Guangxi University; kept separate from original MOSS-Audio or BAT builders and checkpoints."
   }
  }
 }
