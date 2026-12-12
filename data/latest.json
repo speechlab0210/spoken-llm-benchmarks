@@ -1,9 +1,57 @@
 {
-  "fetched_at": "2026-12-10T22:26:23Z",
+  "fetched_at": "2026-12-12T15:39:56Z",
   "window_days": 10,
-  "scanned": 159,
-  "flagged_today": 10,
+  "scanned": 133,
+  "flagged_today": 3,
   "candidates": [
+    {
+      "id": "2612.16375",
+      "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+      "abstract": "Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient's appointment at another caller's request. We introduce CareCall-Bench, an open benchmark of simulated hospital front-desk calls built on $τ^2$-bench. It provides a fully synthetic Bengaluru hospital (40 doctors, 2,000 patients, 14 front-desk tools and a written front-desk policy) and 240 procedurally generated tasks in matched English/Hinglish pairs, covering booking, rescheduling, cancellation, lab-report enquiries, symptom-to-department routing, red-flag emergencies, panicking callers and privacy traps. Every task has a single verifiable correct outcome on the hospital database; safety and privacy are graded separately from task success. Evaluating 5 agents served on Amazon Bedrock, we find that the best agents complete about nine in ten calls in text, but privacy is the weakest skill: most agents changed or cancelled appointments for relatives they could not verify. Code-mixing costs accuracy: 108 matched pairs passed only in English against 65 only in Hinglish (exact McNemar p = 0.001). Reliability is lower than single-try accuracy: the strongest open agent passes 88% of tries but only 64% of tasks in all four tries. When agents hear callers through synthetic Indian voices, a noisy 8 kHz phone line and Amazon Transcribe, most lose significantly, and Hinglish callers lose most. In an offline hearing test, the speech recogniser's language setting decides whether a Hinglish emergency survives a noisy line (7% with Indian English vs. 71% with automatic language identification). We release the hospital, tasks, generator, simulation harness, speech pipeline and scoring code.",
+      "published": "2026-12-10T08:57:35Z",
+      "authors": [
+        "Shailesh K. R.",
+        "Mohammed Jamil Nasir"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.16375",
+      "score": 39,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.17016",
+      "title": "SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection",
+      "abstract": "Mono-to-stereo (M2S) systems can reconstruct spatial audio from genuine mono speech, creating a forensic threat in which speech content remains authentic while its spatial provenance is generatively altered. Existing audio deepfake benchmarks largely focus on monaural synthesis and overlook the authenticity of inter-channel spatial relationships. To address this gap, we introduce SRDF, a paired benchmark for Stereo Reconstruction Deepfake Detection, containing 88,993 physically captured stereo segments and 622,951 reconstructions from seven heterogeneous M2S systems, with source-disjoint and unseen-generator evaluation protocols. Experiments expose a pronounced generalization challenge: AASIST increases from 0.026% EER on seen generators to 9.689% on unseen ones, while direct Stereo-Mel modeling further degrades unseen EER to 15.361%. To explicitly expose inter-channel forensic evidence, we introduce TCSE, which combines inter-channel level differences with a unit-circle representation of phase differences that preserves phase periodicity. With an AASIST backend, TCSE achieves 3.323% unseen-generator EER, demonstrating substantially stronger unseen-generator robustness than direct Stereo-Mel modeling on SRDF.",
+      "published": "2026-12-10T16:12:44Z",
+      "authors": [
+        "Xiaoxuan Guo",
+        "Jiayi Zhou",
+        "Yuankun Xie",
+        "Zihan Ma",
+        "Changhao Zhang",
+        "Hengyan Huang",
+        "Xiaoying Huang",
+        "Haonan Cheng"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.17016",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.17109",
+      "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+      "abstract": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects relevant training examples as demonstrations using dense encoders, enables the model to predict labeled spans effectively. Among all configurations, the XML-style prompt with the Qwen model achieved the best performance. Our system ranked third in the official evaluation, highlighting the potential of few-shot prompting of large language models for fine-grained span classification tasks, especially in low-resource scenarios.",
+      "published": "2026-12-10T17:02:58Z",
+      "authors": [
+        "Georg Hofmann",
+        "Annemarie Friedrich"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.17109",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.14340",
       "title": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
@@ -1040,56 +1088,6 @@
       "url": "https://arxiv.org/abs/2612.02084",
       "score": 18,
       "status": "reviewed — out of scope: Introduces the Sage-Interaction model and its training/inference system. Section 6 reports benchmark results but does not define a new benchmark or sufficiently specified evaluation framework."
-    },
-    {
-      "id": "2611.36824",
-      "title": "HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing",
-      "abstract": "Human-centered content production needs to reuse recognizable characters and voices while changing dialogue, actions, and scenes. This requires models to selectively control appearance, performance, and speech, bind changes to the intended actors, and preserve specified source content. Existing benchmarks do not comprehensively assess human controllability across reference-conditioned generation and source-video editing, particularly attribute transfer, actor binding, and source preservation. We introduce HumanCtrl-Bench, covering eight generation and editing families with 606 cases: 298 single-subject and 308 multi-subject instances with explicit reference roles, dialogue assignments, and editing scopes. We evaluate 3,030 outputs from five models through task-condition measurements, multimodal large language model (MLLM) evaluations, and quality estimators. Wan 3.0 ranks first by overall mean rank in both task-condition measurements and MiMo-based MLLM assessment on their respective comparable subsets. Kling 4.0 leads several visual quality and audio production quality estimators.",
-      "published": "2026-11-27T02:54:09Z",
-      "authors": [
-        "Xiyang Li",
-        "Tengjie Li",
-        "Tao Liu",
-        "Rong Qin",
-        "Ke Lin",
-        "Youzheng Wu",
-        "Xiaodong He"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.36824",
-      "score": 36,
-      "status": "reviewed — out of scope: HumanCtrl-Bench evaluates audiovisual generation and video editing by Seedance, Kling, Wan and MiniMax H3 (Section 4.1), not general-purpose spoken LLMs. MiMo and Qwen-Omni supply evaluation judgments rather than being the benchmarked generators."
-    },
-    {
-      "id": "2611.36676",
-      "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
-      "abstract": "Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that models are explicitly trained for and tested on, such as mathematics and programming in Python and other widely used languages. On less explored tasks, such as rare programming languages, niche formats, and problems rarely seen in benchmarks, general-purpose LLMs are noticeably weaker. Weight-space programming (WSP) suggests a different route: an LLM reads and writes a neural network's weights directly, leveraging only forward passes, to achieve a desired behaviour. We introduce OpenWSP, a benchmark of 152 tasks that measures how well LLMs program weights (with an upcoming evaluation-only version of 500 tasks that will be kept private to prevent benchmaxing). In each task, an agent gets the weights of a small open language model (360M-1.7B parameters) in a Python kernel and, without gradients, must work out how the model was trained or modified, change a specific behaviour, or make it better at a skill scored on hidden held-out prompts. We evaluate ten frontier and open LLMs as WSP agents, one of them with and without thinking. On a 0-100 improvement index, the best agent tested, GPT-6.1 Sol, scores 51.0, and the best open-weights agent, Qwen3.8-27B, scores 7.5. Skill tasks are the hardest family for most agents. Still, on some tasks WSP manages to substantially improve the small models: when teaching a model new facts, six of the eleven agents close more than half of the gap between the unedited model and a perfect score, and when teaching answer set programming, a language rarely seen in training, two agents close more than 90% of it. As future work, we propose extending the benchmark to other architectures and modalities, from world models and vision-language-action models to audio and image flow-matching models.",
-      "published": "2026-11-26T21:59:49Z",
-      "authors": [
-        "Pedro Moreira",
-        "Leonida Lumburovska"
-      ],
-      "primary_category": "cs.LG",
-      "url": "https://arxiv.org/abs/2611.36676",
-      "score": 24,
-      "status": "reviewed — out of scope: OpenWSP evaluates agents programming small language-model weights through written instructions and Python tools (Sections 2–3); its tasks do not use speech input or output. Audio-model extensions are future work (Section 4)."
-    },
-    {
-      "id": "2611.37088",
-      "title": "Babelfish: Balancing Quality and Latency in SimulST",
-      "abstract": "Simultaneous speech translation requires deciding both when to translate and what to output from an incomplete speech input. We present Babelfish, an open end-to-end model for English-to-Chinese and Chinese-to-English simultaneous speech-to-text translation, fine-tuned from Qwen3-Omni-30B-A3B-Instruct. Our key idea is to derive streaming supervision from an offline model: Qwen3-Omni scores teacher-generated translations conditioned on progressively longer audio prefixes, and changes in these scores indicate when target content is likely to be supported by the observed speech. We use these signals to construct prefix-to-prefix (P2P) training data without external alignment tools, using pseudo-labels for both translations and emission times. At inference time, Babelfish processes speech in 320 ms chunks and either emits translation tokens or waits after each chunk, without voice activity detection or a separate read/write policy. A bounded audio window and text context enable translation of unsegmented streams of arbitrary length. Across 11 sentence-level and long-form test sets, Babelfish achieves the highest COMET scores on 10 sets and the highest CometKiwi scores on 9 among the evaluated systems, including Hy-SimulMT and four commercial simultaneous interpretation services. It outperforms Hy-SimulMT in COMET on all 11 sets, with average gains of 2.9 points for English-to-Chinese and 2.3 points for Chinese-to-English. Average LAAL is 1.74 s and 2.08 s for the two directions, respectively. Latency is lower than Hy-SimulMT on 7 sets. Babelfish also achieves lower reported latency than the commercial services, although their wall-clock measurements include network and server-side processing delays. These results demonstrate a strong translation quality-latency trade-off among the evaluated systems. We release the model weights and inference code.",
-      "published": "2026-11-27T08:46:02Z",
-      "authors": [
-        "Shiyang Deng",
-        "Nanjie Li",
-        "Haihua Xu",
-        "Wei Shi",
-        "Hao Huang"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.37088",
-      "score": 21,
-      "status": "reviewed — out of scope: Babelfish introduces a simultaneous speech-translation model and prefix-to-prefix training method, evaluated on existing MCIF, RealSI, FLEURS, CoVoST 2 and ACL 60/60 test sets (Sections 3–4); it does not introduce a new spoken-LLM benchmark."
     }
   ],
   "warnings": []
