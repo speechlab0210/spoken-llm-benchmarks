@@ -12595,6 +12595,30 @@
    "cross_checked": null,
    "check_note": "Paper and official project reviewed. DuplexWorld-Omni arXiv/Semantic Scholar/OpenAlex show preprint; X-Live arXiv has no venue. Semantic Scholar returned HTTP 429 during X-Live lookup; stopped all remaining venue probes. TC-SpARQ paper/repository claims AAAI 2027, but no venue-owned record verified.",
    "checked_at": "2026-12-11"
+  },
+  "carecall-bench": {
+   "status": "preprint",
+   "venue": null,
+   "venue_name_raw": null,
+   "venue_full": null,
+   "year": null,
+   "kind": null,
+   "track": null,
+   "parent_venue": null,
+   "display": null,
+   "evidence": "arxiv",
+   "evidence_raw": "arxiv",
+   "evidence_url": "https://arxiv.org/abs/2612.16375",
+   "evidence_quote": null,
+   "doi": null,
+   "confidence": "high",
+   "verified": "cannot_verify",
+   "publishable": false,
+   "note": "Checked 2026-12-12; no venue-owned publication or acceptance independently verified.",
+   "check_url": "https://arxiv.org/abs/2612.16375",
+   "cross_checked": null,
+   "check_note": "arXiv API has no journal reference or DOI; PDF is marked Preprint. Semantic Scholar has no venue and OpenAlex lists arXiv preprint. DBLP returned a non-JSON response; no retry or inferred acceptance.",
+   "checked_at": "2026-12-12"
   }
  }
 }

@@ -1858,6 +1858,34 @@
       "name": "SMOSS-Audio",
       "org": "University of Surrey / Guangxi University",
       "type": "e2e"
+    },
+    {
+      "id": "cascade:carecall-transcribe-deepseek-v3-2",
+      "name": "Transcribe + DeepSeek V3.2 (CareCall)",
+      "org": "CareCall configuration; Amazon / DeepSeek",
+      "type": "cascade",
+      "note": "CareCall-Bench v1 configuration: Amazon Transcribe automatic en-IN/hi-IN identification and Bedrock deepseek.v3.2 in us-east-1; provider-default sampling, 14 hospital tools and text replies. Text-control cells bypass Transcribe. Exact service identifier retained; not a native audio model or a claim of a fixed downloadable checkpoint."
+    },
+    {
+      "id": "cascade:carecall-transcribe-mistral-large-3",
+      "name": "Transcribe + Mistral Large 3 (CareCall)",
+      "org": "CareCall configuration; Amazon / Mistral AI",
+      "type": "cascade",
+      "note": "CareCall-Bench v1 configuration: Amazon Transcribe automatic en-IN/hi-IN identification and Bedrock mistral.mistral-large-3-675b-instruct in us-east-1; provider-default sampling, 14 hospital tools and text replies. Text-control cells bypass Transcribe. Exact service identifier retained; not a native audio model or a claim of a fixed downloadable checkpoint."
+    },
+    {
+      "id": "cascade:carecall-transcribe-nova-2-lite",
+      "name": "Transcribe + Amazon Nova 2 Lite (CareCall)",
+      "org": "CareCall configuration; Amazon / Amazon",
+      "type": "cascade",
+      "note": "CareCall-Bench v1 configuration: Amazon Transcribe automatic en-IN/hi-IN identification and Bedrock global.amazon.nova-2-lite-v1:0 in us-east-1; provider-default sampling, 14 hospital tools and text replies. Text-control cells bypass Transcribe. Exact service identifier retained; not a native audio model or a claim of a fixed downloadable checkpoint."
+    },
+    {
+      "id": "cascade:carecall-transcribe-qwen3-next-80b",
+      "name": "Transcribe + Qwen3-Next 80B (CareCall)",
+      "org": "CareCall configuration; Amazon / Alibaba / Qwen",
+      "type": "cascade",
+      "note": "CareCall-Bench v1 configuration: Amazon Transcribe automatic en-IN/hi-IN identification and Bedrock qwen.qwen3-next-80b-a3b in us-east-1; provider-default sampling, 14 hospital tools and text replies. Text-control cells bypass Transcribe. Exact service identifier retained; not a native audio model or a claim of a fixed downloadable checkpoint."
     }
   ]
 }

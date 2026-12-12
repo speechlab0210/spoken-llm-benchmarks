@@ -28887,6 +28887,32 @@
     }
    ],
    "verify_note": "v1 PDF page 1 visually checked against HTML, including numbered author affiliations. Guildford, United Kingdom and Nanning, China are explicitly printed; coordinates reuse existing normalized institution sites."
+  },
+  "carecall-bench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 2,
+   "institutions": [
+    {
+     "inst": "surgy-health",
+     "raw": "Surgy Health",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Both authors share Surgy Health on PDF v1 p1, visually checked. No affiliation city or country printed. Bengaluru describes the synthetic hospital, not the institution address. Institutional identity confirmed; geography excluded from counts."
   }
  },
  "models": {
@@ -35861,6 +35887,98 @@
    "evidence_url": "https://arxiv.org/html/2612.14905v1#S5",
    "evidence_quote": "We additionally include MOSS-Audio + LoRA; BAT + tuning is our task-tuned BAT baseline.",
    "note": "Task-specific adaptation introduced by the TC-SpARQ authors at University of Surrey and Guangxi University; kept separate from original MOSS-Audio or BAT builders and checkpoints."
+  },
+  "cascade:carecall-transcribe-deepseek-v3-2": {
+   "status": "composite",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.16375v1#A4.T8",
+   "evidence_quote": "deepseek.v3.2",
+   "note": "Study-specific cascade assembled by the CareCall authors; component providers independently checked on official model/service sources. No single builder or geography assigned to the combined system.",
+   "component_evidence": [
+    {
+     "component": "speech recognition",
+     "provider": "Amazon",
+     "evidence_url": "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
+    },
+    {
+     "component": "general language model",
+     "provider": "DeepSeek",
+     "model_id": "deepseek.v3.2",
+     "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+     "service_evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-2.html"
+    }
+   ]
+  },
+  "cascade:carecall-transcribe-mistral-large-3": {
+   "status": "composite",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.16375v1#A4.T8",
+   "evidence_quote": "mistral.mistral-large-3-675b-instruct",
+   "note": "Study-specific cascade assembled by the CareCall authors; component providers independently checked on official model/service sources. No single builder or geography assigned to the combined system.",
+   "component_evidence": [
+    {
+     "component": "speech recognition",
+     "provider": "Amazon",
+     "evidence_url": "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
+    },
+    {
+     "component": "general language model",
+     "provider": "Mistral AI",
+     "model_id": "mistral.mistral-large-3-675b-instruct",
+     "evidence_url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+     "service_evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large-3.html"
+    }
+   ]
+  },
+  "cascade:carecall-transcribe-nova-2-lite": {
+   "status": "composite",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.16375v1#A4.T8",
+   "evidence_quote": "global.amazon.nova-2-lite-v1:0",
+   "note": "Study-specific cascade assembled by the CareCall authors; component providers independently checked on official model/service sources. No single builder or geography assigned to the combined system.",
+   "component_evidence": [
+    {
+     "component": "speech recognition",
+     "provider": "Amazon",
+     "evidence_url": "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
+    },
+    {
+     "component": "general language model",
+     "provider": "Amazon",
+     "model_id": "global.amazon.nova-2-lite-v1:0",
+     "evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html",
+     "service_evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html"
+    }
+   ]
+  },
+  "cascade:carecall-transcribe-qwen3-next-80b": {
+   "status": "composite",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.16375v1#A4.T8",
+   "evidence_quote": "qwen.qwen3-next-80b-a3b",
+   "note": "Study-specific cascade assembled by the CareCall authors; component providers independently checked on official model/service sources. No single builder or geography assigned to the combined system.",
+   "component_evidence": [
+    {
+     "component": "speech recognition",
+     "provider": "Amazon",
+     "evidence_url": "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
+    },
+    {
+     "component": "general language model",
+     "provider": "Alibaba / Qwen",
+     "model_id": "qwen.qwen3-next-80b-a3b",
+     "evidence_url": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct",
+     "service_evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.html"
+    }
+   ]
   }
  }
 }

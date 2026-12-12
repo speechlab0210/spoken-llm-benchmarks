@@ -14099,6 +14099,39 @@
       "summary": "Tests target-specific spatial reasoning across 12 static and dynamic question types, absent events and interfering sounds. A held-out three-interferer split and input-removal controls probe generalization and shortcut use.",
       "note": "Imported Table 4 general audio-language baselines and separately named task-tuned versions. MOSS-Audio-4B-Instruct, Qwen2-Audio-7B-Instruct and MiDashengLM-7B receive averaged mono audio; tuned MOSS, BAT and SMOSS records are not scores of their unadapted backbones. Test-3Intf static/dynamic scores are unweighted task-macro averages; missing or unparseable answers are incorrect. HRTF subjects are shared across splits. The official repository currently provides code only: benchmark data and trained checkpoints are forthcoming. Authors claim AAAI 2027; venue-owned acceptance was not independently verified. No experiments were rerun.",
       "code": "https://github.com/jackykj/TC-SpARQ"
+    },
+    {
+      "id": "carecall-bench",
+      "name": "CareCall-Bench",
+      "full_title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+      "arxiv_id": "2612.16375",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16375",
+      "code": "https://github.com/surgy-health/carecall-bench",
+      "data": "https://github.com/surgy-health/carecall-bench",
+      "categories": [
+        "voice-agent",
+        "safety",
+        "robustness",
+        "multilingual",
+        "domain"
+      ],
+      "tasks": [
+        "hospital front-desk tool use",
+        "identity verification and privacy",
+        "emergency escalation",
+        "English/Hinglish matched task completion"
+      ],
+      "size": "240 generated tasks (120 matched English/Hinglish pairs); speech comparison on the same 80 batch-1 tasks",
+      "io": "synthetic caller speech → Amazon Transcribe → general LLM tool agent → text replies and hospital database actions; matched text-only control",
+      "metrics": [
+        "task success (%)",
+        "all-four-trials task success (%)",
+        "privacy and emergency checks"
+      ],
+      "summary": "A synthetic hospital-call benchmark for general LLM agents, with a noisy telephone speech front end and matched English/Hinglish tasks. Database outcomes and policy checks evaluate task completion, emergency handling and privacy.",
+      "note": "The imported eight Table 7 cells cover four exact Bedrock cascades on 80 matched tasks, separating noisy-speech input from a text-only control with ASR bypassed. Printed percentages are retained; they are not the 240-task text results or four-trial reliability scores. Caller turns use Polly voices, an 8 kHz phone channel with 15 dB SNR noise, and Transcribe automatic en-IN/hi-IN identification. Replies remain text: no full-duplex, barge-in or latency evaluation. Callers, voices and patient records are synthetic. The LLM jury lacks human calibration; emergency and routing policies await clinician review. This does not certify clinical safety. Sonnet 4.6 speech results are pending in v1. Code/data repository is accessible, but complete reproduction was not run."
     }
   ]
 }

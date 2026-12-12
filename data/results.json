@@ -174640,6 +174640,70 @@
       "value": 62.77,
       "source": "arXiv:2612.14905v1 Table 4, SMOSS-Audio row, column 15 (Dynamic macro accuracy (%) [Test-3Intf]). Multiple-choice greedy decoding; missing/unparseable answers incorrect. Per-type accuracy includes present and absent queries; 3-interferer aggregates are unweighted means of task accuracies. TC-SpARQ-trained variant; not assigned to the unadapted base checkpoint. Shared HRTF subjects across source-disjoint splits.",
       "source_url": "https://arxiv.org/html/2612.14905v1#S6.T4"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-deepseek-v3-2",
+      "metric": "Task success (%) [80 matched tasks; text-only control; ASR bypassed]",
+      "value": 90,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), DeepSeek V3.2 row, Text column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Text-only reference: no speech front end; same general LLM/tools as the paired cascade. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-deepseek-v3-2",
+      "metric": "Task success (%) [80 matched tasks; noisy speech cascade]",
+      "value": 60,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), DeepSeek V3.2 row, Speech column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Polly caller speech through noisy 8 kHz/15 dB SNR channel; Transcribe auto en-IN/hi-IN; Bedrock LLM sees transcript and replies in text. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-mistral-large-3",
+      "metric": "Task success (%) [80 matched tasks; text-only control; ASR bypassed]",
+      "value": 69,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Mistral Large 3 row, Text column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Text-only reference: no speech front end; same general LLM/tools as the paired cascade. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-mistral-large-3",
+      "metric": "Task success (%) [80 matched tasks; noisy speech cascade]",
+      "value": 50,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Mistral Large 3 row, Speech column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Polly caller speech through noisy 8 kHz/15 dB SNR channel; Transcribe auto en-IN/hi-IN; Bedrock LLM sees transcript and replies in text. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-nova-2-lite",
+      "metric": "Task success (%) [80 matched tasks; text-only control; ASR bypassed]",
+      "value": 66,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Amazon Nova 2 Lite row, Text column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Text-only reference: no speech front end; same general LLM/tools as the paired cascade. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-nova-2-lite",
+      "metric": "Task success (%) [80 matched tasks; noisy speech cascade]",
+      "value": 36,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Amazon Nova 2 Lite row, Speech column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Polly caller speech through noisy 8 kHz/15 dB SNR channel; Transcribe auto en-IN/hi-IN; Bedrock LLM sees transcript and replies in text. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-qwen3-next-80b",
+      "metric": "Task success (%) [80 matched tasks; text-only control; ASR bypassed]",
+      "value": 60,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Qwen3-Next 80B row, Text column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Text-only reference: no speech front end; same general LLM/tools as the paired cascade. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "carecall-bench",
+      "model": "cascade:carecall-transcribe-qwen3-next-80b",
+      "metric": "Task success (%) [80 matched tasks; noisy speech cascade]",
+      "value": 52,
+      "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Qwen3-Next 80B row, Speech column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Polly caller speech through noisy 8 kHz/15 dB SNR channel; Transcribe auto en-IN/hi-IN; Bedrock LLM sees transcript and replies in text. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
+      "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
     }
   ]
 }

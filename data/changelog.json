@@ -1,6 +1,11 @@
 {
  "entries": [
   {
+   "date": "2026-12-12",
+   "change": "Reviewed three candidates: added CareCall-Bench and excluded two out-of-scope papers. Imported eight source-located Table 7 cells for four distinct Transcribe + Bedrock LLM cascades, keeping the 80-task noisy-speech results separate from matched text controls. Preserved synthetic-data, pending clinical review and uncalibrated-judge limitations; printed institution identity is confirmed without inferring geography. Totals: 518 benchmarks, 314 model/pipeline records and 20,810 result cells.",
+   "source": "arXiv:2612.16375v1 Sections 6–9, Tables 7–8 and PDF pp1,8,11; official CareCall repository and component model/service cards. Exclusions: 2612.17016 full text and 2612.17109 PDF."
+  },
+  {
    "date": "2026-12-11",
    "change": "Reviewed 10 candidates: added DuplexWorld-Omni, AsyncVoiceBench and TC-SpARQ; excluded seven papers. Imported 269 source-located result cells and 15 distinct model/system configurations, preserving scales, confidence intervals and input/training conditions. Recorded source-release limitations, printed affiliations and unverified venue status. Totals: 517 benchmarks, 310 model/pipeline records and 20,802 result cells.",
    "source": "arXiv:2612.14354v1 Tables 3–5 and Appendix D; 2612.14829v1 Table 3 and Appendix C; 2612.14905v1 Table 4 and Sections 4–6. Author blocks checked visually on PDF page 1; official repositories checked for release status."
