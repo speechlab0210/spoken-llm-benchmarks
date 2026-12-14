@@ -1,9 +1,84 @@
 {
-  "fetched_at": "2026-12-12T22:35:45Z",
+  "fetched_at": "2026-12-14T21:42:03Z",
   "window_days": 10,
-  "scanned": 130,
-  "flagged_today": 0,
+  "scanned": 111,
+  "flagged_today": 4,
   "candidates": [
+    {
+      "id": "2612.18324",
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+      "published": "2026-12-11T10:53:23Z",
+      "authors": [
+        "Tianle Liang",
+        "Chong Deng",
+        "Yifu Chen",
+        "Shengpeng Ji",
+        "Yijun Chen",
+        "Jingyu Lu",
+        "Qian Chen",
+        "Xiangang Li"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.18324",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.17671",
+      "title": "Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals",
+      "abstract": "Virtual Analog (VA) modeling aims to digitally reproduce the behavior of analog audio devices. Among these, an interesting use case is provided by guitar pedals, in particular overdrive pedals. They represent a particularly challenging application because of the strong nonlinear dynamics and user-adjustable controls that characterize them. While neural networks have demonstrated promising results for black-box VA modeling, the growing number of proposed architectures and conditioning strategies has made fair comparison increasingly difficult due to the lack of homogeneous datasets, experimental protocols, and evaluation metrics. This article presents a comprehensive benchmark of neural architectures and Feature-wise Linear Modulation (FiLM) conditioning mechanisms for the parametric modeling of guitar overdrive pedals using the Parametric OverDrive Dataset (pOD-set), the largest publicly available dataset specifically designed for this task. We evaluate five representative neural architectures in combination with three conditioning methods over all devices in the dataset, for a total of 405 models trained and evaluated under a unified protocol, enabling a systematic comparison in terms of parametric modeling accuracy, parameter count, and estimated computational cost. Results show that time-varying FiLM improves convolutional models, achieving the best waveform-domain reconstruction when combined with a gated convolutional architecture, while a state-space model with standard FiLM yields the lowest spectral errors. The proposed benchmark establishes a reproducible reference for conditioned neural VA modeling and provides practical insights into the trade-offs between architectural design, conditioning strategy, reconstruction accuracy, and computational complexity, paving the way toward the development of increasingly effective neural VA models.",
+      "published": "2026-12-10T21:06:39Z",
+      "authors": [
+        "Francesco Ardan Dal Rí",
+        "Oliviero Massi",
+        "Riccardo Giampiccolo",
+        "Alberto Bernardini",
+        "Nicola Conci"
+      ],
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.17671",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.18832",
+      "title": "VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training",
+      "abstract": "An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine perceptual dimensions of Chinese synthesized speech. We construct 90,667 unique audio pairs by comparing candidates generated for the same text and reference voice, both within and across synthesis systems. Each model learns a dimension-specific scalar reward from pairwise preferences. On 3,256 internal naturalness comparisons, VoiceJudge agrees with listeners on 67.35\\% of pairs, with higher accuracy across systems (76.40\\%) than within a system (55.80\\%). On 158 external pairs, it predicts 94 preferences correctly (59.49\\%), compared with 91 for SpeechJudge-GRM, and selects the same utterance on every input-order reversal. In an A/B naturalness test on Qwen3-TTS, the mean listener preference for the model trained with VoiceJudge-guided group relative policy optimization was 59.2\\%, with stronger preferences on difficult phrasing and narrative material. Our model will be open-sourced.",
+      "published": "2026-12-11T17:01:28Z",
+      "authors": [
+        "Jingbin Hu",
+        "Wenkang Hou",
+        "Jianguo Zheng",
+        "Haoyu Zhang",
+        "Qirui Zhan",
+        "Xiaming Ren",
+        "Zihang Yang",
+        "Shengming Ling"
+      ],
+      "primary_category": "eess.AS",
+      "url": "https://arxiv.org/abs/2612.18832",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.18841",
+      "title": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
+      "abstract": "A multimodal benchmark score mixes questions that need the image or audio with questions that can be answered without it. Benchmarks that screen out text-answerable questions treat this as a yes-or-no check; they do not tell how much of the image or audio a question needs. We measure this for each question by giving text-only language models more and more description of the media: none, the words it contains (OCR or speech transcripts), a short caption, and a detailed caption. A question's level is the lowest of these by which at least three of five models have answered correctly, or level 4 if fewer than three ever do. Across ten image and audio benchmarks, 19.4% of questions need no description at all, including about a third of MMMU-Pro and a fifth of MMStar, two benchmarks that were already screened. The level also predicts how much multimodal models gain from the real media. Pooled across nine benchmarks, five models gained 36.6-68.9 points on questions at levels 1 and 2, but only 4.9-21.8 points at levels 0 and 4. Benchmarks should therefore report accuracy by level; we release per-question levels and per-model results.",
+      "published": "2026-12-11T17:07:16Z",
+      "authors": [
+        "Xiaosha Li",
+        "Qihui Yang",
+        "Christodoulos Benetatos",
+        "Junfei Liu",
+        "Pan Li",
+        "Yongyi Zang"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.18841",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.16375",
       "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
@@ -1018,76 +1093,6 @@
       "url": "https://arxiv.org/abs/2611.41298",
       "score": 21,
       "status": "reviewed — out of scope: AVCodeEdit benchmarks coding agents editing audiovisual media through programs and rendering tools (Sections 3–4). Media artifacts are the editing target; no general-purpose spoken-LLM input/output evaluation is established."
-    },
-    {
-      "id": "2611.39970",
-      "title": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
-      "abstract": "Recent open large audio language models perform well on short audio but struggle with long, multi-speaker conversations. Clinical documentation is a useful setting for evaluating this ability: in doctor-patient conversations, symptoms, medical history, examination findings, clinical assessments, and treatment plans are distributed across the conversation. In this setting, end-to-end models that generate SOAP notes directly from audio often add unsupported information or omit relevant details, and cascaded ASR-then-summarization pipelines are commonly reported to outperform them. We introduce the Beyond Transcription Challenge (BeTraC) to address this gap. Participating systems must generate SOAP notes directly from long doctor-patient conversation audio without intermediate transcription. BeTraC includes a Lightweight Track for a single end-to-end model with at most 6 billion parameters and a Heavyweight Track that allows multi-model systems, tools, and agent-based architectures with at most 36 billion parameters in total. Training data, in the form of synthetic doctor-patient conversation audio and SOAP pairs (Synth-DoPaCo), was provided to the teams. Official rankings used Open Medical Concept F1 on held-out Synth-DoPaCo, while post-competition evaluation assessed Faithfulness, Coverage, Structure, and Conciseness with an LLM judge and tested generalization to recorded OSCE interviews. Results showed strong transfer from synthetic to real data under both metrics. The two metrics agreed closely for high-scoring systems but diverged for low-scoring ones, exposing systematic blind spots in the automated metric.",
-      "published": "2026-11-29T18:47:26Z",
-      "authors": [
-        "Jiyun Chun",
-        "Samuele Cornell",
-        "Syed-Amad Hussain",
-        "Leibny Paola Garcia Perera",
-        "Ahmed Hassoon",
-        "Markus Müller",
-        "Thomas Schaaf",
-        "Andrew Perrault"
-      ],
-      "primary_category": "eess.AS",
-      "url": "https://arxiv.org/abs/2611.39970",
-      "score": 18,
-      "status": "reviewed — added: BeTraC (betrac); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
-    },
-    {
-      "id": "2612.01745",
-      "title": "Gvoice-Turn: Unified Streaming ASR and Word-Level Turn Detection with Interleaved Audio-Text LLMs",
-      "abstract": "Recent advances in spoken large language model (SLLM)-based full-duplex dialogue systems have enabled increasingly natural real-time interactions. However, accurate turn state prediction under streaming constraints remains a fundamental challenge, as the system must reliably distinguish interruptions, backchannels, and turn completion with limited context and low latency. Existing approaches typically rely on pipeline architectures, where voice activity detection (VAD), automatic speech recognition (ASR), and turn prediction are performed by separate modules. Such designs not only introduce additional latency but also prevent effective integration of semantic information from ASR into turn decision making, leading to suboptimal performance in streaming scenarios. In this work, we propose Gvoice-Turn, a unified streaming framework that jointly models ASR and turn state prediction within a single LLM-based architecture. Our model generates transcriptions while simultaneously predicting word-level turn state labels, enabling fine-grained and low-latency turn detection. Notably, the proposed model is lightweight (0.6B parameters) while maintaining strong performance. To support evaluation in realistic streaming settings, we construct a word-level streaming turn detection benchmark, which captures long-form conversational dynamics. Furthermore, we introduce a delayed decision mechanism with retrospective refinement, allowing the model to revise recent predictions using limited future context, thereby improving turn state accuracy with minimal additional latency.",
-      "published": "2026-12-01T13:04:10Z",
-      "authors": [
-        "Hang Shao",
-        "Jingyong Hou",
-        "Yuanbo Fang",
-        "Fei Jiang",
-        "Dong Yang"
-      ],
-      "primary_category": "cs.HC",
-      "url": "https://arxiv.org/abs/2612.01745",
-      "score": 18,
-      "status": "reviewed — out of scope: Gvoice-Turn introduces a turn-annotation benchmark but evaluates dedicated ASR/turn-state systems, including EasyTurn, SmartTurn, TenTurn and Paraformer (Section 3), rather than general-purpose spoken LLMs."
-    },
-    {
-      "id": "2612.01816",
-      "title": "Sound radiation from an unflanged circular pipe: full-range approximations, benchmarks and comparison with other radiators",
-      "abstract": "Compact approximations, built from rational, exponential and square-root functions, are given for the sound radiation from a rigid, unflanged circular pipe, valid over the whole range of plane-wave propagation, $0<ka<3.832$, with $k$ the wavenumber and $a$ the pipe radius. Their relative errors are below 0.05% for the reflection coefficient and for the on-axis and backward power gain, and the end correction is accurate to $0.002a$; earlier approximations are at least 13 times less accurate. The approximations follow from the exact solution of Levine and Schwinger (1948), which requires laborious integrals. High-precision evaluation of that solution confirms to 50 digits the static end correction $0.612701a$, and not the $0.6133a$ published with it; the correct value had been reported earlier, but the older one has been copied in later work. The directivity has no nulls but a weak back lobe, and the group delay of the reflected wave is negative for $ka>2.87$. Exact benchmark values and code are provided, and the radiation impedance and on-axis gain are compared with those of a baffled piston and a spherical cap.",
-      "published": "2026-12-01T13:47:06Z",
-      "authors": [
-        "Ronald M. Aarts"
-      ],
-      "primary_category": "physics.class-ph",
-      "url": "https://arxiv.org/abs/2612.01816",
-      "score": 18,
-      "status": "reviewed — out of scope: Derives and validates acoustic radiation formulas for an unflanged circular pipe. The benchmark is a physical-acoustics reference solution, not a language-model evaluation."
-    },
-    {
-      "id": "2612.02084",
-      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-      "abstract": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on streaming video understanding, leading open-source video models. On agentic tasks, it achieves state-of-the-art delegation F1 on Daily Delegation, with a time-to-speech latency of 1.02 seconds.",
-      "published": "2026-12-01T15:48:20Z",
-      "authors": [
-        "Luxin Xu",
-        "Zhiqiu Zhang",
-        "Song Dai",
-        "Futing Wang",
-        "Yingpeng Ma",
-        "Yun Luo",
-        "Yansong Shi",
-        "Haodi Lei"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.02084",
-      "score": 18,
-      "status": "reviewed — out of scope: Introduces the Sage-Interaction model and its training/inference system. Section 6 reports benchmark results but does not define a new benchmark or sufficiently specified evaluation framework."
     }
   ],
   "warnings": []
