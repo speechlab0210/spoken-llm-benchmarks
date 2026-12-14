@@ -174704,6 +174704,86 @@
       "value": 52,
       "source": "arXiv:2612.16375v1 Table 7 (PDF p8), Qwen3-Next 80B row, Speech column. Printed rounded percent, 80 matched batch-1 tasks, one trial per task. Polly caller speech through noisy 8 kHz/15 dB SNR channel; Transcribe auto en-IN/hi-IN; Bedrock LLM sees transcript and replies in text. All checks and final database must pass; natural-language checks use a three-family LLM jury. Not the 240-task text table or pass^4 reliability.",
       "source_url": "https://arxiv.org/html/2612.16375v1#S8.T7"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "qwen2-5-omni",
+      "metric": "Audio access gain (pp) [level 0; pooled paired audio questions]",
+      "value": 12.8,
+      "source": "arXiv:2612.18841v1 Table 2, Qwen2.5-Omni-7B row, level 0 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 4,987 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "qwen2-5-omni",
+      "metric": "Audio access gain (pp) [level 1; pooled paired audio questions]",
+      "value": 43.1,
+      "source": "arXiv:2612.18841v1 Table 2, Qwen2.5-Omni-7B row, level 1 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 4,987 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "qwen2-5-omni",
+      "metric": "Audio access gain (pp) [level 2; pooled paired audio questions]",
+      "value": 47.6,
+      "source": "arXiv:2612.18841v1 Table 2, Qwen2.5-Omni-7B row, level 2 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 4,987 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "qwen2-5-omni",
+      "metric": "Audio access gain (pp) [level 3; pooled paired audio questions]",
+      "value": 13.0,
+      "source": "arXiv:2612.18841v1 Table 2, Qwen2.5-Omni-7B row, level 3 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 4,987 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "qwen2-5-omni",
+      "metric": "Audio access gain (pp) [level 4; pooled paired audio questions]",
+      "value": 7.5,
+      "source": "arXiv:2612.18841v1 Table 2, Qwen2.5-Omni-7B row, level 4 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 4,987 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "kimi-audio",
+      "metric": "Audio access gain (pp) [level 0; pooled paired audio questions]",
+      "value": 20.2,
+      "source": "arXiv:2612.18841v1 Table 2, Kimi-Audio-7B row, level 0 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 244 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "kimi-audio",
+      "metric": "Audio access gain (pp) [level 1; pooled paired audio questions]",
+      "value": 40.5,
+      "source": "arXiv:2612.18841v1 Table 2, Kimi-Audio-7B row, level 1 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 244 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "kimi-audio",
+      "metric": "Audio access gain (pp) [level 2; pooled paired audio questions]",
+      "value": 41.3,
+      "source": "arXiv:2612.18841v1 Table 2, Kimi-Audio-7B row, level 2 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 244 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "kimi-audio",
+      "metric": "Audio access gain (pp) [level 3; pooled paired audio questions]",
+      "value": 14.3,
+      "source": "arXiv:2612.18841v1 Table 2, Kimi-Audio-7B row, level 3 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 244 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
+    },
+    {
+      "benchmark": "cumulative-textual-information-audit",
+      "model": "kimi-audio",
+      "metric": "Audio access gain (pp) [level 4; pooled paired audio questions]",
+      "value": 12.0,
+      "source": "arXiv:2612.18841v1 Table 2, Kimi-Audio-7B row, level 4 column. Audio-access accuracy minus question-only accuracy, in percentage points; pooled available pairs from Clotho-AQA, MMAU, MMAR and MuChoMusic. Model total: 244 paired questions across all levels, not the per-level denominator. VoiceBench excluded. Kimi sampling is sparse (seven level-3 questions); different coverage precludes an overall model ranking.",
+      "source_url": "https://arxiv.org/html/2612.18841v1"
     }
   ]
 }

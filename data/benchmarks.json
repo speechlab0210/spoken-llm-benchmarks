@@ -14132,6 +14132,34 @@
       ],
       "summary": "A synthetic hospital-call benchmark for general LLM agents, with a noisy telephone speech front end and matched English/Hinglish tasks. Database outcomes and policy checks evaluate task completion, emergency handling and privacy.",
       "note": "The imported eight Table 7 cells cover four exact Bedrock cascades on 80 matched tasks, separating noisy-speech input from a text-only control with ASR bypassed. Printed percentages are retained; they are not the 240-task text results or four-trial reliability scores. Caller turns use Polly voices, an 8 kHz phone channel with 15 dB SNR noise, and Transcribe automatic en-IN/hi-IN identification. Replies remain text: no full-duplex, barge-in or latency evaluation. Callers, voices and patient records are synthetic. The LLM jury lacks human calibration; emergency and routing policies await clinician review. This does not certify clinical safety. Sonnet 4.6 speech results are pending in v1. Code/data repository is accessible, but complete reproduction was not run."
+    },
+    {
+      "id": "cumulative-textual-information-audit",
+      "name": "Cumulative Textual-Information Audit",
+      "full_title": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
+      "arxiv_id": "2612.18841",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18841",
+      "code": null,
+      "data": "https://arxiv.org/html/2612.18841v1",
+      "categories": [
+        "audio-grounding",
+        "reasoning",
+        "auditory-perception"
+      ],
+      "tasks": [
+        "textual-information sufficiency",
+        "question-only versus audio input",
+        "accuracy gain by perceptual-information level"
+      ],
+      "size": "16,810 entries across five existing audio benchmarks; part of a 22,160-entry audio/image audit",
+      "io": "audio and question → general audio-language model → answer; paired question-only control",
+      "metrics": [
+        "Audio access gain (percentage points), by level 0–4"
+      ],
+      "summary": "An evaluation framework that stratifies existing benchmark questions by how much textual description lets a five-model panel answer them, then checks whether general audio models benefit from the recording at each level.",
+      "note": "The audio audit reuses VoiceBench, Clotho-AQA, MMAU, MMAR and MuChoMusic. Ten imported Table 2 cells cover Qwen2.5-Omni-7B and Kimi-Audio-7B: percentage-point accuracy differences between audio access and a question-only baseline, pooled over available paired questions in the latter four benchmarks. VoiceBench has no usable paired outputs. Qwen has 4,987 pairs; Kimi has 244 (only seven at level 3), so sample coverage differs and gain is not standalone accuracy or a ranking of overall ability. Levels 0–3 add no media description, transcript, short caption and detailed caption; level 4 means the panel still fails, not proven perceptual dependence. Captions and judges can err, and labels depend on the panel. Qwen3-Omni Instruct/Thinking is unspecified, so its five cells are deferred. Image-model results are excluded. Appendix F provides question-level annotations; no separate code or machine-readable release was verified. Institutional geography is unprinted and excluded from counts."
     }
   ]
 }

@@ -28913,6 +28913,48 @@
     }
    ],
    "verify_note": "Both authors share Surgy Health on PDF v1 p1, visually checked. No affiliation city or country printed. Bengaluru describes the synthetic hospital, not the institution address. Institutional identity confirmed; geography excluded from counts."
+  },
+  "cumulative-textual-information-audit": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 6,
+   "institutions": [
+    {
+     "inst": "georgia-institute-of-technology",
+     "raw": "Georgia Institute of Technology",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "smule-labs",
+     "raw": "Smule Labs",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 p1 visually checked: first author Xiaosha Li and Pan Li have affiliation 1, Georgia Institute of Technology; the other four authors including last author Yongyi Zang have affiliation 2, Smule Labs. No city or country is printed. Occurrence locations remain null and this entry is excluded from geographic counts; existing institution headquarters are not inherited."
   }
  },
  "models": {
