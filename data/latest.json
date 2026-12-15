@@ -1,9 +1,213 @@
 {
-  "fetched_at": "2026-12-14T21:42:03Z",
+  "fetched_at": "2026-12-15T22:28:59Z",
   "window_days": 10,
-  "scanned": 111,
-  "flagged_today": 4,
+  "scanned": 143,
+  "flagged_today": 11,
   "candidates": [
+    {
+      "id": "2612.19604",
+      "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+      "abstract": "A listener's head rotation or translation changes the perceived direction or distance of a sound source even when the source itself stays fixed. Both listener motion and source motion therefore change what is heard. Existing spatial audio benchmarks primarily assess source localization and tracking, with limited coverage of the acoustic consequences of listener motion. We introduce MovingListenerBench to evaluate the spatial perception and reasoning of large audio-language models (LALMs) under listener and source motion. Its 6 task families and 22 subtypes include tracking a moving source, predicting the effects of successive listener movements, and selecting all motions consistent with a recording. We render each scene with and without room reflections in both binaural and first-order Ambisonic (FOA) formats. Pairing the same 2,150 questions with all four versions yields 8,600 question--audio pairs. Evaluating 19 models shows that strong localization does not ensure accurate reasoning about listener motion. On head rotation, no configuration other than Qwen3.8-Omni-Flash with reasoning exceeds its random baseline, and within the translation family one configuration judged distance with 91.43\\% accuracy while identifying the direction of the listener's step with 1.76\\%. A text-only diagnostic shows that the two groups fail at different stages: accurate spatial hearing and reliable motion reasoning are both required.",
+      "published": "2026-12-12T03:33:06Z",
+      "authors": [
+        "Zhengding Luo",
+        "Haowen Li",
+        "Haozhe Ma",
+        "Yanghao Zhou",
+        "Boxiang Wang",
+        "Yang Xiao",
+        "Wenwu Wang",
+        "Woon-Seng Gan"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.19604",
+      "score": 57,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.20888",
+      "title": "ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?",
+      "abstract": "Audio large language models (ALLMs) enable real-time, full-duplex dialogue. Before acting on sensitive requests, voice assistants must verify the speaker's identity without interrupting the conversation. Can ALLMs support this check by detecting spoofed speech directly? Prior studies have evaluated ALLMs on audio deepfake detection (ADD), but few have examined replay attack detection (RAD). Both human and synthetic speech can be replayed. A model can flag a replayed deepfake based on synthesis cues alone and still miss the replay. We introduce ReplayBench, a three-level audio question answering benchmark for ADD and RAD. For each clip, we evaluate source, presentation, and authenticity separately, test joint recognition of source and presentation, and measure consistency across answers. Across the five ALLMs, supervised fine-tuning raises the average joint macro-F1 on EchoFake Open from 13.52% to 69.33%. On both cross-corpus tests of joint recognition, most fine-tuned ALLMs outperform the strongest conventional detector based on self-supervised learning.",
+      "published": "2026-12-13T15:41:04Z",
+      "authors": [
+        "Yuankun Xie",
+        "Xiaoxuan Guo",
+        "Shaole Li",
+        "Siqing Qin",
+        "Xiaopeng Wang",
+        "Kong Aik Lee"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.20888",
+      "score": 48,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.21810",
+      "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+      "abstract": "Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings. The framework contains 5,436 dialogue pairs collected from three speech sources, where models evaluate listener responses across six fine-grained dimensions spanning both vocal perception (Vocal Warmth, Perceived Genuineness, Prosodic Attunement) and conversational response strategies (Exploration, Interpretation, Emotional Reaction). Experiments reveal a challenging setting: experiments across recent LALMs reveal uneven alignment with human relational judgments across empathy dimensions and speech conditions. Our findings suggest that empathetic response judgment remains a challenging multidimensional perceptual task for current LALMs and highlight the importance of evaluation frameworks that account for subjective relational variability. We release benchmark annotations, source identifiers, and evaluation code to support future research in human-centric AI.",
+      "published": "2026-12-14T09:11:39Z",
+      "authors": [
+        "Jingxi Liang",
+        "Pengze Guo",
+        "Zhiwen Xie",
+        "Qifeng Wang",
+        "Yujia Huo",
+        "Derek F. Wong"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.21810",
+      "score": 48,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.21664",
+      "title": "Fish Audio Realtime1-Mini Technical Report",
+      "abstract": "We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid linear-attention mixture-of-experts language model that reasons in an explicit thinking block before it replies or calls a tool. We convert a pre-trained non-causal audio encoder into a causal one, so that audio can be encoded as it arrives and never has to be encoded again, then align it to the frozen Realtime1-Mini-Thinker and keep it frozen for the rest of training. Realtime1-Mini-Thinker is then trained with audio-text mid-training, supervised fine-tuning for reasoning and voice-agent behavior, and three stages of reinforcement learning, the last on simulated noisy phone calls with interrupting callers, where one outcome reward trains how the model uses what it hears together with how it thinks and acts; during this stage its thinking per turn became about a fifth shorter. With a language model that activates 3B of its 35B parameters per token, our voice agent reaches an index of 84.9 on the Artificial Analysis Speech-to-Speech leaderboard, fifth among 23 systems; among the flagship real-time systems of major labs that we compare against, it is third on the index and first on Big Bench Audio (99.7) and $τ$-Voice 2.0 (80.7). On Audio MultiChallenge, evaluated on the standalone Thinker model (offline text-output, not the full-duplex voice agent) using the open-source release, Realtime1-Mini passes 63.6% of the multi-turn spoken dialogues; only Gemini 4 models score higher on the official text-output leaderboard. We open-source Realtime1-Mini, and readers can try our real-time voice agents at https://fish.audio.",
+      "published": "2026-12-14T07:30:46Z",
+      "authors": [
+        "Yifan Cheng",
+        "Shijia Liao",
+        "Jiahua Liu",
+        "Qingzheng Wang",
+        "Chang Zeng",
+        "Haoyang Zhang",
+        "Xiangyu Zhang",
+        "Xin Chen"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.21664",
+      "score": 33,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.19202",
+      "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+      "abstract": "Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledge, the first test-retest noise ceiling for a speech NAS resource ($ρ=0.953$ \\ci{0.922}{0.972} on the TC-ResNet-style family). We ask how much in-domain ground truth is needed for automatic proxy specialization. Proxies evolved on vision only with genetic programming transfer weakly to the TC-ResNet-style family ($ρ=0.46\\pm0.19$), while specialization with 50 speech models increases this to $0.70\\pm0.06$. Specialization does not surpass current rankers: \\texttt{nwot} reaches $0.864$, while FLOPs has the highest point estimate, $0.879$ \\ci{0.837}{0.910} (CI overlapping \\texttt{nwot}'s), and lies $0.07$ \\ci{0.04}{0.11} below the ceiling. The protocol and success criteria were pre-registered, and the major results are reproduced on 550 additional architectures trained after the claims were fixed.",
+      "published": "2026-12-11T02:14:50Z",
+      "authors": [
+        "Naeem Shahabi Sani",
+        "Ferial Najiantabriz",
+        "Shayan Shafaei",
+        "Dean F. Hougen"
+      ],
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.19202",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.20632",
+      "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
+      "abstract": "Real-world understanding, reasoning, and control require models to track fine-grained visual and auditory evidence as events unfold. Omni-modal video captioning provides a natural interface, translating audiovisual streams into detailed text for downstream understanding and control. Supervised fine-tuning instills detailed captioning patterns, but teacher-forced imitation introduces exposure bias, allowing errors to compound in long, dense captions. Reinforcement learning enables on-policy optimization beyond imitation learning, but prevalent LLM-as-a-judge rewards reduce open-ended caption quality to a holistic scalar score with limited transparency and verifiability. We propose Verifiable Caption Reward (VCR), which converts fine-grained audiovisual annotations into attribute-level multiple-choice questions (MCQs) spanning visual, auditory, temporal, and cross-modal evidence, and scores each caption by a frozen proxy LLM's answer accuracy. Yet this sequence-level scalar reward does not directly supervise attention allocation across audiovisual and textual tokens. We further propose Advantage-Guided Attention Calibration (AGC), which uses VCR-derived rollout advantages to calibrate attention patterns associated with audiovisual evidence preservation. Using VCR and AGC, we train VINTAGE, a 3B omni-modal captioner that outperforms 7B and 30B open-source baselines across fine-grained captioning, caption-based QA, and audio-only reasoning, achieves the best open-source UGC-VideoCap audio score, and surpasses Gemini-3.0-Pro on VDC accuracy (+4.7 points) and Video-SALMONN2 missing-information error (-1.21). Code will be released at https://github.com/echo-ikun/VINTAGE.",
+      "published": "2026-12-13T10:38:22Z",
+      "authors": [
+        "Yuk Kwan Chong",
+        "Weihao Gao",
+        "Qiao Jin",
+        "Zeyu Xie",
+        "Haorong Hong",
+        "Yuexian Zou"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.20632",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.21820",
+      "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+      "abstract": "Large Audio Language Models (LALMs) are increasingly used for speech understanding, yet it remains unclear whether they meaningfully utilize subtle speech-conditioned emotional cues beyond coarse acted emotions. In this work, we investigate whether the evaluated LALMs exhibit measurable sensitivity to fine-grained emotional variation in speech through controlled perturbation experiments, fine-grained emotion elicitation tasks, and representation geometry analysis. Our results show that vocal delivery variations systematically influence both model behavior and hidden representations, indicating that the evaluated LALMs encode non-trivial speech-conditioned affective information. However, the evaluated models struggle under emotionally ambiguous settings, particularly for semantically related fine-grained emotions. Representation analysis further suggests that subtle emotional structure is partially preserved in their hidden states despite weak downstream utilization. Overall, our findings suggest that the evaluated LALMs do not completely ignore subtle speech emotion cues, but instead utilize them inconsistently under ambiguous affective conditions.",
+      "published": "2026-12-14T09:18:18Z",
+      "authors": [
+        "Jingxi Liang",
+        "Pengze Guo",
+        "Zhiwen Xie",
+        "Qifeng Wang",
+        "Yujia Huo",
+        "Derek F. Wong"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.21820",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.20996",
+      "title": "Audio Event Retrieval using Latent Sparse Terms",
+      "abstract": "Text-to-audio event retrieval matches natural-language queries against audio recordings. Current systems rely on dense embeddings, which standard inverted-index search cannot serve. We introduce Retrieval Over Audio using latent Sparse Terms, a post-hoc method that extracts a shared sparse vocabulary from a frozen audio-text encoder. We train a top-k sparse autoencoder (SAE) on the encoder's embeddings and read each active feature as a latent term for BM25 retrieval. Despite training only on text, the learned vocabulary generalizes to audio embeddings and matches dense retrieval on three audio event retrieval benchmarks: Clotho, AudioCaps, and MECAT. We then expand each recording with automatically generated captions and fine-tune only the SAE with a contrastive relevance loss. The resulting sparse retriever surpasses its dense backbone by up to 6.0% on Clotho, 3.1% on AudioCaps, and 10.7% on MECAT, and beats every baseline at every reported metric, while shrinking the index. We also compare three SAE objectives, namely text-only, joint audio-text, and group-sparse multimodal alignment, and show that explicit cross-modal alignment helps on out-of-domain data. To our knowledge, ROAST is the first method to extract a sparse, indexable vocabulary shared by text and audio from a frozen audio-text encoder, with no retraining of the encoder and no predefined vocabulary.",
+      "published": "2026-12-13T17:40:54Z",
+      "authors": [
+        "Reihaneh Iranmanesh",
+        "Debashish Chakraborty",
+        "Andrew Yates",
+        "Eugene Yang",
+        "William Walden",
+        "Reno Kriz",
+        "Alexander Martin",
+        "Ophir Frieder"
+      ],
+      "primary_category": "cs.IR",
+      "url": "https://arxiv.org/abs/2612.20996",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.21977",
+      "title": "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
+      "abstract": "Smartphones are ubiquitous interfaces for everyday human-computer interaction, motivating natural and responsive conversational AI. Full-duplex omni-modal models enable continuous audiovisual perception while generating speech, but executing these models entirely on smartphones remains challenging due to resource contention across heterogeneous processors, redundant work on latency-critical paths, and inefficient execution on mobile hardware. We present an open-source, fully on-device MiniCPM-o 4.5 inference system for Snapdragon 8 Elite smartphones. Our system combines interference-aware scheduling, adaptive sparse vision encoding, protocol-aware token execution, and hardware-optimized kernels and memory management. Experiments show that adaptive vision processing reduces concurrent CPU decoding latency by 28.8% while maintaining high visual feature similarity. Protocol-aware execution reduces CPU forwards per SPEAK unit by 52.0%. The optimized system achieves an end-to-end real-time factor (RTF) approaching 1 under stable CPU frequencies. Our code is available at https://github.com/Hailong-Zou/llama.cpp-omni-smartphone .",
+      "published": "2026-12-14T11:00:34Z",
+      "authors": [
+        "Hailong Zou",
+        "Kaiwen Lin",
+        "Maoliang Li",
+        "Taohong Han",
+        "Jiayu Chen",
+        "Zihao Zheng",
+        "Jiawei Yang",
+        "Haoze Chi"
+      ],
+      "primary_category": "cs.AR",
+      "url": "https://arxiv.org/abs/2612.21977",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.19132",
+      "title": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+      "abstract": "Diffusion-based models have demonstrated strong generative capacity for portrait animation, yet their substantial computational overhead hinders deployment in real-time, interactive avatar systems. We introduce LightningHead, a lightweight, audio-driven portrait animation framework that supports real-time, one-shot, and arbitrarily long talking-head generation on consumer-grade GPUs. Given a single reference image, LightningHead enables full-duplex interaction, yielding expressive facial dynamics during speech and natural, responsive behaviors during listening. We first train a motion-appearance warping model that separates avatar videos into appearance features and motion latents. A KL-regularized motion encoder extracts motion latents on a smooth, motion-structured manifold suitable for diffusion-based motion synthesis. An audio-conditioned Diffusion Transformer (DiT) is subsequently trained to generate temporally coherent motion latents within this manifold. To retain rich audio semantics in a streaming setting, we propose Contextual Audio Queuing (CAQ), a mechanism that encodes long-range audio context while computing features only for the current temporal window. In addition, we introduce a latent contrastive synchronization loss to improve audio-lip alignment directly in the motion latent space. To facilitate comprehensive evaluation, we construct LightningBench, a benchmark comprising carefully curated in-the-wild videos. Extensive experiments show that LightningHead attains state-of-the-art performance, while achieving 27.4 FPS on a single NVIDIA L4 GPU.",
+      "published": "2026-12-06T10:07:08Z",
+      "authors": [
+        "Yudi Ruan",
+        "Eric Sheen",
+        "Huaiqu Feng",
+        "Weikai Li"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.19132",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.20609",
+      "title": "LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing",
+      "abstract": "Evaluating synthesized speech is a key bottleneck for Text-to-Speech (TTS) systems, as WER and Speaker Similarity have largely plateaued. The central challenge is judging higher-order expressiveness such as prosody, emotion, and naturalness. Human listening tests are accurate but labor-intensive and costly, limiting scalability; MOS predictors output an uninterpretable scalar per clip. Proprietary multimodal LLMs are costly, rate-limited, and cannot be trained. Recent dedicated speech reward models partially close this gap, yet they remain local (limited to pointwise or pairwise judgments), rigid in input cardinality, and biased by candidate ordering. Thus, we present LISTEN, a listwise speech-quality reward model that ingests a text prompt with a variable number of candidates and emits an interpretable analysis, fine-grained per-utterance scores, and a global ranking. LISTEN is built on three ideas: (i) Stronger: listwise judging conditions on all candidates jointly, injecting global ranking information that pointwise and pairwise judging cannot capture, thereby avoiding the intransitive preferences that local comparisons induce; (ii) Broader: a variable-cardinality model handles any number of candidates within one framework, unifying pointwise, pairwise, and listwise judging; and (iii) Fairer: Test-time Position Debiasing (TPD), a training-free procedure that marginalizes out position bias by averaging per-utterance scores over input permutations. LISTEN attains strong agreement with human judgments on scores and rankings, approaching Human Inter-Rater Consistency (Oracle) with only a 0.025 gap, while improving Ranking Spearman Correlation over Gemini-3-Pro by 46%. It also selects higher-quality samples, and improves TTS quality as a GRPO reward. Thus, it turns speech evaluation from an opaque scalar into an interpretable, rankable, trainable and alignable reward infrastructure.",
+      "published": "2026-12-13T10:08:53Z",
+      "authors": [
+        "Songcheng Xu",
+        "Yunzhe Hao",
+        "Hao Gu",
+        "Jun Yuan",
+        "Zhengkun Tian",
+        "Xiaocheng Yang",
+        "Jinkun Chen",
+        "Ye Bai"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.20609",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.18324",
       "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
@@ -899,200 +1103,6 @@
       "url": "https://arxiv.org/abs/2611.41580",
       "score": 45,
       "status": "reviewed — added: OmniMemBench (omnimembench); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
-    },
-    {
-      "id": "2611.41621",
-      "title": "ProactiveAudioBench: Evaluating Condition-Driven Responses in Audio Streams",
-      "abstract": "As multimodal models advance from offline understanding to real-time interaction, audio assistants must continuously monitor user-specified targets and respond proactively when the requested conditions are met. Existing evaluations, however, do not systematically cover the diverse listening targets and notification requirements across sound, speech, and music. We introduce ProactiveAudioBench, comprising four task families and 22 subtasks across these three domains, including pronunciation correction, tool calling, musical section tracking, and matching against reference audio. These tasks combine diverse listening targets with rules specifying notifications at the first, every, or $N$th qualifying occurrence, while also testing whether models remain silent when conditions are unmet. The benchmark contains 1,999 listening requests with reference notification times and responses, curated through automated checks and two-stage human review. Our evaluation framework supports both simulated and native streaming and jointly assesses notification timing and response content. Experiments across 23 model-interface configurations show that high event coverage does not ensure reliable execution of listening requests, as models struggle to avoid both omissions and extra outputs. Further diagnostics reveal limitations in event counting and temporal grounding even without autonomous notification timing, suggesting that reliable listening requires improvements in both rule execution and the underlying audio capabilities.",
-      "published": "2026-11-30T16:55:51Z",
-      "authors": [
-        "Meng Gao",
-        "Yunfei Chu",
-        "Yifan Yang",
-        "Hui Wang",
-        "Wenxiang Guo",
-        "Qi Chen",
-        "Zihan Liu",
-        "Ling Wang"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.41621",
-      "score": 42,
-      "status": "reviewed — added: ProactiveAudioBench (proactiveaudiobench); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
-    },
-    {
-      "id": "2611.39498",
-      "title": "EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence",
-      "abstract": "E-commerce livestreams present product information through images, video, speech, and text, but these sources may be incomplete or inconsistent. Reliable multimodal product question answering requires assessing whether the available evidence supports an answer: a missing source does not necessarily make a question unanswerable, whereas insufficient evidence or an unresolved, relevant conflict calls for abstention. We introduce EviBench, a benchmark comprising 3,182 examples across five e-commerce question-answering tasks that jointly evaluates answering ability, evidence understanding, and abstention decisions. Evaluations of four open-source and six proprietary models show that selecting the correct answer does not imply accurately understanding the underlying evidence conditions: the model achieving the highest option accuracy of 86.83\\% correctly identifies the evidence state on only 38.50\\% of examples. To address this gap, we propose Evidence Intervention Group Relative Policy Optimization (EI-GRPO). Starting from supervised fine-tuning, EI-GRPO trains on paired inputs that share a question but differ in evidence conditions. It combines individual-response rewards, cross-condition field-correctness rewards, and separately computed advantages for each endpoint to coordinate answer selection with evidence assessment. Across four backbone models, EI-GRPO yields broader improvements in answer selection, evidence understanding, and appropriate abstention over supervised fine-tuning, reducing structured hallucinations without increasing over-refusal. These results demonstrate that EviBench reveals deficiencies in evidence assessment beyond answer correctness, while EI-GRPO helps models make more reliable answering decisions under missing and conflicting multimodal inputs.",
-      "published": "2026-11-29T09:48:31Z",
-      "authors": [
-        "Meiqing Shan",
-        "Aiqing Zhuo",
-        "Yujia Wu",
-        "Libin Ma",
-        "Baokun Pan",
-        "Xing Gao"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.39498",
-      "score": 39,
-      "status": "reviewed — added: EviBench (evibench); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
-    },
-    {
-      "id": "2611.40630",
-      "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
-      "abstract": "Rapid growth in augmented and virtual reality applications has increased the focus on video-to-spatial audio generation, which conveys immersive cues about objects and their positions in space. However, evaluation efforts remain mono-centric and operate at the global-scene level rather than on individual sources. We introduce V2SA-Bench, a source-aware benchmark for video-to-spatial audio models, built on a human-annotated dataset of 1,274 videos across perspective and 360° videos, focusing on stereo and binaural audio and extending to first-order ambisonics. We define five evaluation dimensions, i.e., semantics, temporal, spatial, acoustics, and perceptual quality, with 12 fine-grained, reference-free, source-aware metrics that we show align well with human judgment. Across 13 baselines, we find that models are strongly center-biased, that spatial alignment is the largest bottleneck, and that performance drops from single to multiple sources. We further find that verifying source presence is essential and that higher perceptual quality does not imply better audio-visual alignment. We hope V2SA-Bench and its interpretable, source-aware metrics offer actionable directions for improving spatial audio generation. We will release our code and benchmark to facilitate future research.",
-      "published": "2026-11-30T07:57:33Z",
-      "authors": [
-        "Saksham Singh Kushwaha",
-        "Kazuki Shimada",
-        "Koichi Saito",
-        "Takashi Shibuya",
-        "Yapeng Tian",
-        "Yuki Mitsufuji"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.40630",
-      "score": 36,
-      "status": "reviewed — out of scope: V2SA-Bench tests specialized video-to-spatial-audio generators such as AudioX, ThinkSound, ViSAGe and MMAudio plus a spatializer (Section 4.1), not general-purpose spoken LLMs."
-    },
-    {
-      "id": "2612.01856",
-      "title": "DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation",
-      "abstract": "This study addresses the automated assessment of debater performance in Brazilian Portuguese semi-structured academic debates. We introduce DEBISS-eval, an expert-annotated benchmark built upon the DEBISS corpus of 16 classroom debates, addressing the scarcity of evaluation resources for spoken debate data and for languages other than English. Five independent expert judges with backgrounds in Linguistics evaluated each debater across nine criteria, including argumentation, coherence, persuasion, engagement, and adaptability, achieving moderate to good inter-annotator agreement (ICC(2,k) = 0.806, ICC(3,k) = 0.915). Using this benchmark, we evaluate three commercial LLMs (GPT-4o, Gemini 2.5 Flash, and Claude Opus 4) across four instruction configurations ranging from unconstrained to rubric-based, with each condition repeated three times (576 API calls). The best configurations achieve Winners Accuracy of 0.69 and rank correlations up to $ρ= 0.74$ against expert consensus rankings, with LLM assessments aligning more closely with participant self-evaluations than with expert judgments. Instruction design showed a more pronounced effect on assessment quality than model selection, with the contrast between event-based and rubric-based approaches yielding the only statistically significant differences. Intra-run consistency analysis further revealed that commercial LLM APIs do not produce fully deterministic outputs even at zero temperature (mean intra-run $τ= 0.83$). These findings underscore the potential of LLMs as auxiliary tools for debate assessment while highlighting the importance of instruction design and the need for evaluation resources beyond English.",
-      "published": "2026-12-01T14:09:12Z",
-      "authors": [
-        "Klaywert Souza",
-        "Cláudio Campelo"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.01856",
-      "score": 33,
-      "status": "reviewed — out of scope: DEBISS-eval sends complete debate transcriptions to GPT-4o, Gemini 2.5 Flash and Claude Opus 4 (Section 4.2). The evaluation is text-only, without speech input or output."
-    },
-    {
-      "id": "2611.40810",
-      "title": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
-      "abstract": "Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog manifest that serves dense retrieval, autoregressive decoding, parallel masked generation, discriminative ranking, and slate scoring from a single discrete code assignment. Across cross-modal audio-video retrieval and multimodal recommendation benchmarks, our evaluation framework isolates tokenizer retention and multi-consumer transfer from upstream representation gains under matched code budgets.",
-      "published": "2026-11-30T09:51:49Z",
-      "authors": [
-        "Junxiang Zeng",
-        "Haopeng Jin",
-        "Bingkang Shi",
-        "Tao Yu",
-        "Yifei Ma",
-        "Tianyu Zong",
-        "Zhenyu Guan",
-        "Hao Liu"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.40810",
-      "score": 30,
-      "status": "reviewed — out of scope: Omni-SID introduces a semantic tokenizer and measures embedding retrieval retention and recommendation-consumer utility (Sections 3–4), not a benchmark of general-purpose spoken LLM behavior."
-    },
-    {
-      "id": "2612.00514",
-      "title": "LFM3 Technical Report",
-      "abstract": "We present LFM3, the third generation of Liquid Foundation Models: a family of natively multimodal models designed to run on phones, laptops, robots, and other edge devices. The first release contains six 2B-class models built on a single pre-trained backbone: models for local agents, vision, speech, joint audio-visual understanding, and fast decisions in pipelines. We used automated hardware-in-the-loop search to design the backbone together with three new multimodal components. The Liquid vision encoder matches the accuracy of the Qwen3.5-2B vision encoder at 2.2x lower compute, a causal audio encoder processes speech while the user is still talking, and the LiquidCodec speech codec decodes at 87x real time on a single CPU thread. The backbone combines gated short convolutions with sliding-window and global attention, so only a quarter of its layers keep a cache that grows with context. The backbone is pre-trained on 22T tokens, with the context window extended to 256K tokens. The text model averages 49.4 over 29 scores on agent, tool-use, coding, instruction-following, knowledge, and long-context benchmarks, against 47.2 for Qwen3.5-9B. The vision-language model averages 71.4 over 62 vision benchmarks, between Gemini 3.5 Flash Lite (70.0) and GPT-5.6 Luna (73.4). The audio model handles speech recognition, synthesis, and translation in 18 languages, with the lowest multilingual error rate (6.03 averaged over nine languages) among the models evaluated on all nine languages and the highest UTMOSv2 naturalness score (3.83) among the models evaluated on speech synthesis. The omni-modal model leads the larger Qwen2.5-Omni-7B by 8.8 points on the Daily-Omni audio-visual benchmark. All models are released with open weights.",
-      "published": "2026-11-30T23:07:05Z",
-      "authors": [
-        "Mayank Agarwal",
-        "Rouzbeh Amin Tafreshi",
-        "Alexander Amini",
-        "Ishwarya Ananthabhotla",
-        "Farris Atif",
-        "Mihir Bafna",
-        "David Berrios",
-        "Samuel J. Broughton"
-      ],
-      "primary_category": "cs.LG",
-      "url": "https://arxiv.org/abs/2612.00514",
-      "score": 27,
-      "status": "reviewed — out of scope: LFM3 is a model-family technical report. Audio and omni evaluations use existing benchmark suites plus internal tool-calling tests (Sections 9.2/10.4); no sufficiently specified new spoken-LLM benchmark is introduced."
-    },
-    {
-      "id": "2611.39099",
-      "title": "Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV",
-      "abstract": "LLM translation is becoming a common way for English-language readers to read non-Western literature. In this setting, the source author can be stigmatised through accumulated translation choices that standard MT metrics do not detect, and NLP currently has no vocabulary for this class of harm. Humanities scholarship documents this process for Chinese danmei author Mo Xiang Tong Xiu (MXTX), whose novels and fan-translated public statements circulate widely in Anglophone fandom. Under China's censorship of queer content, MXTX writes pseudonymously and hedges her public statements. However, Anglophone anti-fans read this survival strategy as suspicious evasion. In this paper, we study whether LLM-based translations reproduce the translation choices underlying this stigmatisation. To this end, we operationalise three measurable hazards, namely voice collapse, connotation flattening, and hedging erasure. We introduce Danmei-EPV, a 412-item benchmark double-annotated by professional literary translators, and evaluate eight LLMs in four prompting conditions against a 2,000-sentence GuoFeng-Webnovel reference. We observe that every model exhibits all hazards at non-trivial rates, 5 to 6 times higher than on the GuoFeng reference. Furthermore, newer high-capacity models optimised for fluent English flatten connotation more than smaller older models. This suggests that optimising for English fluency can trade off against source rhetoricity. Finally, we propose rhetorical-silence prompting, a lightweight inference-time intervention that reduces voice collapse by 27.4% and connotation flattening by 19.6% without retraining.",
-      "published": "2026-11-28T21:10:24Z",
-      "authors": [
-        "Yin Zhang",
-        "Deblina Bhattacharjee"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.39099",
-      "score": 24,
-      "status": "reviewed — out of scope: Danmei-EPV evaluates Chinese-to-English literary text translation (Sections 3–4). Narrative voice refers to textual attribution and style, not audio input or speech output."
-    },
-    {
-      "id": "2611.41267",
-      "title": "Where You Put It Matters: Characterizing Positional Sensitivity in Large Audio Language Models",
-      "abstract": "Multi-audio reasoning requires large audio-language models to compare recordings presented sequentially, making input position a potential confound in evaluation. Ideally, model judgments should depend on acoustic content rather than where a recording appears, yet serialization inevitably changes its position and surrounding context. We study this positional sensitivity with balanced permutations that vary recording order while keeping the comparison problem and correct answer identifier fixed. Our analysis examines three aspects: whether position effects occur systematically, how they vary across tasks and target criteria, and how they change with input scale. Across five models and ten tasks, we observe significant position effects with gaps of 5.8--13.8 percentage points. The effects vary substantially across tasks and targets, and can partially cancel when aggregated. As candidate sets grow from 5 to 32 recordings, accuracy consistently declines, while changes in relative positional effects remain model- and task-dependent. These findings suggest that multi-audio benchmarks should account for positional sensitivity rather than relying on performance under a single input arrangement.",
-      "published": "2026-11-30T14:21:32Z",
-      "authors": [
-        "Hui Wang",
-        "Meng Gao",
-        "Yunfei Chu",
-        "Jin Xu",
-        "Yong Qin"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2611.41267",
-      "score": 24,
-      "status": "reviewed — added: Multi-audio positional sensitivity (multi-audio-positional-sensitivity); a controlled evaluation framework over existing MUGEN audio, using fixed answer identifiers and balanced recording permutations."
-    },
-    {
-      "id": "2612.01461",
-      "title": "EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants",
-      "abstract": "Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked. In egocentric streams, the sounds of objects outside the wearer's view often change, such as a microwave beeping once heating is done, and a wearer busy with another task may miss these changes. To alert the wearer to such changes, an assistant must perceive off-screen sounds and use this perception to decide when to speak up, staying silent for changes the wearer likely already knows about, such as those in view or made by the wearer. However, existing benchmarks mainly target on-screen sounds and test perception and the decision on different sources, so they cannot tell which one causes a wrong alert. We therefore introduce EgoSOS, a streaming benchmark that evaluates off-screen sound understanding and proactive alerting on the same sound sources, with 2,249 human-verified questions from 380 Ego4D and EPIC-KITCHENS clips. All 14 models we evaluate fall well below humans, failing in perception by attributing off-screen sounds to visible objects and reporting changes for continuing sounds, and in the decision by speaking up for the wrong changes and at the wrong times. To isolate the decision from perception, we give models each sound source's annotated identity, state, and visibility, with which they largely solve perception questions but still struggle with decision questions about the same changes. EgoSOS thus separates perception and decision as two bottlenecks, which our training-free baselines narrow but do not close. We will release the EgoSOS benchmark soon.",
-      "published": "2026-12-01T10:15:27Z",
-      "authors": [
-        "Chaeyoung Jung",
-        "Juil Koo",
-        "Kim Jun-Seong",
-        "Teja Gollapudi",
-        "Siddhant Arora",
-        "Renjie Tao",
-        "Kai Sun",
-        "Haibin Wu"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.01461",
-      "score": 24,
-      "status": "reviewed — added: EgoSOS (egosos); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
-    },
-    {
-      "id": "2611.41260",
-      "title": "CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR",
-      "abstract": "Automatic speech recognition (ASR) systems are increasingly deployed in interactive applications where they may be expected to operate in conversational settings with diverse accents and different contextual conditions. To enable controlled evaluations of how these conditions impact performance, we introduce CARB, an English speech dataset designed to evaluate ASR systems under realistic deployment conditions, involving variations along five key dimensions: Context, Accent, Response length and correctness, and Phonetic ambiguity. The dataset contains 43 hours of speech, encompassing 2,244 context-answer pairs recorded in parallel by 138 speakers across 54 countries, and enriched with human judgments. We benchmark eight SOTA ASR models on this dataset to demonstrate the concrete challenges and failure modes that CARB is designed to address.",
-      "published": "2026-11-30T14:19:58Z",
-      "authors": [
-        "Hamdan Al-Ali",
-        "Rufael Marew",
-        "Injy Hamed",
-        "Hanan Aldarmaki"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2611.41260",
-      "score": 21,
-      "status": "reviewed — out of scope: CARB evaluates specialized speech-recognition systems including Whisper, wav2vec2, Parakeet and Canary (Section 4). It does not test general-purpose spoken LLM behavior."
-    },
-    {
-      "id": "2611.41298",
-      "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
-      "abstract": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines. Advances in multimodal agents have made such editing increasingly practical, requiring the integration of multimodal understanding, instruction following, temporal reasoning, and programmatic reconstruction. Yet existing code-based video benchmarks primarily focus on video generation or visual-only reconstruction in specific domains, leaving these combined capabilities insufficiently evaluated in audio-video editing. We introduce AVCodeEdit, a benchmark comprising 1,026 editing tasks with 3,024 editing goals, accompanied by 35,048 fine-grained checklist items. The benchmark spans 11 video categories and 28 subtypes and defines a comprehensive taxonomy of 38 editing operations across joint audio-video, video-only, non-speech audio, and speech editing, covering both local and global modifications across varying video lengths and complexity levels. Our dual-level evaluation combines objective and subjective metrics. Objective evaluation measures video and audio quality, cross-modal correspondence and synchronization, and output validity. Subjective evaluation uses checklists to evaluate edit correctness and the reconstruction fidelity of content outside the requested modifications, alongside five dimensions of audiovisual quality. Evaluations of 13 proprietary and open-weight model configurations reveal persistent challenges in edit correctness, reconstruction fidelity, and overall audiovisual quality, particularly for audio and cross-modal requirements. Code and dataset are released at https://avcodeedit.github.io.",
-      "published": "2026-11-30T14:38:36Z",
-      "authors": [
-        "Zhenghan Chen",
-        "Zekai Shao",
-        "Leting Cheng",
-        "Xin Lin",
-        "Siming Chen"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2611.41298",
-      "score": 21,
-      "status": "reviewed — out of scope: AVCodeEdit benchmarks coding agents editing audiovisual media through programs and rendering tools (Sections 3–4). Media artifacts are the editing target; no general-purpose spoken-LLM input/output evaluation is established."
     }
   ],
   "warnings": []

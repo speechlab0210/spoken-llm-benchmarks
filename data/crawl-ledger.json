@@ -1,9 +1,72 @@
 {
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
- "flagged": 457,
+ "flagged": 468,
  "admitted": 140,
  "entries": [
+  {
+   "id": "2612.21977",
+   "title": "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
+   "published": "2026-12-14T11:00:34Z",
+   "score": 21,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.21820",
+   "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+   "published": "2026-12-14T09:18:18Z",
+   "score": 24,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.21810",
+   "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+   "published": "2026-12-14T09:11:39Z",
+   "score": 48,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.21664",
+   "title": "Fish Audio Realtime1-Mini Technical Report",
+   "published": "2026-12-14T07:30:46Z",
+   "score": 33,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.20996",
+   "title": "Audio Event Retrieval using Latent Sparse Terms",
+   "published": "2026-12-13T17:40:54Z",
+   "score": 21,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.20888",
+   "title": "ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?",
+   "published": "2026-12-13T15:41:04Z",
+   "score": 48,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.20632",
+   "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
+   "published": "2026-12-13T10:38:22Z",
+   "score": 24,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.20609",
+   "title": "LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing",
+   "published": "2026-12-13T10:08:53Z",
+   "score": 18,
+   "outcome": "under review"
+  },
+  {
+   "id": "2612.19604",
+   "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+   "published": "2026-12-12T03:33:06Z",
+   "score": 57,
+   "outcome": "under review"
+  },
   {
    "id": "2612.18841",
    "title": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
@@ -28,6 +91,13 @@
    "score": 21,
    "outcome": "not admitted",
    "verdict": "reviewed — out of scope: WaveRL is a reinforcement-learning/distillation method tested on existing VStyle, EchoMind and VoiceBench benchmarks; it does not introduce a benchmark or evaluation framework."
+  },
+  {
+   "id": "2612.19202",
+   "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+   "published": "2026-12-11T02:14:50Z",
+   "score": 24,
+   "outcome": "under review"
   },
   {
    "id": "2612.17671",
@@ -260,6 +330,13 @@
    "score": 39,
    "outcome": "not admitted",
    "verdict": "reviewed — out of scope: Cloak proposes an acoustic jailbreak method and tests fixed attacks under defenses on existing harmful-goal resources; it does not introduce a separate benchmark or reusable evaluation suite"
+  },
+  {
+   "id": "2612.19132",
+   "title": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+   "published": "2026-12-06T10:07:08Z",
+   "score": 18,
+   "outcome": "under review"
   },
   {
    "id": "2612.09085",
