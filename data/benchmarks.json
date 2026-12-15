@@ -14160,6 +14160,126 @@
       ],
       "summary": "An evaluation framework that stratifies existing benchmark questions by how much textual description lets a five-model panel answer them, then checks whether general audio models benefit from the recording at each level.",
       "note": "The audio audit reuses VoiceBench, Clotho-AQA, MMAU, MMAR and MuChoMusic. Ten imported Table 2 cells cover Qwen2.5-Omni-7B and Kimi-Audio-7B: percentage-point accuracy differences between audio access and a question-only baseline, pooled over available paired questions in the latter four benchmarks. VoiceBench has no usable paired outputs. Qwen has 4,987 pairs; Kimi has 244 (only seven at level 3), so sample coverage differs and gain is not standalone accuracy or a ranking of overall ability. Levels 0–3 add no media description, transcript, short caption and detailed caption; level 4 means the panel still fails, not proven perceptual dependence. Captions and judges can err, and labels depend on the panel. Qwen3-Omni Instruct/Thinking is unspecified, so its five cells are deferred. Image-model results are excluded. Appendix F provides question-level annotations; no separate code or machine-readable release was verified. Institutional geography is unprinted and excluded from counts."
+    },
+    {
+      "id": "movinglistenerbench",
+      "name": "MovingListenerBench",
+      "full_title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+      "arxiv_id": "2612.19604",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19604",
+      "code": "https://github.com/Luo-Zhengding/MovingListenerBench",
+      "data": "https://github.com/Luo-Zhengding/MovingListenerBench",
+      "categories": [
+        "auditory-perception",
+        "reasoning",
+        "audio-grounding"
+      ],
+      "tasks": [
+        "source motion",
+        "head rotation",
+        "listener translation",
+        "joint-motion inference",
+        "spatial explanation"
+      ],
+      "size": "2,150 questions × four renderings = 8,600 question-audio pairs; six task families and 22 subtypes",
+      "io": "binaural or first-order Ambisonic audio + question → answer or explanation",
+      "metrics": [
+        "Closed-set accuracy (%) by task, audio format and acoustics",
+        "Open-ended effective score (% of 400 points)"
+      ],
+      "summary": "Paired spatial-audio evaluation of what changes when a sound source, the listener, or both move. The same scenes are rendered with direct-path or reverberant acoustics in binaural and first-order Ambisonic formats.",
+      "note": "Tables 2–3 contribute 240 cells for six verified general-model records, keeping FOA/binaural and direct-path/reverberant conditions separate. Each condition has 2,000 closed-set questions (family sizes 300/100/550/550/200/300); failed or unparsed answers count as incorrect. Overall accuracy pools questions rather than averaging families. Each open-ended task has 50 questions and a 400-point effective-score rubric that withholds credit for unsupported conclusions; it is not answer accuracy. Submitted audio format need not equal preserved channels: frontends, prompt adapters, reasoning budgets and truncation differ. Gemini 3.8 Flash uses default medium reasoning; the other imported configurations have no dedicated reasoning mode enabled. Qwen3-Omni is the 30B-A3B Instruct checkpoint; Audio Flamingo 3 uses no AF-Think adapter. Qwen3.8-Omni-Flash variants, spatial specialists and MiDashengLM-7B-1021-BF16 remain outside this numeric import pending exact model/builder attribution. Their absence is not a zero score. Paper and repository identify the benchmark and released evaluation code."
+    },
+    {
+      "id": "replaybench",
+      "name": "ReplayBench",
+      "full_title": "ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?",
+      "arxiv_id": "2612.20888",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20888",
+      "code": null,
+      "data": null,
+      "categories": [
+        "robustness",
+        "auditory-perception"
+      ],
+      "tasks": [
+        "speech deepfake detection",
+        "physical replay detection",
+        "joint source/presentation recognition",
+        "cross-task consistency"
+      ],
+      "size": "Four test sets: EchoFake Closed/Open, ReplayDF and ReplayFake-CN; EchoFake training 39,926 and development 3,973 clips",
+      "io": "audio clip + multiple-choice question → source, presentation or authenticity label",
+      "metrics": [
+        "L1 macro-F1 (%)",
+        "L2 per-class and macro-F1 (%)",
+        "L3 agreement (%)"
+      ],
+      "summary": "A three-level audio-QA framework separates synthetic origin from physical replay, evaluates their joint recognition, and checks whether answers to separate and joint questions agree.",
+      "note": "Imported 156 zero-shot cells from Tables 1–3 for Qwen2.5-Omni-3B, Step-Audio-2-mini, Kimi-Audio-7B-Instruct and Gemma-4-12B-it. Table labels are resolved with Section 3.1. Full clips are resampled to 16 kHz mono; the highest first-position answer-letter logit is selected. L2 uses four choices throughout: RD=real/direct, RR=real/replay, DD=deepfake/direct, DR=deepfake/replay. F1 averages only reference classes present in each test; a sole reference class yields its class F1. Table 1 Avg. equally weights Closed, Open and ReplayDF, excluding ReplayFake-CN. L3 measures agreement, not correctness: consistent wrong answers can score highly. Task-specific LoRA SFT rows are not assigned to unmodified base models; those adapters and SALMONN-2-8B are deferred pending separate identity/builder records. Specialized detector rows are excluded. No separate ReplayBench code/data release was verified; underlying corpora are described in Section 2.4."
+    },
+    {
+      "id": "baempeval",
+      "name": "BAEmpEval",
+      "full_title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+      "arxiv_id": "2612.21810",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21810",
+      "code": null,
+      "data": "https://github.com/NLP2CT/BaeEmpEval",
+      "categories": [
+        "paralinguistics",
+        "dialogue"
+      ],
+      "tasks": [
+        "empathetic response assessment",
+        "vocal warmth",
+        "perceived genuineness",
+        "prosodic attunement",
+        "emotional reaction",
+        "exploration and interpretation"
+      ],
+      "size": "5,436 dialogue pairs from Anno-MI, MESC and AvaMERG; final main evaluation retains 929 valid samples",
+      "io": "spoken dialogue context and listener response → six ordinal empathy judgments",
+      "metrics": [
+        "Exact Accuracy (%)",
+        "Within-1 Accuracy (%)"
+      ],
+      "summary": "A multidimensional evaluation framework asks general audio-language models to judge listener responses across three vocal-delivery and three conversational empathy dimensions, using human majority-vote labels and annotation-ambiguity analyses.",
+      "note": "Table 5 supplies 72 cells for six model records. Labels AudioFlamingo, GPT4o and Qwen3.0 resolve to Audio-Flamingo-3, GPT-4o-Audio-Preview and Qwen3-Omni-Flash in Section 4; exact API snapshots are unstated. The Qwen2.5-Omni size is unspecified, so its 12 cells are deferred rather than merged into the 7B record. All main results are zero-shot, use 0–2 judgments and majority-vote human references; failed formats were rerun with the same prompt and empty predictions filtered. Within-1 is deliberately permissive and can remain high under collapsed predictions. Human leave-one-out agreement is a different reference, not a directly comparable model row. Gemini supplies silver annotations but the gold set is the primary evaluation reference; the paper reports annotation uncertainty. The linked public repository is a demo with selected audio examples and explicitly lacks the full benchmark, prompts and evaluation scripts. Complete data/code availability is therefore not verified. Author identities are printed, but two institutional countries and all cities are unprinted; geographic attribution remains partial."
+    },
+    {
+      "id": "encoded-not-express",
+      "name": "Encoded but Not Express",
+      "full_title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+      "arxiv_id": "2612.21820",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21820",
+      "code": "https://github.com/NLP2CT/Ene",
+      "data": null,
+      "categories": [
+        "paralinguistics",
+        "audio-grounding"
+      ],
+      "tasks": [
+        "controlled speech sensitivity",
+        "fine-grained emotion elicitation",
+        "speech/text modality controls",
+        "representation-utilization diagnostics"
+      ],
+      "size": "EmoS analysis manifest: 5,295 records, 5,294 usable; controlled CREMA-D intensity and synthetic-cue subsets",
+      "io": "speech and/or transcript + controlled emotion prompt → emotion label; separate representation analyses",
+      "metrics": [
+        "Fine-grained emotion accuracy (fraction 0–1) by prompt, modality and label subset"
+      ],
+      "summary": "A controlled evaluation framework combines matched speech perturbations, ambiguity-aware emotion elicitation and representation geometry to distinguish encoded affective information from its use in model answers.",
+      "note": "Introduction contribution 2 explicitly introduces this evaluation framework, reusing CREMA-D and an EmoS subset rather than claiming a new speech corpus. Tables 1 and 5 provide 22 behavioral accuracy cells for Qwen2-Audio-Instruct, Audio-Flamingo-3 and Gemini-2.5-Flash. Fractions are retained on their original 0–1 scale. SC-MCQ uses same-cluster candidates and CC-MCQ cross-cluster candidates; audio, text and audio+text settings remain separate. The analysis excludes singleton-label samples and neutral targets; pure subtle means the retained human label set contains only fine-grained emotions. Candidate sets and assigned targets differ across prompt settings, so aggregate comparisons are descriptive, not paired estimates of audio benefit. Gemini uses temperature zero. Representation-probe accuracy, reinjection gains, pooled perturbation scores and chance baselines are not mixed with model answer accuracy. The repository provides analysis notebooks; underlying audio/model artifacts require separate acquisition. Institutional geography is partial because the author page omits most locations."
     }
   ]
 }

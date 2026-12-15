@@ -1886,6 +1886,24 @@
       "org": "CareCall configuration; Amazon / Alibaba / Qwen",
       "type": "cascade",
       "note": "CareCall-Bench v1 configuration: Amazon Transcribe automatic en-IN/hi-IN identification and Bedrock qwen.qwen3-next-80b-a3b in us-east-1; provider-default sampling, 14 hospital tools and text replies. Text-control cells bypass Transcribe. Exact service identifier retained; not a native audio model or a claim of a fixed downloadable checkpoint."
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "org": "Google",
+      "type": "e2e"
+    },
+    {
+      "id": "gemma-4-12b-it",
+      "name": "Gemma-4-12B-it",
+      "org": "Google",
+      "type": "e2e"
+    },
+    {
+      "id": "qwen3-omni-flash",
+      "name": "Qwen3-Omni-Flash",
+      "org": "Alibaba",
+      "type": "e2e"
     }
   ]
 }

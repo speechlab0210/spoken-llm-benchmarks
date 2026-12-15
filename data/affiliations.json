@@ -28955,6 +28955,270 @@
     }
    ],
    "verify_note": "PDF v1 p1 visually checked: first author Xiaosha Li and Pan Li have affiliation 1, Georgia Institute of Technology; the other four authors including last author Yongyi Zang have affiliation 2, Smule Labs. No city or country is printed. Occurrence locations remain null and this entry is excluded from geographic counts; existing institution headquarters are not inherited."
+  },
+  "movinglistenerbench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 8,
+   "institutions": [
+    {
+     "inst": "nanyang-technological-university",
+     "raw": "School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore",
+     "unit": "School of Electrical and Electronic Engineering",
+     "country": "SG",
+     "city": "Singapore",
+     "lat": 1.35,
+     "lon": 103.82,
+     "placed": "printed",
+     "printed_city": "Singapore",
+     "printed_country": "SG",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "tencent",
+     "raw": "Tencent Hy Frontier Lab, Singapore",
+     "unit": "Hy Frontier Lab",
+     "country": "SG",
+     "city": "Singapore",
+     "lat": 1.35,
+     "lon": 103.82,
+     "placed": "printed",
+     "printed_city": "Singapore",
+     "printed_country": "SG",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "national-university-of-singapore",
+     "raw": "National University of Singapore, Singapore",
+     "unit": null,
+     "country": "SG",
+     "city": "Singapore",
+     "lat": 1.35,
+     "lon": 103.82,
+     "placed": "printed",
+     "printed_city": "Singapore",
+     "printed_country": "SG",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "university-of-melbourne",
+     "raw": "The University of Melbourne, Australia",
+     "unit": null,
+     "country": "AU",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": "AU",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "university-of-surrey",
+     "raw": "University of Surrey, UK",
+     "unit": null,
+     "country": "GB",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": "GB",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually read; author superscripts map first/last authors to the listed lead/last institution. Only printed countries/cities retained. Hong Kong SAR normalized to HK; UK to GB; Singapore is a city-state. Guizhou is a province, not a city. Unprinted geography remains null and partial entries do not inherit headquarters locations."
+  },
+  "replaybench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 6,
+   "institutions": [
+    {
+     "inst": "the-hong-kong-polytechnic-university",
+     "raw": "The Hong Kong Polytechnic University, Hong Kong SAR, China",
+     "unit": null,
+     "country": "HK",
+     "city": "Hong Kong",
+     "lat": 22.3,
+     "lon": 114.18,
+     "placed": "printed",
+     "printed_city": "Hong Kong",
+     "printed_country": "HK",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "communication-university-of-china",
+     "raw": "Communication University of China, Beijing, China",
+     "unit": null,
+     "country": "CN",
+     "city": "Beijing",
+     "lat": 39.9,
+     "lon": 116.4,
+     "placed": "printed",
+     "printed_city": "Beijing",
+     "printed_country": "CN",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "beijing-institute-of-technology",
+     "raw": "Beijing Institute of Technology, Beijing, China",
+     "unit": null,
+     "country": "CN",
+     "city": "Beijing",
+     "lat": 39.9,
+     "lon": 116.4,
+     "placed": "printed",
+     "printed_city": "Beijing",
+     "printed_country": "CN",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually read; author superscripts map first/last authors to the listed lead/last institution. Only printed countries/cities retained. Hong Kong SAR normalized to HK; UK to GB; Singapore is a city-state. Guizhou is a province, not a city. Unprinted geography remains null and partial entries do not inherit headquarters locations."
+  },
+  "baempeval": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 6,
+   "institutions": [
+    {
+     "inst": "university-of-macau",
+     "raw": "NLPCT Lab, Department of Artificial Intelligence, University of Macau",
+     "unit": "NLPCT Lab, Department of Artificial Intelligence",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "central-china-normal-university",
+     "raw": "School of Computer Science, Central China Normal University",
+     "unit": "School of Computer Science",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "guizhou-minzu-university",
+     "raw": "School of Data Science and Information Engineering, Guizhou Minzu University, Guizhou, China",
+     "unit": "School of Data Science and Information Engineering",
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": "CN",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually read; author superscripts map first/last authors to the listed lead/last institution. Only printed countries/cities retained. Hong Kong SAR normalized to HK; UK to GB; Singapore is a city-state. Guizhou is a province, not a city. Unprinted geography remains null and partial entries do not inherit headquarters locations."
+  },
+  "encoded-not-express": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 6,
+   "institutions": [
+    {
+     "inst": "university-of-macau",
+     "raw": "NLPCT Lab, Department of Artificial Intelligence, University of Macau",
+     "unit": "NLPCT Lab, Department of Artificial Intelligence",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "central-china-normal-university",
+     "raw": "School of Computer Science, Central China Normal University",
+     "unit": "School of Computer Science",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "guizhou-minzu-university",
+     "raw": "School of Data Science and Information Engineering, Guizhou Minzu University, Guizhou, China",
+     "unit": "School of Data Science and Information Engineering",
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": "CN",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually read; author superscripts map first/last authors to the listed lead/last institution. Only printed countries/cities retained. Hong Kong SAR normalized to HK; UK to GB; Singapore is a city-state. Guizhou is a province, not a city. Unprinted geography remains null and partial entries do not inherit headquarters locations."
   }
  },
  "models": {
@@ -36021,6 +36285,69 @@
      "service_evidence_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.html"
     }
    ]
+  },
+  "gemini-3-8-flash": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "google",
+     "unit": "Google",
+     "raw": "Google",
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+   "evidence_quote": "gemini-3.8-flash",
+   "note": "Official Google model documentation identifies this service and audio input; distinct from the Live service. Builder identity verified on its own official source on 2026-12-16. No builder location is printed in the inspected source; no headquarters location inferred."
+  },
+  "gemma-4-12b-it": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "google",
+     "unit": "Google DeepMind",
+     "raw": "Google DeepMind",
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/google/gemma-4-12B-it",
+   "evidence_quote": "Gemma is a family of open models built by Google DeepMind.",
+   "note": "Official model card identifies the 12B instruction-tuned Unified release and native audio input; distinct from E4B. Builder identity verified on its own official source on 2026-12-16. No builder location is printed in the inspected source; no headquarters location inferred."
+  },
+  "qwen3-omni-flash": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "unit": "Alibaba Cloud Model Studio",
+     "raw": "Alibaba Cloud Model Studio",
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-omni-flash",
+   "evidence_quote": "The inference service provider of the qwen3-omni-flash model is Alibaba Cloud Model Studio.",
+   "note": "Official model documentation identifies audio input and speech output. BAEmpEval Section 4 maps its Qwen3.0 table label to Qwen-3-Omni-Flash; the API snapshot is not stated. Builder identity verified on its own official source on 2026-12-16. No builder location is printed in the inspected source; no headquarters location inferred."
   }
  }
 }
