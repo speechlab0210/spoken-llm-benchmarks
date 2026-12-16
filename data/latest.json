@@ -1,9 +1,101 @@
 {
-  "fetched_at": "2026-12-15T22:28:59Z",
+  "fetched_at": "2026-12-16T22:36:11Z",
   "window_days": 10,
-  "scanned": 143,
-  "flagged_today": 11,
+  "scanned": 155,
+  "flagged_today": 5,
   "candidates": [
+    {
+      "id": "2612.23753",
+      "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
+      "abstract": "Reliable customer relationship management (CRM) voice agents must translate spoken requests into correct, authorized actions and accurately report their outcomes. We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. A grounded dynamic caller synthesizes each utterance on demand and adapts to the agent's returned dialogue, while agents operate a persistent CRM through a shared public tool contract. Evaluation combines the complete interaction, committed state, and transaction audit history in one whole-case judgment supplemented by deterministic checks. We evaluate 11 configurations across six capability metrics and first-audio response waiting time. Under the recorded evaluation protocols, current systems fall short of reliable task completion: every configuration leaves at least one quarter of scenarios unsuccessful, and policy violations are recorded for every configuration. High partial completion of business requirements does not translate into dependable completion of the full workflow. Our analysis identifies failures in record manipulation, policy adherence, spoken reporting, and cross-call consistency, alongside substantial variation in response waiting time. Source-bound evidence and preserved protocol history support investigation of these failures while making evaluator limitations explicit. The findings expose substantial remaining challenges for CRM voice agents and motivate evaluating complete business outcomes rather than fluent replies or isolated successful actions.",
+      "published": "2026-12-15T05:20:14Z",
+      "authors": [
+        "Jielin Qiu",
+        "Zhepeng Cen",
+        "Wenting Zhao",
+        "Liangwei Yang",
+        "Flora Lan",
+        "Defu Cao",
+        "Guangchen Lan",
+        "Akshara Prabhakar"
+      ],
+      "primary_category": "cs.SE",
+      "url": "https://arxiv.org/abs/2612.23753",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.24081",
+      "title": "HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation",
+      "abstract": "Recent advances in joint audio-video generation have enabled models to synthesize compelling human-centric videos with speech, environmental sounds, and synchronized actions. Existing benchmarks have advanced evaluation, but their coverage is often shaped by available automatic metrics. Specialist evaluators provide useful quantitative signals, yet scalar outputs offer limited diagnostic detail, while broad dimensions such as realism or visual quality may not fully distinguish specific generation failures. We introduce HAVABench, a failure-driven, metric-first diagnostic benchmark for human-centric audio-video generation. Human experts first collect recurring failures and organize them into six modality-hierarchical dimensions and 20 fine-grained metrics. For each metric, we define what capability is tested and what evidence should be checked in the generated video. We then design generation prompts, evaluation questions, and evaluator routes from these definitions, producing over 1,300 video cases. Expert-constrained autoresearch refines the prompts and metric-specific questions on development generators without changing the expert-defined metrics. HAVABench also enforces modality-isolated evaluation: audio metrics use audio only, video metrics use muted video, and cross-modal metrics use both. MLLMs provide scores and explanations, while specialist models provide complementary measurements. Experiments across representative generators reveal distinct failure profiles and metric-dependent ranking changes that aggregate scores cannot show.",
+      "published": "2026-12-15T09:28:15Z",
+      "authors": [
+        "Zijin Zhou",
+        "Zihan Jin",
+        "Yi Jiang",
+        "Yitian Tu",
+        "Jiadi Su",
+        "Ethan Chern",
+        "Pengfei Liu"
+      ],
+      "primary_category": "cs.MM",
+      "url": "https://arxiv.org/abs/2612.24081",
+      "score": 39,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+      "published": "2026-12-14T20:15:31Z",
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev",
+        "German Berezin",
+        "Ksenia Lysikova",
+        "Nikita Vasiliev",
+        "Ivan Viakhirev",
+        "Grach Mkrtchian"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.23279",
+      "score": 30,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.25128",
+      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "abstract": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
+      "published": "2026-12-15T18:56:04Z",
+      "authors": [
+        "Haochen Luo Qi Liu"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.25128",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.23690",
+      "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
+      "abstract": "Visual similarity alone cannot establish whether brain-conditioned video reconstruction preserves who attends to, communicates with, or interacts with whom. We introduce \\seciEmph{Social, Emotional, and Cognitive Interactions (SECI)}, a benchmark linking machine-generated event graphs for 8,100 CineBrain clips to 32,400 participant--clip observations. The graphs encode speech, affect, and directed interactions across five temporal bins. Independent annotations of 156 representative clips yielded attention F1 scores of 0.322 for same-bin agreement and 0.179 when actor identity and direction also had to match. A blinded audit of 202 jointly annotated clips confirmed gaze in 13 of 14 jointly marked cases and shared direction in three of six. We develop NeuroSECI and benchmark five decoders using electroencephalography (EEG), functional magnetic resonance imaging (fMRI), or both. All five joint decoders surpassed the training prior in actor-presence timing, but none in directed-relation macro F1. Recording exchanges changed 0.1\\% to 13.8\\% of direction decisions without a clear accuracy advantage for matched recordings. Human review of 200 held-out clips raised the original NeuroSECI's matched F1 from \\seciEmph{0.1724~to~0.5235} on 37 attention queries, whereas recording exchange changed human-scored F1 by only \\seciEmph{0.0011}. Further review of 99 clips found agreement with human direction on 16 of 27 eligible queries under either recording assignment. Two blinded readers confirmed original actors and gaze direction in \\seciResult{9~of~21} reconstructions using visually selected inputs, but \\seciResult{none} using brain-selected inputs. SECI establishes a framework for evaluating stimulus-specific social event fidelity beyond visual similarity. We release the \\mbox{\\href{\\DataURL}{\\seciHFmark SECI annotations}} and \\mbox{\\href{\\CodeURL}{\\seciGHmark SECI benchmark code}}.",
+      "published": "2026-12-15T04:07:59Z",
+      "authors": [
+        "Shuai Huang",
+        "Haodong Jing",
+        "Jiaqi Zhang",
+        "Zhehao Xiao",
+        "Yongwei Zheng",
+        "Wenbo Li",
+        "Shuhui Zheng",
+        "Chendong Qin"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.23690",
+      "score": 24,
+      "status": "new — under review"
+    },
     {
       "id": "2612.19604",
       "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
@@ -1010,99 +1102,6 @@
       "url": "https://arxiv.org/abs/2612.05554",
       "score": 21,
       "status": "reviewed — out of scope: TurnMaster evaluates dedicated end-of-turn detectors and streaming Conformer-Transducers, not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.05860",
-      "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
-      "abstract": "Audio LLMs have advanced music understanding, yet how they combine audio and text remains unclear, and standard attribution methods do not test whether attributed features are necessary or sufficient when perturbed. We adapt DIME to disentangle unimodal contributions from multimodal interactions in Qwen2.5-Omni-7B and AudioFlamingo3 on HumMusQA, and evaluate their necessity and sufficiency through masking. Across both models, audio's unimodal contribution is often sufficient but rarely necessary, whereas interaction features have substantially higher necessity and, under complete input, approach text contributions. These results suggest that audio primarily influences predictions through its interaction with the question rather than as an independent decision signal.",
-      "published": "2026-12-03T14:56:10Z",
-      "authors": [
-        "Flavio Ingenito",
-        "Luca Comanducci",
-        "Francesca Ronchini",
-        "Paolo Bestagini"
-      ],
-      "primary_category": "eess.AS",
-      "url": "https://arxiv.org/abs/2612.05860",
-      "score": 21,
-      "status": "reviewed — out of scope: audioDIME adapts an attribution method and analyzes two models on the existing HumMusQA benchmark; it does not introduce a separate benchmark or standardized evaluation suite"
-    },
-    {
-      "id": "2612.06184",
-      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
-      "abstract": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together with a reproducible decoding benchmark. Approach. One native speaker produced fifteen care-giving words, imagined and articulated, fifteen times each per condition in each of eight sessions on separate days: 1797 imagined and 1796 articulated trials of 64-channel EEG with synchronised audio, released in XDF and BIDS. The benchmark predefines leave-one-session-out and sub-block partitions, balanced accuracy reported with the detectability bound implied by sample size, and reference results for ten representations and two convolutional networks, with nested pipeline selection and temporal, spectral and electrode controls. Main results. Event timing was stable to 1.1 ms, and the visual evoked response to the written cue was consistent across the eight days. Articulated speech decoding reached 30.5% balanced accuracy across sessions (chance 6.7%). Imagined speech decoding reached 7.6% under nested selection (p = 0.056), at the resolution limit of the corpus, and no representation or network performed above chance after correction for the configurations searched. Imagery nonetheless produced a theta-to-beta desynchronisation, strongest in mu over left central electrodes and without the low-gamma increase of articulation. Three apparently positive imagined-speech results did not survive the controls of the benchmark. Significance. DarijaEEG gives Darija imagined-speech research a common starting point: a multi-session corpus, predefined partitions, reference results, code that recomputes every number, and an evaluation protocol that separates real decoding gains from pipeline selection and artifact.",
-      "published": "2026-12-03T18:10:17Z",
-      "authors": [
-        "Sanae Belfrouh",
-        "Fatima Zahra Salmam",
-        "Rahhal Errattahi",
-        "Owais Mujtaba Khanday",
-        "Mohamed Baha Ben Ticha",
-        "Marc Ouellet",
-        "Jose A. Gonzalez-Lopez"
-      ],
-      "primary_category": "cs.HC",
-      "url": "https://arxiv.org/abs/2612.06184",
-      "score": 21,
-      "status": "reviewed — out of scope: DarijaEEG benchmarks EEG-based imagined/articulated-word decoding with signal representations and convolutional networks, not audio-input/output general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.03656",
-      "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
-      "abstract": "Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.",
-      "published": "2026-12-02T11:33:29Z",
-      "authors": [
-        "Zihao Chen",
-        "Frédéric Li",
-        "Falco Lentzsch",
-        "Miho Ohsaki",
-        "Marcin Grzegorzek",
-        "Kimiaki Shirahama"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.03656",
-      "score": 48,
-      "status": "reviewed — included: introduces an audiovisual procedural-step benchmark with zero-shot general Qwen omni models and speech-transcript cascades; timing, granularity and caption quality are evaluated separately."
-    },
-    {
-      "id": "2611.40424",
-      "title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
-      "abstract": "As embodied agents take on customer-facing roles in retail, food service, and reception, evaluating how reliably they interact in shared physical environments becomes a practical requirement for real-world applications. The evidence needed to interpret a request is distributed across people, speech, objects, and actions, and changes as the interaction unfolds. The agent's own actions shape how people respond, while local rules and social boundaries constrain how it can achieve a goal. Evaluating these systems therefore requires evidence about both how an interaction unfolds and what it accomplishes. We introduce PhysiOmniDuplex-Bench, a benchmark built around interaction challenges observed in current applications or anticipated in future service scenarios, organized into four task categories: omnimodal perception, proactive service, full-duplex interaction, and task-oriented interaction. The final evaluation dataset comprises 1,507 interaction sessions, drawn from robot sessions collected with full participant consent, de-identified robot deployment recordings, recordings derived from a public dataset, actor-enacted recordings based on actual user requests, and model-generated audiovisual material. We compare five real-time multimodal services using controlled audiovisual replay and task-specific protocols, scoring their observable responses. A responsive closed-loop protocol is also specified for settings in which people and task state change after the system acts. Scoring additionally assesses whether an agent can adapt the requested means and still achieve a permissible goal under contextual constraints. The evaluation reveals complementary strengths in perception, turn timing, and task follow-through, but across the evaluated capabilities, no tested configuration performed consistently well throughout complex service interactions.",
-      "published": "2026-11-30T04:38:42Z",
-      "authors": [
-        "Kang Feng",
-        "Yi Wang",
-        "Jian Wang",
-        "Lin Shen",
-        "Dong Liu",
-        "Weijie Wang",
-        "Mingcai Yuan",
-        "Chang Xu"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.40424",
-      "score": 48,
-      "status": "reviewed — added: PhysiOmniDuplex-Bench (physiomniduplex-bench); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
-    },
-    {
-      "id": "2611.41580",
-      "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
-      "abstract": "Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality coverage and often rely on aggregate scores that conflate retrieval and answer-generation errors. We introduce OmniMemBench, a long-term memory benchmark of multi-session dialogues that interleave images, audio, and video, with 103 characters and 6,655 QAs across eight task types and four context tiers. An anti-leakage pipeline filters out questions that a text-only model can answer from the dialogue alone. Two LLM-judged retrieval metrics, Clue Coverage and Entry Relevance, score the retrieved content rather than entry IDs, so RAG and memory systems can be diagnosed on the same scale. Injecting unrelated distractor sessions scales the context from 128K to 1M tokens while keeping the evidence and answers fixed. We evaluate 13 pipeline configurations and seven full-context models with GLM-5.2 as the judge, and validate its answer and retrieval scores against independent human annotations. The strongest full-context models score highest overall, while simple retrieval remains better at single-hop fact lookup. Converting media to captions works better than indexing raw media in all four methods that support both, yet case studies show that captions can drop perceptual details, raw-media retrieval can miss the required entry, and the QA model can misread correctly retrieved media. Retrieving more entries improves QA, whereas a larger model for memory construction brings no consistent gain. OmniMemBench provides a common testbed for studying how multimodal agents retain, retrieve, and use past information. The evaluation code (https://github.com/jshmshijh/OmniMemBench) and benchmark dataset (https://huggingface.co/datasets/jshmsjh/OmniMemBench) are publicly available.",
-      "published": "2026-11-30T16:38:12Z",
-      "authors": [
-        "Junhan Shi",
-        "Qiyi Wang",
-        "Zhenning Shi",
-        "Xiongwei Wu",
-        "Ming Ma",
-        "Baoqi Pei",
-        "Yong Jiang",
-        "Qing Li"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2611.41580",
-      "score": 45,
-      "status": "reviewed — added: OmniMemBench (omnimembench); a new evaluation resource with general-purpose audio/omni-language models; input conditions and scoring limits are documented in the catalog."
     }
   ],
   "warnings": []
