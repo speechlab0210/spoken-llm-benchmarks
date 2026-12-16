@@ -14280,6 +14280,43 @@
       ],
       "summary": "A controlled evaluation framework combines matched speech perturbations, ambiguity-aware emotion elicitation and representation geometry to distinguish encoded affective information from its use in model answers.",
       "note": "Introduction contribution 2 explicitly introduces this evaluation framework, reusing CREMA-D and an EmoS subset rather than claiming a new speech corpus. Tables 1 and 5 provide 22 behavioral accuracy cells for Qwen2-Audio-Instruct, Audio-Flamingo-3 and Gemini-2.5-Flash. Fractions are retained on their original 0–1 scale. SC-MCQ uses same-cluster candidates and CC-MCQ cross-cluster candidates; audio, text and audio+text settings remain separate. The analysis excludes singleton-label samples and neutral targets; pure subtle means the retained human label set contains only fine-grained emotions. Candidate sets and assigned targets differ across prompt settings, so aggregate comparisons are descriptive, not paired estimates of audio benefit. Gemini uses temperature zero. Representation-probe accuracy, reinjection gains, pooled perturbation scores and chance baselines are not mixed with model answer accuracy. The repository provides analysis notebooks; underlying audio/model artifacts require separate acquisition. Institutional geography is partial because the author page omits most locations."
+    },
+    {
+      "id": "crmvoicebench",
+      "name": "CRMVoiceBench",
+      "full_title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
+      "arxiv_id": "2612.23753",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23753",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "domain"
+      ],
+      "tasks": [
+        "stateful CRM tool use",
+        "sales and service workflows",
+        "cross-call continuity",
+        "policy compliance",
+        "spoken reporting",
+        "first-audio response wait"
+      ],
+      "size": "160 authored scenarios; 30 public CRM tools; 1,466 semantic requirements; 48 multi-call scenarios",
+      "io": "dynamic spoken caller → voice agent with persistent CRM tools → spoken response and committed business state",
+      "metrics": [
+        "Task Success@1 (%)",
+        "Case-macro business subgoal completion (%)",
+        "Policy violation rate (%, lower is better)",
+        "Communication correctness (%)",
+        "Cross-call consistency (%)",
+        "Critical spoken-item accuracy (%)",
+        "Client input-end to first-audio wait (seconds; mean, median, P95)"
+      ],
+      "summary": "An executable evaluation framework for voice agents that must translate spoken requests into correct, authorized CRM actions across sales, service and repeated calls. Whole-case judgments combine the dialogue, committed state and transaction history with deterministic checks.",
+      "note": "Tables 3–4 contribute 36 cells for four existing native audio-model records. Seven LiveKit or managed cascade configurations are deferred pending separate system identity and builder attribution; they are not mapped to bare language models. Task, policy and communication rates use 160 cases; business completion averages applicable fractions per case; continuity uses only 48 multi-call cases. Critical speech uses system-specific applicable items: GPT-Realtime-2.1 12/14 (9 cases), GPT-Audio-1.5 11/15 (10), GPT-Realtime-2.1-Mini 9/10 (5), Gemini-3.8-Live 8/15 (10). Policy violations and response wait are lower-is-better. Historical whole-case judge protocols differ: Realtime V12–V17, Gemini V17–V21, Audio and Mini V27; these are not uniformly rescored trajectories. The common judge model does not make the protocol uniform. Timing for Realtime and Gemini uses independent timing-only conversations, not the scored capability trajectories. Wait starts at client input completion and ends on receipt of the first complete nonzero PCM16 sample; it is not perceptual audibility, playback onset or server-only compute. It includes network and pre-speech tool waiting, excludes caller synthesis/scheduler admission, and averages complete observed reply turns, not cases. Partial/missing audio is retained separately, not assigned zero; delivery style, voices, concurrency and recovery strata differ. The purposive scenarios, model-assisted caller/judge and fallible speech reference limit generalization and controlled model ranking. No independent human gold evaluation is claimed. The paper names an official repository, but its availability could not be verified on 2026-12-17; no code/data release link is asserted. Printed institution confirmed; city and country are absent and excluded from geographic counts."
     }
   ]
 }

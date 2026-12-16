@@ -29219,6 +29219,32 @@
     }
    ],
    "verify_note": "PDF v1 page 1 visually read; author superscripts map first/last authors to the listed lead/last institution. Only printed countries/cities retained. Hong Kong SAR normalized to HK; UK to GB; Singapore is a city-state. Guizhou is a province, not a city. Unprinted geography remains null and partial entries do not inherit headquarters locations."
+  },
+  "crmvoicebench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 18,
+   "institutions": [
+    {
+     "inst": "salesforce",
+     "raw": "Salesforce AI Research",
+     "unit": "AI Research",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "arXiv:2612.23753v1 PDF p1 visually inspected: all 18 authors, from Jielin Qiu to Huan Wang, share Salesforce AI Research. No city or country printed; existing Salesforce headquarters is not inherited. Occurrence remains unplaced and excluded from geography counts."
   }
  },
  "models": {

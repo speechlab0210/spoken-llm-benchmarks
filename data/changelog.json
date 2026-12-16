@@ -1,6 +1,11 @@
 {
  "entries": [
   {
+   "date": "2026-12-17",
+   "change": "Reviewed five candidates: added CRMVoiceBench and excluded four method/specialist benchmarks. Imported 36 capability and response-wait cells for four existing native audio-model records; preserved percentage/second scales, differing historical judge versions, speech denominators and independent timing-run limitations. Seven cascade configurations remain deferred pending distinct system attribution. Totals: 524 benchmarks, 317 model/system records and 21,346 result cells.",
+   "source": "arXiv:2612.23753v1 Tables 3–5, Sections 3–6 and PDF author page; full-text exclusions: 2612.24081, 2612.23279, 2612.25128, 2612.23690."
+  },
+  {
    "date": "2026-12-16",
    "change": "Reviewed 11 candidates: added MovingListenerBench, ReplayBench, BAEmpEval and Encoded but Not Express; excluded seven model, method or specialist papers. Imported 490 source-table cells with audio, prompt, subset and scoring conditions preserved, plus three separately verified model records (Gemini 3.8 Flash, Gemma-4-12B-it and Qwen3-Omni-Flash). Unresolved model variants and fine-tuned adapters remain deferred. BAEmpEval public release is demo-only; venue verification stopped on rate limiting and all four remain unverified preprints. Totals: 523 benchmarks, 317 model/system records, 21,310 result cells.",
    "source": "arXiv:2612.19604v1 Tables 2–3; 2612.20888v1 Tables 1–3; 2612.21810v1 Table 5; 2612.21820v1 Tables 1 and 5; full texts, PDF author pages and official model documentation."

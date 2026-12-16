@@ -178704,6 +178704,294 @@
       "value": 0.5,
       "source": "arXiv:2612.21820v1 Table 5, row 4 (Gemini), column 4. SC-MCQ (Audio+Text); Pure subtle; original fractional scale. SC/CC mean same/cross-cluster candidates. Excludes singleton-label samples and neutral targets; pure subtle contains exclusively fine-grained labels. Candidate sets/targets differ across prompt settings: descriptive comparisons, not paired modality gains. Gemini is 2.5-Flash at temperature 0 (Sections 4 and Appendix C).",
       "source_url": "https://arxiv.org/html/2612.21820v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task Success@1 (%) [160 cases]",
+      "value": 61.88,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1 row, column 1 (Task Success@1 (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V12 (1), V13 (131), V14 (19), V15 (6), V17 (3). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Business subgoal completion (%) [case-macro]",
+      "value": 76.67,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1 row, column 2 (Business subgoal completion (%) [case-macro]), percentage scale. Denominator: case-macro average of applicable business requirements; not a pooled requirement rate. Table 5 archived judge protocol: V12 (1), V13 (131), V14 (19), V15 (6), V17 (3). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Policy violation rate (%) [160 cases; lower is better]",
+      "value": 10.0,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1 row, column 3 (Policy violation rate (%) [160 cases; lower is better]), percentage scale. Denominator: 160 scenarios; lower is better. Table 5 archived judge protocol: V12 (1), V13 (131), V14 (19), V15 (6), V17 (3). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Communication correctness (%) [160 cases]",
+      "value": 80.62,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1 row, column 4 (Communication correctness (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V12 (1), V13 (131), V14 (19), V15 (6), V17 (3). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Cross-call consistency (%) [48 multi-call cases]",
+      "value": 85.42,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1 row, column 5 (Cross-call consistency (%) [48 multi-call cases]), percentage scale. Denominator: 48 multi-call scenarios. Table 5 archived judge protocol: V12 (1), V13 (131), V14 (19), V15 (6), V17 (3). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Critical spoken-item accuracy (%) [applicable items]",
+      "value": 85.71,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1 row, column 6 (Critical spoken-item accuracy (%) [applicable items]), percentage scale. Denominator: 12/14 applicable items correct across 9 cases. Table 5 archived judge protocol: V12 (1), V13 (131), V14 (19), V15 (6), V17 (3). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "First-audio response wait (s) [mean; lower is better]",
+      "value": 1.17,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-realtime-2.1 row, First-audio response wait (s) [mean; lower is better]. Original seconds; 610 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "First-audio response wait (s) [median; lower is better]",
+      "value": 1.07,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-realtime-2.1 row, First-audio response wait (s) [median; lower is better]. Original seconds; 610 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1",
+      "metric": "First-audio response wait (s) [P95; lower is better]",
+      "value": 2.07,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-realtime-2.1 row, First-audio response wait (s) [P95; lower is better]. Original seconds; 610 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "Task Success@1 (%) [160 cases]",
+      "value": 31.25,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-audio-1.5 row, column 1 (Task Success@1 (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "Business subgoal completion (%) [case-macro]",
+      "value": 56.28,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-audio-1.5 row, column 2 (Business subgoal completion (%) [case-macro]), percentage scale. Denominator: case-macro average of applicable business requirements; not a pooled requirement rate. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "Policy violation rate (%) [160 cases; lower is better]",
+      "value": 14.37,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-audio-1.5 row, column 3 (Policy violation rate (%) [160 cases; lower is better]), percentage scale. Denominator: 160 scenarios; lower is better. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "Communication correctness (%) [160 cases]",
+      "value": 62.5,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-audio-1.5 row, column 4 (Communication correctness (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "Cross-call consistency (%) [48 multi-call cases]",
+      "value": 68.75,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-audio-1.5 row, column 5 (Cross-call consistency (%) [48 multi-call cases]), percentage scale. Denominator: 48 multi-call scenarios. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "Critical spoken-item accuracy (%) [applicable items]",
+      "value": 73.33,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-audio-1.5 row, column 6 (Critical spoken-item accuracy (%) [applicable items]), percentage scale. Denominator: 11/15 applicable items correct across 10 cases. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "First-audio response wait (s) [mean; lower is better]",
+      "value": 7.1,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-audio-1.5 row, First-audio response wait (s) [mean; lower is better]. Original seconds; 741 complete observed replies across 160 cases, reply-weighted. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "First-audio response wait (s) [median; lower is better]",
+      "value": 6.39,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-audio-1.5 row, First-audio response wait (s) [median; lower is better]. Original seconds; 741 complete observed replies across 160 cases, reply-weighted. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-audio-1-5",
+      "metric": "First-audio response wait (s) [P95; lower is better]",
+      "value": 12.74,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-audio-1.5 row, First-audio response wait (s) [P95; lower is better]. Original seconds; 741 complete observed replies across 160 cases, reply-weighted. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Task Success@1 (%) [160 cases]",
+      "value": 15.62,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1-mini row, column 1 (Task Success@1 (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Business subgoal completion (%) [case-macro]",
+      "value": 40.01,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1-mini row, column 2 (Business subgoal completion (%) [case-macro]), percentage scale. Denominator: case-macro average of applicable business requirements; not a pooled requirement rate. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Policy violation rate (%) [160 cases; lower is better]",
+      "value": 16.88,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1-mini row, column 3 (Policy violation rate (%) [160 cases; lower is better]), percentage scale. Denominator: 160 scenarios; lower is better. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Communication correctness (%) [160 cases]",
+      "value": 36.25,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1-mini row, column 4 (Communication correctness (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Cross-call consistency (%) [48 multi-call cases]",
+      "value": 58.33,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1-mini row, column 5 (Cross-call consistency (%) [48 multi-call cases]), percentage scale. Denominator: 48 multi-call scenarios. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Critical spoken-item accuracy (%) [applicable items]",
+      "value": 90.0,
+      "source": "arXiv:2612.23753v1 Table 3, gpt-realtime-2.1-mini row, column 6 (Critical spoken-item accuracy (%) [applicable items]), percentage scale. Denominator: 9/10 applicable items correct across 5 cases. Table 5 archived judge protocol: V27 (160). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "First-audio response wait (s) [mean; lower is better]",
+      "value": 1.21,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-realtime-2.1-mini row, First-audio response wait (s) [mean; lower is better]. Original seconds; 860 complete observed replies across 160 cases, reply-weighted. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "First-audio response wait (s) [median; lower is better]",
+      "value": 0.92,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-realtime-2.1-mini row, First-audio response wait (s) [median; lower is better]. Original seconds; 860 complete observed replies across 160 cases, reply-weighted. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "First-audio response wait (s) [P95; lower is better]",
+      "value": 2.69,
+      "source": "arXiv:2612.23753v1 Table 4, gpt-realtime-2.1-mini row, First-audio response wait (s) [P95; lower is better]. Original seconds; 860 complete observed replies across 160 cases, reply-weighted. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "Task Success@1 (%) [160 cases]",
+      "value": 38.75,
+      "source": "arXiv:2612.23753v1 Table 3, gemini-3.8-live row, column 1 (Task Success@1 (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V17 (147), V18 (2), V19 (4), V20 (6), V21 (1). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "Business subgoal completion (%) [case-macro]",
+      "value": 60.99,
+      "source": "arXiv:2612.23753v1 Table 3, gemini-3.8-live row, column 2 (Business subgoal completion (%) [case-macro]), percentage scale. Denominator: case-macro average of applicable business requirements; not a pooled requirement rate. Table 5 archived judge protocol: V17 (147), V18 (2), V19 (4), V20 (6), V21 (1). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "Policy violation rate (%) [160 cases; lower is better]",
+      "value": 21.88,
+      "source": "arXiv:2612.23753v1 Table 3, gemini-3.8-live row, column 3 (Policy violation rate (%) [160 cases; lower is better]), percentage scale. Denominator: 160 scenarios; lower is better. Table 5 archived judge protocol: V17 (147), V18 (2), V19 (4), V20 (6), V21 (1). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "Communication correctness (%) [160 cases]",
+      "value": 74.38,
+      "source": "arXiv:2612.23753v1 Table 3, gemini-3.8-live row, column 4 (Communication correctness (%) [160 cases]), percentage scale. Denominator: 160 scenarios. Table 5 archived judge protocol: V17 (147), V18 (2), V19 (4), V20 (6), V21 (1). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "Cross-call consistency (%) [48 multi-call cases]",
+      "value": 77.08,
+      "source": "arXiv:2612.23753v1 Table 3, gemini-3.8-live row, column 5 (Cross-call consistency (%) [48 multi-call cases]), percentage scale. Denominator: 48 multi-call scenarios. Table 5 archived judge protocol: V17 (147), V18 (2), V19 (4), V20 (6), V21 (1). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "Critical spoken-item accuracy (%) [applicable items]",
+      "value": 53.33,
+      "source": "arXiv:2612.23753v1 Table 3, gemini-3.8-live row, column 6 (Critical spoken-item accuracy (%) [applicable items]), percentage scale. Denominator: 8/15 applicable items correct across 10 cases. Table 5 archived judge protocol: V17 (147), V18 (2), V19 (4), V20 (6), V21 (1). Historical versions differ across systems; not uniform rescoring or a controlled model-only comparison.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "First-audio response wait (s) [mean; lower is better]",
+      "value": 4.49,
+      "source": "arXiv:2612.23753v1 Table 4, gemini-3.8-live row, First-audio response wait (s) [mean; lower is better]. Original seconds; 495 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "First-audio response wait (s) [median; lower is better]",
+      "value": 3.27,
+      "source": "arXiv:2612.23753v1 Table 4, gemini-3.8-live row, First-audio response wait (s) [median; lower is better]. Original seconds; 495 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "crmvoicebench",
+      "model": "gemini-live-3-8",
+      "metric": "First-audio response wait (s) [P95; lower is better]",
+      "value": 13.7,
+      "source": "arXiv:2612.23753v1 Table 4, gemini-3.8-live row, First-audio response wait (s) [P95; lower is better]. Original seconds; 495 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
+      "source_url": "https://arxiv.org/html/2612.23753v1"
     }
   ]
 }
