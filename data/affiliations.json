@@ -29245,6 +29245,90 @@
     }
    ],
    "verify_note": "arXiv:2612.23753v1 PDF p1 visually inspected: all 18 authors, from Jielin Qiu to Huan Wang, share Salesforce AI Research. No city or country printed; existing Salesforce headquarters is not inherited. Occurrence remains unplaced and excluded from geography counts."
+  },
+  "compass-hallucination": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 3,
+   "institutions": [
+    {
+     "inst": "sogang-university",
+     "raw": "Sogang University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. All three authors, from Juseong Lee to Hwaran Lee, share Sogang University. No separate city or country is printed; institution names are not treated as a geographic address. Existing headquarters are not inherited; excluded from geographic counts."
+  },
+  "duplexgui": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 5,
+   "institutions": [
+    {
+     "inst": "shanghai-jiao-tong-university",
+     "raw": "Shanghai Jiao Tong University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "lenovo-group-limited",
+     "raw": "Lenovo Group Limited",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "shanghai-university",
+     "raw": "Shanghai University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. Haowen Hu and last author Zhuosheng Zhang use affiliation 1 (SJTU); Liuxin Zhang and Hui Li use 2 (Lenovo); Pengzhou Cheng uses 3 (Shanghai University). No separate city or country is printed; institution names are not treated as a geographic address. Existing headquarters are not inherited; excluded from geographic counts."
   }
  },
  "models": {

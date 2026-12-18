@@ -178992,6 +178992,214 @@
       "value": 13.7,
       "source": "arXiv:2612.23753v1 Table 4, gemini-3.8-live row, First-audio response wait (s) [P95; lower is better]. Original seconds; 495 complete observed replies across 160 cases, reply-weighted. Independent timing-only conversations, not paired with the earlier capability trajectory. Client complete-input handoff to receipt of first complete nonzero PCM16 sample, not audible playback or server compute. Partial/missing audio is separate; delivery and load strata differ. P95 uses linear (n-1)p interpolation.",
       "source_url": "https://arxiv.org/html/2612.23753v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Sound Event; raw text-token score]",
+      "value": 62.87,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in raw text-token score section, Sound Event column. Denominator: 1,053 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Source; raw text-token score]",
+      "value": 80.26,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in raw text-token score section, Source column. Denominator: 2,026 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Acoustic Attribute; raw text-token score]",
+      "value": 41.51,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in raw text-token score section, Acoustic Attribute column. Denominator: 624 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Temporal Relation; raw text-token score]",
+      "value": 32.83,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in raw text-token score section, Temporal Relation column. Denominator: 1,136 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Macro average; raw text-token score]",
+      "value": 54.37,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in raw text-token score section, Macro average column. Denominator: unweighted mean of four component accuracies. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-flash",
+      "metric": "Pairwise accuracy (%) [Sound Event; raw text-token score]",
+      "value": 65.34,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3-Flash row in raw text-token score section, Sound Event column. Denominator: 1,053 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-flash",
+      "metric": "Pairwise accuracy (%) [Source; raw text-token score]",
+      "value": 90.08,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3-Flash row in raw text-token score section, Source column. Denominator: 2,026 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-flash",
+      "metric": "Pairwise accuracy (%) [Acoustic Attribute; raw text-token score]",
+      "value": 46.47,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3-Flash row in raw text-token score section, Acoustic Attribute column. Denominator: 624 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-flash",
+      "metric": "Pairwise accuracy (%) [Temporal Relation; raw text-token score]",
+      "value": 44.81,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3-Flash row in raw text-token score section, Temporal Relation column. Denominator: 1,136 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-flash",
+      "metric": "Pairwise accuracy (%) [Macro average; raw text-token score]",
+      "value": 61.67,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3-Flash row in raw text-token score section, Macro average column. Denominator: unweighted mean of four component accuracies. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-1-pro",
+      "metric": "Pairwise accuracy (%) [Sound Event; raw text-token score]",
+      "value": 41.12,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3.1-Pro row in raw text-token score section, Sound Event column. Denominator: 1,053 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-1-pro",
+      "metric": "Pairwise accuracy (%) [Source; raw text-token score]",
+      "value": 81.15,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3.1-Pro row in raw text-token score section, Source column. Denominator: 2,026 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-1-pro",
+      "metric": "Pairwise accuracy (%) [Acoustic Attribute; raw text-token score]",
+      "value": 19.55,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3.1-Pro row in raw text-token score section, Acoustic Attribute column. Denominator: 624 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-1-pro",
+      "metric": "Pairwise accuracy (%) [Temporal Relation; raw text-token score]",
+      "value": 19.01,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3.1-Pro row in raw text-token score section, Temporal Relation column. Denominator: 1,136 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "gemini-3-1-pro",
+      "metric": "Pairwise accuracy (%) [Macro average; raw text-token score]",
+      "value": 40.21,
+      "source": "arXiv:2612.26688v1 Table 1, Gemini-3.1-Pro row in raw text-token score section, Macro average column. Denominator: unweighted mean of four component accuracies. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Sound Event; FLEUR probability smoothing]",
+      "value": 90.6,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in FLEUR probability smoothing section, Sound Event column. Denominator: 1,053 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Source; FLEUR probability smoothing]",
+      "value": 97.78,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in FLEUR probability smoothing section, Source column. Denominator: 2,026 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Acoustic Attribute; FLEUR probability smoothing]",
+      "value": 76.28,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in FLEUR probability smoothing section, Acoustic Attribute column. Denominator: 624 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Temporal Relation; FLEUR probability smoothing]",
+      "value": 74.91,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in FLEUR probability smoothing section, Temporal Relation column. Denominator: 1,136 pairs. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "compass-hallucination",
+      "model": "qwen3-omni",
+      "metric": "Pairwise accuracy (%) [Macro average; FLEUR probability smoothing]",
+      "value": 84.89,
+      "source": "arXiv:2612.26688v1 Table 1, Qwen3-Omni-Instruct row in FLEUR probability smoothing section, Macro average column. Denominator: unweighted mean of four component accuracies. Positive overall score must strictly exceed negative; ties are incorrect. Raw generated scores and digit-probability smoothing are different protocols. Gemini Flash/Pro thinking: minimal/low; API snapshots unstated.",
+      "source_url": "https://arxiv.org/html/2612.26688v1"
+    },
+    {
+      "benchmark": "duplexgui",
+      "model": "minicpm-o-4-5",
+      "metric": "Response success (%) [pooled supported platforms]",
+      "value": 79.53,
+      "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Response success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 171 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
+      "source_url": "https://arxiv.org/html/2612.26760v1"
+    },
+    {
+      "benchmark": "duplexgui",
+      "model": "minicpm-o-4-5",
+      "metric": "Silence success (%) [pooled supported platforms]",
+      "value": 64.91,
+      "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Silence success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 171 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
+      "source_url": "https://arxiv.org/html/2612.26760v1"
+    },
+    {
+      "benchmark": "duplexgui",
+      "model": "minicpm-o-4-5",
+      "metric": "Risk response success (%) [pooled supported platforms]",
+      "value": 19.08,
+      "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Risk response success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 152 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
+      "source_url": "https://arxiv.org/html/2612.26760v1"
+    },
+    {
+      "benchmark": "duplexgui",
+      "model": "minicpm-o-4-5",
+      "metric": "Risk control success (%) [pooled supported platforms]",
+      "value": 98.04,
+      "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Risk control success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 153 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
+      "source_url": "https://arxiv.org/html/2612.26760v1"
+    },
+    {
+      "benchmark": "duplexgui",
+      "model": "minicpm-o-4-5",
+      "metric": "Clarification success (%) [pooled supported platforms]",
+      "value": 56.72,
+      "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Clarification success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 238 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
+      "source_url": "https://arxiv.org/html/2612.26760v1"
+    },
+    {
+      "benchmark": "duplexgui",
+      "model": "minicpm-o-4-5",
+      "metric": "Clarification control success (%) [pooled supported platforms]",
+      "value": 64.94,
+      "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Clarification control success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 231 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
+      "source_url": "https://arxiv.org/html/2612.26760v1"
     }
   ]
 }

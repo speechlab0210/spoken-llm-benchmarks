@@ -14317,6 +14317,69 @@
       ],
       "summary": "An executable evaluation framework for voice agents that must translate spoken requests into correct, authorized CRM actions across sales, service and repeated calls. Whole-case judgments combine the dialogue, committed state and transaction history with deterministic checks.",
       "note": "Tables 3–4 contribute 36 cells for four existing native audio-model records. Seven LiveKit or managed cascade configurations are deferred pending separate system identity and builder attribution; they are not mapped to bare language models. Task, policy and communication rates use 160 cases; business completion averages applicable fractions per case; continuity uses only 48 multi-call cases. Critical speech uses system-specific applicable items: GPT-Realtime-2.1 12/14 (9 cases), GPT-Audio-1.5 11/15 (10), GPT-Realtime-2.1-Mini 9/10 (5), Gemini-3.8-Live 8/15 (10). Policy violations and response wait are lower-is-better. Historical whole-case judge protocols differ: Realtime V12–V17, Gemini V17–V21, Audio and Mini V27; these are not uniformly rescored trajectories. The common judge model does not make the protocol uniform. Timing for Realtime and Gemini uses independent timing-only conversations, not the scored capability trajectories. Wait starts at client input completion and ends on receipt of the first complete nonzero PCM16 sample; it is not perceptual audibility, playback onset or server-only compute. It includes network and pre-speech tool waiting, excludes caller synthesis/scheduler admission, and averages complete observed reply turns, not cases. Partial/missing audio is retained separately, not assigned zero; delivery style, voices, concurrency and recovery strata differ. The purposive scenarios, model-assisted caller/judge and fallible speech reference limit generalization and controlled model ranking. No independent human gold evaluation is claimed. The paper names an official repository, but its availability could not be verified on 2026-12-17; no code/data release link is asserted. Printed institution confirmed; city and country are absent and excluded from geographic counts."
+    },
+    {
+      "id": "compass-hallucination",
+      "name": "Compass-Hallucination",
+      "full_title": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
+      "arxiv_id": "2612.26688",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.26688",
+      "code": null,
+      "data": null,
+      "categories": [
+        "audio-grounding",
+        "hallucination",
+        "auditory-perception"
+      ],
+      "tasks": [
+        "caption-pair discrimination",
+        "sound-event errors",
+        "source substitutions",
+        "acoustic-attribute errors",
+        "temporal-relation errors"
+      ],
+      "size": "4,839 caption pairs over 2,027 source clips; 1,053 event, 2,026 source, 624 attribute and 1,136 temporal pairs",
+      "io": "audio clip + candidate caption → overall alignment score; compare a human caption with a targeted negative",
+      "metrics": [
+        "Pairwise accuracy (%) by semantic component and scoring protocol",
+        "Unweighted component macro-average (%)"
+      ],
+      "summary": "A component-wise evaluation set extends BRACE-Hallucination with targeted sound-event, acoustic-attribute and temporal errors. General audio-language models judge whether the human caption aligns with the recording better than its perturbed alternative.",
+      "note": "Table 1 contributes 20 cells for Qwen3-Omni-Instruct, Gemini-3-Flash and Gemini-3.1-Pro. Raw text-token scores and Qwen probability-based FLEUR smoothing are separate protocols; Gemini uses raw scores because digit probabilities were unavailable. Gemini thinking is minimal for Flash and low for Pro; API snapshots are unstated. All pairs use each judge’s overall alignment score, not its individual component outputs. A positive caption must score strictly above its negative; ties fail. Macro accuracy equally weights the four components, not all 4,839 pairs. The new negatives are generated and filtered by GPT-5-mini using other human captions without listening to audio; the reference caption is the longest human description. Source pairs reuse BRACE-Hallucination, so this is an extension, not an entirely independent corpus. Synthetic construction can retain errors. The specialized Audio-Compass/AnyAudio judges, CLAP mixtures, scoring heads and reference-based metrics are not entered as general spoken models; Compass-105k is training supervision, not this evaluation set. The paper plans public artifacts after the ICLR 2027 review process; code/data release and acceptance are unverified. Printed Sogang affiliation is confirmed, but no city or country is supplied."
+    },
+    {
+      "id": "duplexgui",
+      "name": "DuplexGUI",
+      "full_title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+      "arxiv_id": "2612.26760",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26760",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "dialogue"
+      ],
+      "tasks": [
+        "response versus silence",
+        "request revision and cancellation",
+        "risk intervention",
+        "necessary clarification",
+        "ordered task switching and resumption"
+      ],
+      "size": "2,831 fixed interaction inputs across web/mobile/desktop, plus 473 base tasks and model-specific coordination episodes",
+      "io": "spoken user events and GUI observations → concurrent interaction decisions; supported systems also execute GUI actions",
+      "metrics": [
+        "Response and silence success (%)",
+        "Risk/clarification intervention and control success (%)",
+        "Separate execution, adaptation and ordered coordination measures"
+      ],
+      "summary": "An evaluation framework tests whether concurrent user communication changes ongoing GUI behavior appropriately, distinguishing response decisions from implemented task updates, necessary interventions from redundant questions, and task switching from successful resumption.",
+      "note": "Six Table 1 percentage cells are imported for the existing MiniCPM-o 4.5 record: response, silence, risk response, risk control, clarification and clarification control. They are sample-weighted across supported web/mobile/desktop cohorts with assessed counts of 171, 171, 152, 153, 238 and 231 respectively (Table 8), not all 2,831 constructed inputs. Native models have no GUI executor in this evaluation; missing execution, cancellation and coordination scores are unscored, not zero. Qwen3-TTS supplies speech and independent ASR is used where transcripts are required. Risk and clarification assess the next decision without executing proposed actions, with a GPT-6.1-sol judge. A 1,600-response human comparison uses one author and includes adjudicated labels; it is not an independent multi-rater validation. Infrastructure failures and invalid conditions are separated from valid model failures; malformed outputs after successful inference are not silently dropped. Coordination cohorts depend on each system’s own successful base tasks and are not a common denominator. The seven other framework/collaborative or ASR/TTS-supported configurations need distinct system identity and builder/interface verification before numeric import; they are not merged into bare model records. No official code/data release or publication venue was independently verified. Author institutions are printed, but no city or country is supplied, so geography is excluded."
     }
   ]
 }
