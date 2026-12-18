@@ -1,9 +1,73 @@
 {
-  "fetched_at": "2026-12-16T22:36:11Z",
+  "fetched_at": "2026-12-18T00:20:21Z",
   "window_days": 10,
-  "scanned": 155,
-  "flagged_today": 5,
+  "scanned": 138,
+  "flagged_today": 4,
   "candidates": [
+    {
+      "id": "2612.26688",
+      "title": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
+      "abstract": "Existing audio-text evaluation metrics tend to emphasize what sounds occur, while insufficiently assessing how they sound and how they relate over time. We introduce Audio-Compass, a 30B reference-free audio judge that produces overall and component-wise scores for sound events, sources, acoustic attributes, and temporal relations, along with structured rationales of matched, missing, and incorrect information. To train Audio-Compass, we construct Compass-105k with 105k fine-grained caption evaluations over 17.5k audio clips. Our perception-reasoning cascade consolidates descriptions from selected audio-language models into high-quality synthetic references, against which GPT-5-mini evaluates candidate captions to generate scores and explanations as training targets. Fine-tuned on this supervision, Audio-Compass evaluates audio-text alignment directly without references at inference time. We evaluate Audio-Compass across BRACE, RELATE, PAM, and our newly introduced Compass-Hallucination benchmark for component-wise error detection. Audio-Compass achieves the highest pairwise accuracies for acoustic attributes (81.25%), temporal relations (79.93%), and macro-average accuracy (87.27%) on Compass-Hallucination among the reference-free evaluation methods. Experiments with continuous scoring heads demonstrate that our supervision supports competitive component-wise evaluation without autoregressive decoding, providing a promising foundation for fine-grained reward modeling. By making previously overlooked semantic errors both identifiable and consequential, Audio-Compass enables more comprehensive and interpretable audio-text evaluation.",
+      "published": "2026-12-15T09:21:36Z",
+      "authors": [
+        "Juseong Lee",
+        "Woongvi Park",
+        "Hwaran Lee"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.26688",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.26760",
+      "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+      "abstract": "Despite advances in visual grounding and multi-step task execution, GUI agents are commonly evaluated under pre-specified task requirements that remain fixed throughout execution. In practice, user intent and interface states continue to evolve during execution, requiring bidirectional interaction in which new user feedback guides subsequent actions and GUI observations inform clarification or intervention. We introduce DuplexGUI, a benchmark for full-duplex GUI interaction, where bidirectional communication proceeds concurrently with task execution. DuplexGUI evaluates responsiveness, proactivity, and task coordination across web, mobile, and desktop environments through five tasks. It comprises 2,831 fixed interaction instances, supplemented by model-specific coordination episodes. The benchmark separates interaction decisions from execution outcomes, assesses the need for intervention in paired contexts, and checks whether agents preserve task requirements and progress when adapting or switching tasks. We evaluate eight systems spanning framework-based, collaborative, and native-duplex configurations. Results reveal a substantial gap between understanding user input and acting on it. Among updates correctly understood by collaborative frontends, only 18.18-34.48% are successfully executed. Paired evaluations expose both missed interventions and redundant questions, while coordination episodes reveal failures to follow priorities and complete resumed work. These findings highlight the need to evaluate how communication shapes ongoing execution and identify state-grounded intervention, effective task redirection, and context retention as key challenges for full-duplex GUI agents.",
+      "published": "2026-12-16T15:16:06Z",
+      "authors": [
+        "Haowen Hu",
+        "Liuxin Zhang",
+        "Hui Li",
+        "Pengzhou Cheng",
+        "Zhuosheng Zhang"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.26760",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.26571",
+      "title": "RSC-Toolkit: Toward Unified and Reproducible Evaluation of Respiratory Sound Classification",
+      "abstract": "Respiratory sound classification (RSC) has continued to evolve through advances in methods and models. However, inconsistencies across experimental protocols make it difficult to accurately assess research progress and limit the reproducibility of reported results. To address this issue, we introduce RSC-Toolkit, which aims to standardize model training, evaluation, and cross-dataset comparison under a unified experimental framework. Using the toolkit, we benchmark 35 model configurations on ICBHI and SPRSound, including zero-shot transfer from ICBHI to SPRSound. For directly comparable published results, the median absolute reproduction gap is 0.85 percentage points. Relative method rankings change under cross-dataset evaluation, suggesting that stronger ICBHI performance does not consistently imply better transfer. We release the source code, experimental configurations, and usage examples to support reproducible evaluation on public benchmarks and researchers' own datasets.",
+      "published": "2026-12-16T13:36:46Z",
+      "authors": [
+        "Doyoung Kwon",
+        "Miika Toikkanen",
+        "Jaesin Ahn",
+        "Taewon Park",
+        "Kyunghoon Kim",
+        "June-Woo Kim"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.26571",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.26525",
+      "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
+      "abstract": "This paper presents a controlled dialect-aware wordlevel benchmark for evaluating automatic speech recognition (ASR) systems on Sri Lankan Tamil speech. The benchmark comprises 2,800 isolated-word recordings from 140 native speakers representing four target dialect groups: Colombo, Jaffna, Upcountry, and Muslim Tamil. Each speaker recorded 20 words selected from a linguistically informed vocabulary covering diverse lexical and phonological patterns. Five multilingual ASR models, including Whisper, XLSR-53, and MMS-based systems, were fully fine-tuned and evaluated using Character Error Rate (CER). Under the controlled fine-tuning protocol, Whisper- Medium achieved the lowest overall CER, while dialect-wise evaluation showed larger descriptive variation than gender-wise evaluation. Although modest in scale and limited to isolated-word speech, the resource is intended as a controlled pronunciation-sensitive benchmark rather than a substitute for sentence-level or conversational ASR corpora. It provides an initial resource for studying dialect-sensitive multilingual ASR behaviour in Sri Lankan Tamil.",
+      "published": "2026-12-16T13:03:05Z",
+      "authors": [
+        "Bhaveenthan Kajanikanth",
+        "Uthayasanker Thayasivam"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.26525",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.23753",
       "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
@@ -1030,78 +1094,6 @@
       "url": "https://arxiv.org/abs/2612.05869",
       "score": 30,
       "status": "reviewed — out of scope: revises TurnBench scoring using voice-activity rules, VAP and logistic-regression turn detectors; no general-purpose spoken LLM is evaluated"
-    },
-    {
-      "id": "2612.04530",
-      "title": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
-      "abstract": "Text-to-audio generation has advanced faster than the methods used to evaluate it. Models are known to miss parts of a prompt, but prevailing measures judge a generated clip against its prompt as a whole and cannot show which parts are missed or where research should focus. We introduce the Generative Audio Structured Alignment (GASA) benchmark. GASA treats prompt fidelity as structured alignment, organizing the properties of a scene description into 25 fields and judging each field with a large audio-language model. Because such judges may answer from text-only priors without listening, we validate judge probes on real caption-audio pairs against a Gaussian-noise control, keeping for each field the probe whose accuracy depends most on the audio. Human raters answering the same probes on generated clips confirm that the judge detects 23 of the 25 fields in generated audio and set the ceiling each field score can attain. Using this validated judge, we evaluate 11 models on 2,500 generation prompts (100 per field). Scores vary far more across fields than across models, and every model leaves several fields near the control. Source identity is strongest, static acoustic properties weakest, and pitch and timbre are rendered more faithfully as changes than as static levels. GASA pinpoints where each model fails, giving researchers specific targets and a measure of progress toward models that realize every part of a prompt.",
-      "published": "2026-12-02T19:06:58Z",
-      "authors": [
-        "Yuan Zhang",
-        "Sripathi Sridhar",
-        "Amy K. Hoover",
-        "Swen E. Gaudl",
-        "Mark J. Nelson",
-        "Mark Cartwright"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.04530",
-      "score": 27,
-      "status": "reviewed — out of scope: GASA evaluates specialized text-to-audio sound generators; audio-language models serve as judges rather than the target general-purpose spoken systems"
-    },
-    {
-      "id": "2612.02824",
-      "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
-      "abstract": "Computational text analysis requires linguistic measurement instruments whose validity, interpretability, and cross-linguistic comparability can be systematically assessed. Coh-Metrix provides a theoretically grounded set of indices spanning multiple levels of textual organization, but its applicability across languages remains limited. We present an open-source, extensible reimplementation of Coh-Metrix and its adaptation to German. We document differences in linguistic resources and operational definitions, assess fidelity to the original implementation, evaluate predictive validity on multiple benchmarks, and investigate cross-linguistic comparability using parallel texts. While individual indices vary in their fidelity and cross-linguistic correspondence, the feature sets capture established differences in text difficulty and achieve predictive performance comparable to existing linguistic feature sets. Beyond readability assessment, we investigate linguistic differences between human-written, AI-generated, and hybrid human-AI texts across genres, generators, and languages. We find multidimensional, predominantly genre-dependent differences, rather than a uniform linguistic profile of AI-generated text. Finally, we apply the indices to parliamentary speeches in the German Bundestag from 2017 to 2026. The proportion of speeches classified as AI-like by one of our detectors increases from at most 3.3% through 2024 to 12% in 2025 and 2026, with corresponding changes observed within individual MPs. The reported decline in linguistic complexity manifests primarily in shorter sentences rather than reduced lexical complexity. These findings show the analytical advantages of multidimensional linguistic measurement over aggregate readability and detection scores, while highlighting the limitations of transferring such measurements across languages, genres, and modes of text production.",
-      "published": "2026-12-01T21:59:17Z",
-      "authors": [
-        "Daniel Baumartz",
-        "Maxim Konca",
-        "Alexander Mehler",
-        "Mevlüt Bagci",
-        "Felix Voll",
-        "Quentin Weinbrenner"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.02824",
-      "score": 21,
-      "status": "reviewed — out of scope: Coh-Metrix is a linguistic text-analysis resource evaluated on written text; parliamentary speeches are analyzed as text, without spoken-LLM audio input/output"
-    },
-    {
-      "id": "2612.03408",
-      "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
-      "abstract": "Spatial audio editing for immersive media requires jointly controlling semantic content and sound-field geometry while preserving the surrounding acoustic scene. This task introduces three critical requirements: multi-channel representations that retain spatial cues essential for source localization, editing models that modify instructed targets without altering non-target components, and evaluation protocols that go beyond overall audio quality and instruction adherence to measure target grounding, spatial accuracy, and surrounding soundscape preservation. To address these challenges, we introduce NativeFOA, a unified framework operating directly in the first-order Ambisonics (FOA) domain. For representation, NativeFOA-VAE introduces a novel spatial reconstruction objective that improves acoustic fidelity and spatial consistency. Building on this latent representation, NativeFOA-Editor leverages conditional flow matching to perform source trajectory modification, source removal, and source replacement while keeping the non-target sound field intact. To evaluate spatial editing systematically, we establish NativeFOA-Bench to jointly assess target spatial accuracy, audio fidelity, and non-target preservation. Experiments demonstrate that NativeFOA achieves state-of-the-art performance across all tasks, with accurate target control and faithful non-target preservation. Demo and code are provided at: https://nativefoa.github.io/.",
-      "published": "2026-12-02T08:39:13Z",
-      "authors": [
-        "Zining Liang",
-        "Junjie Shi",
-        "Runbang Wang",
-        "Shlomo Dubnov",
-        "Xuzhou Ye",
-        "Qiuqiang Kong"
-      ],
-      "primary_category": "eess.AS",
-      "url": "https://arxiv.org/abs/2612.03408",
-      "score": 21,
-      "status": "reviewed — out of scope: NativeFOA-Bench evaluates specialized spatial-audio editing, separation and reconstruction systems, not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.05554",
-      "title": "TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection",
-      "abstract": "End-of-turn (EOT) detection enables real-time voicebots to respond promptly without interrupting within-turn pauses. However, existing resources may not jointly provide scale, task-oriented structure or temporal control required for EOT research. We introduce TurnMaster, a large-scale synthetic spoken-dialogue corpus derived from Taskmaster dialogues. It provides synthesized user speech, reference transcripts, dialogue-level speaker consistency, speaker-disjoint splits, and controllable variants incorporating disfluencies and extended pauses. The corpus is curated through dual-ASR validation and duration-based filtering. We also propose a response-time-conditioned streaming Conformer-Transducer, allowing EOT behavior to be adjusted at inference time. Experiments show that budget-conditioned training improves the latency/cutoff trade-off over fixed-budget models, both on TurnMaster and out-of-domain EOT-Bench evaluation.",
-      "published": "2026-12-03T12:08:30Z",
-      "authors": [
-        "Camille Lavigne",
-        "Youness Dkhissi",
-        "Valentin Vielzeuf",
-        "Antoine Caubri{è}re",
-        "Olivier Zhang",
-        "Jean-Emile Dartois"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.05554",
-      "score": 21,
-      "status": "reviewed — out of scope: TurnMaster evaluates dedicated end-of-turn detectors and streaming Conformer-Transducers, not general-purpose spoken LLMs"
     }
   ],
   "warnings": []
