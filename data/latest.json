@@ -1,9 +1,185 @@
 {
-  "fetched_at": "2026-12-18T00:20:21Z",
+  "fetched_at": "2026-12-19T06:35:20Z",
   "window_days": 10,
-  "scanned": 138,
-  "flagged_today": 4,
+  "scanned": 128,
+  "flagged_today": 10,
   "candidates": [
+    {
+      "id": "2612.28948",
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "published": "2026-12-17T15:38:24Z",
+      "authors": [
+        "Shihao Xu",
+        "Mingcong Zuo",
+        "Xinying Zhang",
+        "Zhenlin Zhang",
+        "Jiani Cheng",
+        "Wenbo Wang",
+        "Weiling Chen",
+        "Yuqi Zhang"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.28948",
+      "score": 57,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28911",
+      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+      "published": "2026-12-17T15:24:26Z",
+      "authors": [
+        " Project Alicization Team",
+        "Xiangxiang Ji",
+        "Chang Zeng",
+        "Xuan Shi",
+        "Junqing Ma",
+        "Chuanbo Hua",
+        "Xuehao Yang",
+        "Jun Liu"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.28911",
+      "score": 39,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28201",
+      "title": "MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks",
+      "abstract": "Standard benchmarks broadly evaluate large audio-language models (LALMs). However, regional audio understanding falls outside their scope. This paper proposes MMAX-ja, a Japanese audio understanding benchmark suite that extends MMAU, MMAU-Pro, and MMAR with regional sounds. MMAX-ja localizes the three benchmarks into Japanese (7305 items) to test universal audio understanding, and extends them with 775 items using Japanese-sourced audio to test how that understanding applies to regional sounds. A human-in-the-loop process with LLM-human quality gates translates and generates the items. Its cross-lingual verification also audits the original benchmarks, uncovering 394 questionable items that distort sub-category scores and 231 local-knowledge items that add difficulty beyond listening. Evaluations of five LALMs confirm that scores stay consistent across translation, and that the extended items assess audio understanding of regional sounds. We release our benchmark to foster reliable LALM evaluation in the Japanese context.",
+      "published": "2026-12-17T08:53:29Z",
+      "authors": [
+        "Daisuke Niizumi",
+        "Yukiya Hono",
+        "Haesung Jeon",
+        "Ryo Sato",
+        "Hayato Futami",
+        "Quentin Jodelet",
+        "Yu Nakagome",
+        "Yuki Ito"
+      ],
+      "primary_category": "eess.AS",
+      "url": "https://arxiv.org/abs/2612.28201",
+      "score": 33,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28509",
+      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
+      "abstract": "Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on language-model priors while gradually detaching from the actual audio content, thus producing untrustworthy evaluation results. To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides. During generation, CAG employs a dual-stream suppression decoding strategy that adaptively attenuates the dominance of text priors when acoustic influence weakens. During evaluation, we devise a confidence metric to quantify the reliability of judge models by examining whether their outputs change correspondingly with semantic perturbations in audio signals. These metric scores are then converted into weights on the leaderboard, down-weighting judges that lack authentic audio perception. Experiments demonstrate that reliable long-audio evaluation requires both the generation and evaluation sides to be grounded in acoustic signals. The CAG loop effectively mitigates language prior reliance during generation, identifies judge models with insufficient acoustic grounding, and improves ranking stability under unreliable evaluation conditions. Furthermore, it provides a general framework for constructing long-form audio benchmarks that reflect genuine audio capabilities.",
+      "published": "2026-12-17T12:13:38Z",
+      "authors": [
+        "Zekai Sun",
+        "Huanjie Wang",
+        "Yuhua Wen",
+        "Keqi Chen",
+        "Huijun Lian",
+        "Yingming Gao",
+        "Ya Li"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.28509",
+      "score": 30,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28106",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+      "published": "2026-12-17T07:40:36Z",
+      "authors": [
+        "Harsh Pare",
+        "Naman Jain",
+        "Jayakrishna Sahit Patnala",
+        "Sachin Kumar Singh",
+        "Siddharth Batra"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.28106",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28599",
+      "title": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
+      "abstract": "Before a system edits a video's soundtrack, it has to know which sounds are actually in the audio and which are only suggested by the picture. We test this with source-level counterfactuals. Starting from human-audited source stems for 300 multi-source videos, we sum the stems into a full soundtrack and then leave one stem out, keeping the video and the other stems unchanged. This gives 636 paired probes. Across five model interfaces, the removed source is still reported as audible in 47.6-82.7% of cases. The clearest case is the native audio-visual model Qwen3-Omni. It calls a removed sound audible 32.5% of the time with audio alone and 80.2% of the time when the video is added to the same audio, even though it picks the source-containing version in 93.4% of paired comparisons. The same pattern appears in a task closer to editing, where the model marks each candidate sound as audible or absent: adding video lowers success from 43% to 29% on 50 new videos and from 47.5% to 30.0% on an independent 100-video replication (paired difference -17.5 points, 95% CI [-26.0, -9.0]). In an exploratory control on those 100 videos, swapping in an unrelated video raises correct absence judgments for removed targets from 57% to 83%, but the model then recognizes fewer of the sounds that are still present. Our results concern the input side of audio-aware editing; we did not test their effect on generated audio.",
+      "published": "2026-12-17T13:03:14Z",
+      "authors": [
+        "HaeJun Yoo",
+        "Myoung-Wan Koo",
+        "Du-Seong Chang"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.28599",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.29415",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
+      "published": "2026-12-17T18:56:48Z",
+      "authors": [
+        "Jungwon Choi",
+        "Saehoon Kim",
+        "Byungseok Roh",
+        "Juho Lee"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.29415",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28142",
+      "title": "Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models",
+      "abstract": "Large Audio-Language Models (LALMs) suffer from high latency due to the autoregressive decoding of long audio sequences. We propose Audio-NSP (Next Sequence Prediction), a framework that activates semi-autoregressive parallel generation in pre-trained LALMs solely through data-centric Supervised Fine-Tuning. By restructuring training sequences with blockwise attention, Audio-NSP enables simultaneous multi-token prediction without architectural modifications. Crucially, applying this to audio reveals a decoding dilemma caused by the entropy gap between deterministic text and highly variable audio tokens. To resolve this, we introduce a modality-aware dynamic truncation strategy. It applies strict thresholds for text and lenient thresholds for audio, preventing degeneration into single-step decoding while preserving fidelity. Experiments show Audio-NSP achieves speedups of up to 3.42x while significantly outperforming Multi-Token Prediction baselines in quality preservation.",
+      "published": "2026-12-17T08:08:38Z",
+      "authors": [
+        "Liang Cao",
+        "Xize Cheng",
+        "Dongjie Fu",
+        "Weihao Wu",
+        "Fuming You",
+        "Zhiyong Wu",
+        "Haifeng Hu"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.28142",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.28729",
+      "title": "Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks",
+      "abstract": "Spoken conversation is not a sequence of turns. People start before the other has finished, stop when they are interrupted, say \"mm-hmm\" without taking the floor, and wait through a pause when a sentence is unfinished. We present Duplex-Qwen3-4B, a full-duplex language model built from Qwen3-4B-Instruct-2507 that runs on an 80 ms clock. In every frame it reads one token from the other side, whose words arrive as they are heard, and writes one of its own, either a word piece or silence. A factored output head separates when to speak from what to say. The model is trained on 4,237 synthetic conversations (65.8 h) written from a registry of 397 turn-taking cases, spoken with TTS and force-aligned so that every word has a time, plus 1,000 synthetic collisions; no action in the data depends on words the speaker could not yet have heard. Every conversation is trained from both sides, so one checkpoint plays the assistant or the user, and two copies can talk to each other in self-play. Told to speak first, the model starts within 1 s in 99-100% of held-out openings; told to wait, it never does. In self-play it settles simultaneous starts with spoken backoffs and follows spoken timing rules. Because its input and output are token streams on a speech-rate clock, it is designed as the backbone of an open-source full-duplex speech-to-speech model. We release the weights and both datasets.",
+      "published": "2026-12-17T14:07:28Z",
+      "authors": [
+        "Aradhye Agarwal"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.28729",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.29100",
+      "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
+      "abstract": "Police forces within England and Wales are building and procuring language-based artificial intelligence (AI) systems at pace, aiming for productivity gains. Inaccurate outputs from these AI systems can have negative real-world effects, damaging the model of policing-by-consent. Current automatic speech recognition (ASR) and large language model (LLM) evaluations do not map well to the complex policing domain, with cascading effects across the justice system. Police want to build evaluation frameworks that can provide insights into whether language-based AI systems are ``fit for purpose\". We convened a multi-stakeholder 1.5 day workshop in November 2025 with police, government, civil society, and industry representatives to explore the evaluation requirements for two ASR and two LLM policing use cases. Through reflexive thematic analysis, we analysed the data from the workshop. Our findings show that while most of the technical concerns are not unique to policing, the potential implications present a more complex challenge. Standard metrics are not sufficient and police may not have the resources to design and run evaluations for these systems on their own. These evaluations are not trivial and we outline a number of requirements, ranging from the data needed, to what to measure, and who should conduct them. We recommend that if robust evaluations of ASR and LLM systems within policing cannot be conducted, then forces should exercise severe caution before deployment.",
+      "published": "2026-12-17T16:39:46Z",
+      "authors": [
+        "Mackenzie Jorgensen",
+        "Nneoma Ogbonna",
+        "Miri Zilka",
+        "Muffy Calder",
+        "Marion Oswald"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.29100",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.26688",
       "title": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
@@ -914,186 +1090,6 @@
       "url": "https://arxiv.org/abs/2612.12661",
       "score": 21,
       "status": "reviewed — out of scope: cbias standardizes contextual-biasing evaluation for Whisper and Parakeet speech recognizers, not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.13543",
-      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
-      "abstract": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required by conventional LoRA. The code is available at: https://github.com/ziqiwang0908/Not-All-Audio-Counts.",
-      "published": "2026-12-08T17:20:20Z",
-      "authors": [
-        "Ziqi Wang",
-        "Boyan Han",
-        "Yiwei Wang",
-        "Junsong Yuan",
-        "Yujun Cai"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.13543",
-      "score": 21,
-      "status": "reviewed — out of scope: studies audio-information bottlenecks and proposes BTA adaptation using existing MMAR, MMAU-Pro and AIR-Bench tasks; it does not introduce a separate benchmark"
-    },
-    {
-      "id": "2612.09085",
-      "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
-      "abstract": "Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k multimodal life records, including photos, audio transcripts, locations, and assistant chats, from more than 150 users over up to three months. On top of it, we build LifeTrail, a benchmark of over 1,300 multiple-choice questions spanning 16 tasks in four capabilities: personalization, memory, proactive assistance, and multimodal grounding. An agentic pipeline expands human-written seed questions into grounded questions, and every benchmark question passes cross-model validation and human review. We evaluate memory systems and retrieval methods with three answer models. Memory systems that consolidate the history perform best, yet every setting remains at least 15 points below gold evidence, which makes retrieving the relevant records the main bottleneck of personal agent systems. Agentic RAG improves factual recall over reranked multimodal RAG but lowers accuracy on personalization and updated facts. Proactive inference remains difficult even with gold evidence, and higher reasoning effort brings the largest gains on these questions. We further benchmark 22 frontier models on the challenging LifeTrail-Hard under varying reasoning effort and tool budgets. The strongest model reaches 74% accuracy, and higher reasoning effort helps more than a larger tool budget.",
-      "published": "2026-12-05T18:00:04Z",
-      "authors": [
-        "Zixuan Wang",
-        "Dayu Yue",
-        "Yilin Gui",
-        "Yufeng Zhou",
-        "Bocong Liu",
-        "Miao Liu"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.09085",
-      "score": 18,
-      "status": "reviewed — out of scope: LifeTrail evaluates memory and personalization over photos and textual life records, including audio transcripts; no direct spoken-LLM audio input or output is evaluated"
-    },
-    {
-      "id": "2612.10494",
-      "title": "Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition",
-      "abstract": "Speech emotion recognition (SER) systems lose much of their accuracy when they meet a corpus or language that was absent from training, yet the cause of this loss remains disputed. This study benchmarks eight emotional speech corpora in five languages (11,282 clips, four emotion classes) using handcrafted eGeMAPS descriptors, frozen WavLM-base+, XLS-R 300M, Whisper-small and emotion2vec-base representations, fine-tuned variants of two encoders, and a late-fusion ensemble under within-corpus, cross-corpus and leave-one-language-out (LOLO) protocols. Every result is reported under a strict protocol that uses no target information and after label-free per-corpus standardisation. Same-language source-target pairs are no easier than cross-language pairs (Holm-corrected p = 0.81-0.89), so corpus effects, not language mismatch, dominate the loss. Under an identical probe, Whisper-small reaches 70.05% unweighted average recall (UAR) in strict LOLO evaluation and outperforms WavLM-base+ (62.30%) on all eight corpora (Holm-corrected p = 0.023), whereas its lead over XLS-R (66.42%) is not statistically reliable. The emotion-specific encoder emotion2vec-base reaches only 59.38%. Fine-tuning needs 50 to 150 times more training time without improving on frozen probes, and a domain-adversarial head has no measurable effect. Label-free standardisation adds 4.8 to 10.3 points to every frozen backbone, and late fusion of Whisper and XLS-R reaches 77.3% UAR under it. SHAP cue rankings of handcrafted descriptors agree poorly across corpora (Spearman p = 0.03-0.13). Code, metadata and results are released for reproducibility.",
-      "published": "2026-12-07T07:25:13Z",
-      "authors": [
-        "M Azeem ud din Babar",
-        "Syeda Qanitah Naqvi",
-        "Haider Javed",
-        "Hafiz Arslan Ramzan",
-        "Sadia Ramzan",
-        "Ilyos Kuldoshev"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.10494",
-      "score": 18,
-      "status": "reviewed — out of scope: evaluates dedicated speech-emotion classifiers and representation probes on eight existing corpora, not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.10902",
-      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
-      "abstract": "Despite recent advances in audio-visual dense video captioning (DVC), existing benchmarks and methods remain largely restricted to short clips under five minutes. However, real-world videos often last much longer with continuous visual and auditory events, leaving long-form audio-visual DVC systematically unassessed. To bridge this gap, we introduce LongAVCap-Bench, a benchmark comprising 260 long audio-visual videos (154.7 hours total, averaging 35.7 minutes) with human-verified checklists, evaluated by SODA_m for content coverage and multi-scale Fluency for discourse coherence. Beyond evaluation, scaling existing models to long videos faces a fundamental dilemma: full-context processing either exceeds context limits or degrades caption quality due to attention dilution over excessive tokens, whereas sparse sampling inevitably misses events and details. To overcome this challenge, we propose StreamScribe, a streaming framework that processes incoming streams frame by frame and emits segment captions at detected semantic boundaries. StreamScribe couples Streaming DVC Inference to maintain a bounded, reusable KV cache over long streams with Stream-Consistent Training to align training context with streaming inference. Extensive experiments demonstrate that StreamScribe achieves state-of-the-art performance, surpassing Gemini 3.6 Flash, while its generated dense descriptions benefit downstream video question answering and generalize across diverse backbones.",
-      "published": "2026-12-07T12:00:36Z",
-      "authors": [
-        "Yuancheng Wei",
-        "Linli Yao",
-        "Lei Li",
-        "Guanyu Chen",
-        "Haojie Zhang",
-        "Hao Zhou",
-        "Fandong Meng",
-        "Xu Sun"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.10902",
-      "score": 18,
-      "status": "included — LongAVCap-Bench: Evaluates long audiovisual captioning with human-verified segment checklists for background, events, actions, entities, speech and sounds. Three judges assess temporal content coverage and discourse fluency across segments."
-    },
-    {
-      "id": "2612.07578",
-      "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
-      "abstract": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. Probing frozen hidden states across four paradigms (MiniCPM-o~4.5, Freeze-Omni, Moshi, and 13B Lychee-FD), we uncover a universal Representation--Execution Gap: internal activations already cleanly separate genuine turn transitions from distractions during both model and user speech, yet native decoders project this awareness into opposite execution errors. To close this gap, we introduce BRIDGE (Bidirectional Readout Interface for Duplex Gated Execution), which reads each step's frozen hidden state and temporal change via two learnable lightweight gates---a speaking gate that yields on real interruptions and shields floor-holding speech, and a listening gate that blocks bystander distractors while waking speech on turn-ends and urgent cues, passing neutral frames untouched---mapped directly to native Speak<->Listen actions. Evaluated across the full DuplexAct benchmark on all four backbones, BRIDGE consistently improves turn-taking execution, joint task accuracy, and timing alignment across both conversational halves and generalizes zero-shot to unseen pragmatic conditions.",
-      "published": "2026-12-04T14:45:29Z",
-      "authors": [
-        "Haoyu Zhang",
-        "Jiajun Deng",
-        "Zongxian Yang",
-        "Yulong Chen",
-        "Zinco J",
-        "Yifan Zhang"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.07578",
-      "score": 42,
-      "status": "reviewed — out of scope: BRIDGE is a frozen-backbone turn-control method evaluated on existing DuplexAct dialogues; its causal Interrupt-User scoring audit reuses that corpus rather than introducing a separate benchmark."
-    },
-    {
-      "id": "2612.06721",
-      "title": "Rethinking Text-First Pretraining for Audio Language Models",
-      "abstract": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this sequential allocation is more effective than learning both modalities from the beginning requires a controlled comparison. We therefore compare text-first continued pretraining (CPT) with joint text--audio pretraining from scratch (SPT) under matched end-to-end training budgets. We conduct a controlled sweep over training budgets, text--audio mixture ratios, and model scales while holding the decoder-only architecture and data sources fixed across CPT and SPT. Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT. Because cumulative text--audio allocations are matched, the observed gap cannot be explained by the budget consumed by text replay alone. Instead, the results highlight the importance of when the text-only and audio-side objectives are introduced during training. SPT's advantage, however, does not appear to arise from simple positive cross-modal transfer, as the two objectives can still interfere. Together, these findings are consistent with the view that allowing both objectives to shape the model throughout training supports a better balance between text and audio capabilities. This trend extends to a Mixture-of-Experts architecture and a speech-generation objective, and persists after supervised fine-tuning on speech question answering.",
-      "published": "2026-12-04T02:24:37Z",
-      "authors": [
-        "Joosung Lee",
-        "Shukjae Choi",
-        "Cheonbok Park",
-        "Shinyoung Joo",
-        "Hwiyeol Jo",
-        "Soyoon Kim",
-        "Joonsuk Park",
-        "Jeonghoon Kim"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.06721",
-      "score": 21,
-      "status": "reviewed — out of scope: a controlled study of text-first versus joint text-audio pretraining, evaluated on existing AudioBench ASR and speech-question-answering datasets; it does not introduce a new benchmark."
-    },
-    {
-      "id": "2612.04598",
-      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
-      "abstract": "Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible turn-level evaluation across tool use, state tracking, ambiguity handling, knowledge grounding, and instruction following. An LLM judge compares model outputs against golden tool calls, task state, and knowledge bases, using realignment and penalty absorption to avoid double-counting cascading errors. We evaluate seven realtime voice agent systems across 420 continuous session runs. The top model achieves an 80.3% average pass rate, but the top four models have overlapping 95% confidence intervals, and no model leads on more than two tasks. Across 408 runs and 14,907 judged turns, tool use accuracy on action-bearing turns peaks at 61.4% and drops to 32.3% on a confusable-name scheduling task. Errors cascade by up to 3.15x in stateful tasks, and tool use accuracy on a 30-turn grocery task falls by 40.5 percentage points between halves. Scoring only action-bearing turns reduces apparent tool use accuracy by 22-44 percentage points across models. Additional text/ASR and open-weight audio baselines also exhibit an action bottleneck. AudioAgentBench identifies action, state, and recovery failures that final success metrics obscure.",
-      "published": "2026-12-02T20:21:39Z",
-      "authors": [
-        "Gardenia Liu",
-        "Yi-Hao Peng",
-        "Kamryn Ohly",
-        "Oliver Johansson",
-        "Hileamlak Yitayew",
-        "Jaden Zhang",
-        "Grace Li"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.04598",
-      "score": 42,
-      "status": "included — AudioAgentBench: fixed-trace multi-turn speech-agent evaluation with tool use, state tracking and matched synthetic/human recordings"
-    },
-    {
-      "id": "2612.05855",
-      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
-      "abstract": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grounding and answer prediction, together with PunctumOmni-Bench, a human-reviewed benchmark that jointly challenges both capabilities. Using the PunctumOmni dataset, we also develop PunctumOmni models through supervised fine-tuning (SFT) of Qwen2.5-Omni, Qwen3-Omni, and MiniCPM-o-4.5, and reinforcement learning (RL) of Qwen2.5-Omni, improving temporal evidence grounding and joint answer--evidence performance. On PunctumOmni-Bench, our Qwen2.5-Omni-based PunctumOmni model trained with SFT followed by RL achieves 38.02% mIoU, improving temporal evidence grounding by 29.93 percentage points over the base model and surpassing Gemini-2.5-Pro and Gemini-3.5-Flash by 13.41 and 5.27 percentage points, respectively. Extensive evaluations on external benchmarks demonstrate temporal grounding transfer and gains in answer accuracy. PunctumOmni-Bench remains challenging, with the best evaluated model achieving only 38.02% mIoU.",
-      "published": "2026-12-03T14:55:04Z",
-      "authors": [
-        "Abduljalil Radman",
-        "Iram Fatima Aulakh",
-        "Ines Riahi",
-        "Zixin Guo",
-        "Jorma Laaksonen"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.05855",
-      "score": 39,
-      "status": "included — PunctumOmni-Bench: human-reviewed audiovisual questions with joint answer correctness and temporal evidence grounding for general omni models"
-    },
-    {
-      "id": "2612.04743",
-      "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
-      "abstract": "Fongbe (Fon) now has dozens of public speech recognition checkpoints, but until now there was no shared way to compare them. We present FonBench, an open leaderboard that ranks 87 system configurations from 69 model repositories, spanning nine architecture families, CTC and encoder-decoder decoders, and system combination, on a private test set of 6,382 utterances (13.97 h, 60 speakers) disjoint from the training data in clips, speakers and sentences. Fon writes lexical tone with diacritics, so every system is scored with and without tones. Three findings stand out. (i) There is a 40-point gap: the best system reaches 13.59% WER, the best system not trained on the JML corpus 54.10%. (ii) Data matters far more than architecture or size. Under a common recipe, four 0.6-1B-parameter encoders, CTC and encoder-decoder alike, lie within 0.71 WER points of each other, while the same backbones lose 38 to 65 points without in-domain Fon training. Within one model family spanning 300M to 7B parameters, size is unrelated to accuracy ($ρ= -0.05$). (iii) Tone separates the systems. A tone-free control system shows that about 54% of Fon words carry a tone mark. JML-trained systems get about 90% of these tones right, the best general-purpose multilingual models 45 to 70%, and 14 of the 18 community models we could assess get essentially none. A tonal 4-gram LM and ROVER combination each add 1 to 2 points on top. Submission requires no account, model revisions are pinned, and the scoring code is shared.",
-      "published": "2026-12-02T23:21:47Z",
-      "authors": [
-        "Fréjus A. A. Laleye",
-        "Izzoudine M. L. Yahaya",
-        "Gaëlle P. Gangbe",
-        "Imane A. Adeoti",
-        "Fabroni B. Yoclounon",
-        "Jean-Eudes D. Awanvoeke",
-        "Kevin Degila",
-        "Ferdinand Sodokin"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.04743",
-      "score": 36,
-      "status": "reviewed — out of scope: FonBench evaluates dedicated Fongbe speech-recognition systems using transcription and tone errors, not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.05869",
-      "title": "TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks",
-      "abstract": "TurnBench is a recent benchmark for end-of-turn (EOT) and interruption (INT) detection. We show that under its original scoring (now v1), near-perfect scores are possible without predicting turn-taking: causal rules on voice activity reach recall of 0.984 (EOT) and 0.997 (INT) under the false-positive ceiling (0.965 and 0.978 with held-out selection and a margin), while a predictive model, the TurnBench voice activity projection (VAP) baseline, adds little. Because systems observe both speakers and windows stay open for up to 3 s, turn ends can be detected once the other speaker talks, and interruptions once the listener has talked long enough. The scoring also allows many predictions per event, caps false positives per span, and ignores latency. A stricter event-based variant removes these shortcuts but adds another: positives and negatives are filtered differently, so a voice-activity gate doubles VAP's score. We instead propose scoring probabilities at fixed decision points, filtering both classes identically, with threshold-free metrics. Current voice activity is then close to chance and VAP reaches an AUC of 0.80 (EOT) and 0.76 (INT), but recent talk time and speech probabilities remain informative. From these findings we derive suggestions for turn-taking benchmarks; the TurnBench authors have adopted the protocol.",
-      "published": "2026-12-03T15:05:22Z",
-      "authors": [
-        "Gabriel Skantze"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.05869",
-      "score": 30,
-      "status": "reviewed — out of scope: revises TurnBench scoring using voice-activity rules, VAP and logistic-regression turn detectors; no general-purpose spoken LLM is evaluated"
     }
   ],
   "warnings": []
