@@ -2,77 +2,92 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 487,
- "admitted": 147,
+ "admitted": 152,
  "entries": [
   {
    "id": "2612.29415",
    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
    "published": "2026-12-17T18:56:48Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: DuplexKV proposes cache eviction and judged gate tuning, evaluated on existing full-duplex tasks; it does not introduce a distinct general-model benchmark."
   },
   {
    "id": "2612.29100",
    "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
    "published": "2026-12-17T16:39:46Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: this multi-stakeholder policing study gathers evaluation requirements and perspectives; it explicitly performs no model evaluations and supplies no operational spoken-LLM benchmark."
   },
   {
    "id": "2612.28948",
    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
    "published": "2026-12-17T15:38:24Z",
    "score": 57,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: Omni-PsyBench introduces a distinct evaluation set or protocol and tests general audio-language models; source-specific interfaces and scoring conditions are recorded in the catalog.",
+   "catalogue_id": "omni-psybench"
   },
   {
    "id": "2612.28911",
    "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
    "published": "2026-12-17T15:24:26Z",
    "score": 39,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Project Alicization is a modular voice-runtime and model technical report; its primary comparisons use existing benchmarks and system-specific companion probes, not a new general spoken-LLM benchmark."
   },
   {
    "id": "2612.28729",
    "title": "Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks",
    "published": "2026-12-17T14:07:28Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Duplex-Qwen3-4B is a timed text-token model and synthetic training/self-play study; no speech-input/output benchmark evaluation or new general spoken-LLM benchmark is reported."
   },
   {
    "id": "2612.28599",
    "title": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
    "published": "2026-12-17T13:03:14Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: Source-level AV Counterfactual Evaluation introduces a distinct evaluation set or protocol and tests general audio-language models; source-specific interfaces and scoring conditions are recorded in the catalog.",
+   "catalogue_id": "source-level-av-counterfactual"
   },
   {
    "id": "2612.28509",
    "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
    "published": "2026-12-17T12:13:38Z",
    "score": 30,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: Causal Acoustic Grounding (CAG) introduces a distinct evaluation set or protocol and tests general audio-language models; source-specific interfaces and scoring conditions are recorded in the catalog.",
+   "catalogue_id": "causal-acoustic-grounding"
   },
   {
    "id": "2612.28201",
    "title": "MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks",
    "published": "2026-12-17T08:53:29Z",
    "score": 33,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: MMAX-ja introduces a distinct evaluation set or protocol and tests general audio-language models; source-specific interfaces and scoring conditions are recorded in the catalog.",
+   "catalogue_id": "mmax-ja"
   },
   {
    "id": "2612.28142",
    "title": "Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models",
    "published": "2026-12-17T08:08:38Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Audio-NSP is a fine-tuning and decoding acceleration method evaluated on existing understanding and synthesis tasks, not a new benchmark."
   },
   {
    "id": "2612.28106",
    "title": "DECIDE Benchmark: Decision Evaluation in Calls",
    "published": "2026-12-17T07:40:36Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: DECIDE introduces a distinct evaluation set or protocol and tests general audio-language models; source-specific interfaces and scoring conditions are recorded in the catalog.",
+   "catalogue_id": "decide"
   },
   {
    "id": "2612.26760",

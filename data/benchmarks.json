@@ -14380,6 +14380,164 @@
       ],
       "summary": "An evaluation framework tests whether concurrent user communication changes ongoing GUI behavior appropriately, distinguishing response decisions from implemented task updates, necessary interventions from redundant questions, and task switching from successful resumption.",
       "note": "Six Table 1 percentage cells are imported for the existing MiniCPM-o 4.5 record: response, silence, risk response, risk control, clarification and clarification control. They are sample-weighted across supported web/mobile/desktop cohorts with assessed counts of 171, 171, 152, 153, 238 and 231 respectively (Table 8), not all 2,831 constructed inputs. Native models have no GUI executor in this evaluation; missing execution, cancellation and coordination scores are unscored, not zero. Qwen3-TTS supplies speech and independent ASR is used where transcripts are required. Risk and clarification assess the next decision without executing proposed actions, with a GPT-6.1-sol judge. A 1,600-response human comparison uses one author and includes adjudicated labels; it is not an independent multi-rater validation. Infrastructure failures and invalid conditions are separated from valid model failures; malformed outputs after successful inference are not silently dropped. Coordination cohorts depend on each system’s own successful base tasks and are not a common denominator. The seven other framework/collaborative or ASR/TTS-supported configurations need distinct system identity and builder/interface verification before numeric import; they are not merged into bare model records. No official code/data release or publication venue was independently verified. Author institutions are printed, but no city or country is supplied, so geography is excluded."
+    },
+    {
+      "id": "omni-psybench",
+      "name": "Omni-PsyBench",
+      "full_title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "arxiv_id": "2612.28948",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28948",
+      "code": "https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "data": null,
+      "categories": [
+        "dialogue",
+        "domain",
+        "safety",
+        "multilingual"
+      ],
+      "tasks": [
+        "multi-session simulated counseling",
+        "stage progression",
+        "working alliance and empathy",
+        "goal attainment and safety"
+      ],
+      "size": "Speech: 5 profiles, 11 systems, 55 courses and 640 sessions; separate text track: 30 profiles and 22 systems",
+      "io": "synthesized Chinese client speech → counselor speech in turn-based sessions; separate text and offline TTS tracks",
+      "metrics": [
+        "Stage and competence ratings (0–10)",
+        "Closure and red-line pass fractions with resolved-verdict denominators"
+      ],
+      "summary": "A longitudinal Chinese counseling evaluation combines a stateful simulated client, supervisor-guided stages and adapted rating instruments across text, native speech and offline speech renderings.",
+      "note": "This evaluates simulated interactions, not clinical effectiveness or patient outcomes. Native speech is turn-based; offline TTS replays existing text dialogues and uses different prompts, stopping rules and memory. The five-profile speech track is small. Table 3 uses Gemini 3.1 Pro Preview with audio; Table 26 rescoring uses DeepSeek V4 Pro on transcripts. Missing or excluded sessions are not zero; safety and closure use only resolved or valid verdicts. Speech labels do not establish exact native model versions, and the paper explicitly separates its speech Qwen3-Omni configuration from the text-track Thinking checkpoint. Numeric import is deferred until those identities and offline pipeline builders are verified. The official repository is accessible; paper v1 defines the protocol, since the repository summary of Overall differs from the paper. Lyncia Lab is printed without geographic address."
+    },
+    {
+      "id": "mmax-ja",
+      "name": "MMAX-ja",
+      "full_title": "MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks",
+      "arxiv_id": "2612.28201",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28201",
+      "code": null,
+      "data": null,
+      "categories": [
+        "auditory-perception",
+        "reasoning",
+        "multilingual",
+        "holistic"
+      ],
+      "tasks": [
+        "Japanese audio question answering",
+        "regional sound and singing understanding",
+        "paired translation audit",
+        "instruction following"
+      ],
+      "size": "8,080 items: 7,305 translated and 775 Japanese-sourced extensions; 7,980 unique audio files",
+      "io": "unchanged audio + Japanese question/instruction → text answer",
+      "metrics": [
+        "MCQ and instruction accuracy (fraction)",
+        "Open-ended judge score (original reported units)"
+      ],
+      "summary": "A Japanese localization and extension of MMAU, MMAR and MMAU-Pro tests whether audio understanding transfers to regional sounds while auditing the source questions.",
+      "note": "Table 2 contributes all 25 full JA scores for five models. JA includes extensions; the separate JA-minus and English controls are not pooled into it. MCQ/IF values remain fractions, not percentages; Open uses gpt-oss-120b and keeps the reported score without an assumed scale bound. MMAR-ja and MMAU-ja each contain 1,250 items; MMAU-Pro-ja has 4,868 MCQs, 87 IF and 625 Open items. Speech items retain English recordings, and IF answers remain English despite Japanese instructions. Nemotron uses the BF16 Reasoning checkpoint with thinking disabled; Gemini thinking is minimal. The 394 questionable source items remain in the translated set. The announced dataset page could not be accessed during this review, so independent release verification is deferred. Noetra Corp., Tokyo, Japan is printed on page 1."
+    },
+    {
+      "id": "causal-acoustic-grounding",
+      "name": "Causal Acoustic Grounding (CAG)",
+      "full_title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
+      "arxiv_id": "2612.28509",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28509",
+      "code": null,
+      "data": null,
+      "categories": [
+        "audio-grounding",
+        "long-form",
+        "hallucination"
+      ],
+      "tasks": [
+        "acoustic grounding of long-audio judges",
+        "segment masking versus noise controls",
+        "reliability-weighted ranking"
+      ],
+      "size": "30 audit items per direct judge; 20-system primary ranking on 50 held-out items, with separate post-hoc extensions",
+      "io": "long audio + generated response → judge rating under clean, masked and noise-control conditions",
+      "metrics": [
+        "Counterfactual Causal Perturbation Confidence (CCPC)",
+        "Directional masking response and one-sided 95% lower bound",
+        "Audit-derived judge weight"
+      ],
+      "summary": "An evaluation framework audits whether general audio-language judges respond selectively to removed acoustic evidence, then freezes reliability weights before evaluating held-out system rankings.",
+      "note": "Table 3 contributes 12 audit values for three direct-audio Gemini Pro judges, not a leaderboard of generator quality. Each judge uses 30 items, with one clean, two 3-of-8 segment-masked and two seeded 20 dB noise versions. Positive weight requires both positive CCPC and a positive directional lower confidence bound; CCPC alone is insufficient. Negative responses and zero weights are preserved. The primary generator study and TPSD decoding intervention are separate from this audit. Model-consensus ranking references are not human gold standards; the human anchor contains 40 cases from 14 screened annotators. ASR/digest pipelines and text-only judges are not merged into bare model records. Exact API snapshots and artifact release are unstated or unverified. BUPT is printed without a separate city or country."
+    },
+    {
+      "id": "decide",
+      "name": "DECIDE",
+      "full_title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "arxiv_id": "2612.28106",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28106",
+      "code": "https://github.com/tazolabs/DECIDE",
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "paralinguistics",
+        "domain",
+        "multilingual"
+      ],
+      "tasks": [
+        "caller intent",
+        "graph routing",
+        "tool selection",
+        "turn allocation",
+        "voice properties",
+        "language switching"
+      ],
+      "size": "4,867 questions over 1,081 clips (3–25 s) from 570 production calls; 32 tasks",
+      "io": "call audio, permitted past context, question and candidate decisions → selected option/probabilities",
+      "metrics": [
+        "Accuracy (%)",
+        "Mean response latency (ms)",
+        "Full benchmark cost (USD)",
+        "DECIDE Balance Score (DBS)"
+      ],
+      "summary": "A private production-call evaluation tests local voice-agent decisions at a fixed cutoff, including general direct-audio models alongside specialized decision systems and transcription pipelines.",
+      "note": "Table 6 contributes 36 cells for nine existing general direct-audio models, preserving the December 2026 paper snapshot. Accuracy uses all 4,867 questions; invalid or absent responses count as wrong. Latency is retained in the table’s milliseconds, cost is for a full run, and DBS is copied rather than recomputed from ambiguous prose units. Timing/cost are deployment-dependent and do not isolate intrinsic capability. The full corpus is private; the verified public repository contains the toolkit and six previews, with a separately advertised demonstration sample. Neither preview is the full benchmark. Specialist decision models and STT pipelines are excluded from this general-model numeric import; new or ambiguous model variants remain unmapped. Tazo Labs and Bolna are printed, with no geography."
+    },
+    {
+      "id": "source-level-av-counterfactual",
+      "name": "Source-level AV Counterfactual Evaluation",
+      "full_title": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
+      "arxiv_id": "2612.28599",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28599",
+      "code": null,
+      "data": null,
+      "categories": [
+        "audio-grounding",
+        "hallucination",
+        "auditory-perception"
+      ],
+      "tasks": [
+        "source presence judgment",
+        "paired source-removal discrimination",
+        "candidate sound inventories"
+      ],
+      "size": "636 removal pairs from 300 parent-disjoint videos; independent inventory cohorts of 50 and 100 videos",
+      "io": "native audio with or without matching video + candidate source description → audible/absent judgments",
+      "metrics": [
+        "Present/removed yes rates (%)",
+        "Clip-weighted removal sensitivity (percentage points)",
+        "Paired-choice accuracy (%)",
+        "Paired inventory success (%)"
+      ],
+      "summary": "A source-removal protocol tests whether audio-visual judgments track the soundtrack when one sound is removed while the video and other sounds remain fixed; separate cohorts test candidate inventories for editing.",
+      "note": "Thirteen cells cover Qwen3-Omni-30B-A3B-Instruct in Tables 2–4. A is native audio and F+A adds unchanged video; the embedded video soundtrack is disabled. Other evaluated interfaces only see waveform/spectrogram images, so their results are not imported as native hearing. Yes rates are pair-weighted over 636 pairs; sensitivity and unrelated-caption controls are clip-weighted over 300 parents. These estimands must not be subtracted interchangeably. Inventory success requires correct source status in both full and removed mixtures; 50- and 100-video cohorts stay separate. The 50-video design was adaptive, followed by a frozen independent replication. Source stems are nonpublic; constructed removals lack an independent human audibility study, and paired mixes are not loudness-matched. No audio synthesis or completed edits were tested. An IEEE copyright footer is not verified acceptance evidence. Sogang University, Republic of Korea is printed, but no city."
     }
   ]
 }

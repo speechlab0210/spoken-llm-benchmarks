@@ -179200,6 +179200,694 @@
       "value": 64.94,
       "source": "arXiv:2612.26760v1 Table 1, MiniCPM-o 4.5 row, Clarification control success column. Original percentage; sample-weighted across Web/Mobile/Desktop, 231 assessed cases summed from Table 8. These native-model interaction decisions do not establish GUI execution or task completion. Risk/clarification conditions are judged separately without executing proposed actions; missing task interfaces are unscored.",
       "source_url": "https://arxiv.org/html/2612.26760v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen2-5-omni",
+      "metric": "MMAR-ja accuracy (fraction) [full JA]",
+      "value": 0.658,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen2.5-Omni-7B [23] row, MMAR-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen2-5-omni",
+      "metric": "MMAU-ja accuracy (fraction) [full JA]",
+      "value": 0.736,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen2.5-Omni-7B [23] row, MMAU-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen2-5-omni",
+      "metric": "MMAU-Pro-ja MCQ accuracy (fraction) [full JA]",
+      "value": 0.56,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen2.5-Omni-7B [23] row, MMAU-Pro-ja MCQ accuracy (fraction) [full JA]. Full JA column; n=4868, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen2-5-omni",
+      "metric": "MMAU-Pro-ja IF accuracy (fraction) [full JA]",
+      "value": 0.46,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen2.5-Omni-7B [23] row, MMAU-Pro-ja IF accuracy (fraction) [full JA]. Full JA column; n=87, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen2-5-omni",
+      "metric": "MMAU-Pro-ja Open judge score [full JA]",
+      "value": 1.962,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen2.5-Omni-7B [23] row, MMAU-Pro-ja Open judge score [full JA]. Full JA column; n=625, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen3-omni",
+      "metric": "MMAR-ja accuracy (fraction) [full JA]",
+      "value": 0.755,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen3-Omni-30B-A3B-Instruct [24] row, MMAR-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen3-omni",
+      "metric": "MMAU-ja accuracy (fraction) [full JA]",
+      "value": 0.762,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen3-Omni-30B-A3B-Instruct [24] row, MMAU-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen3-omni",
+      "metric": "MMAU-Pro-ja MCQ accuracy (fraction) [full JA]",
+      "value": 0.622,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen3-Omni-30B-A3B-Instruct [24] row, MMAU-Pro-ja MCQ accuracy (fraction) [full JA]. Full JA column; n=4868, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen3-omni",
+      "metric": "MMAU-Pro-ja IF accuracy (fraction) [full JA]",
+      "value": 0.816,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen3-Omni-30B-A3B-Instruct [24] row, MMAU-Pro-ja IF accuracy (fraction) [full JA]. Full JA column; n=87, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "qwen3-omni",
+      "metric": "MMAU-Pro-ja Open judge score [full JA]",
+      "value": 2.424,
+      "source": "arXiv:2612.28201v1 Table 2, Qwen3-Omni-30B-A3B-Instruct [24] row, MMAU-Pro-ja Open judge score [full JA]. Full JA column; n=625, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "MMAR-ja accuracy (fraction) [full JA]",
+      "value": 0.642,
+      "source": "arXiv:2612.28201v1 Table 2, Nemotron-3-Nano-Omni-30B [1] row, MMAR-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "MMAU-ja accuracy (fraction) [full JA]",
+      "value": 0.742,
+      "source": "arXiv:2612.28201v1 Table 2, Nemotron-3-Nano-Omni-30B [1] row, MMAU-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "MMAU-Pro-ja MCQ accuracy (fraction) [full JA]",
+      "value": 0.581,
+      "source": "arXiv:2612.28201v1 Table 2, Nemotron-3-Nano-Omni-30B [1] row, MMAU-Pro-ja MCQ accuracy (fraction) [full JA]. Full JA column; n=4868, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "MMAU-Pro-ja IF accuracy (fraction) [full JA]",
+      "value": 0.782,
+      "source": "arXiv:2612.28201v1 Table 2, Nemotron-3-Nano-Omni-30B [1] row, MMAU-Pro-ja IF accuracy (fraction) [full JA]. Full JA column; n=87, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "MMAU-Pro-ja Open judge score [full JA]",
+      "value": 1.846,
+      "source": "arXiv:2612.28201v1 Table 2, Nemotron-3-Nano-Omni-30B [1] row, MMAU-Pro-ja Open judge score [full JA]. Full JA column; n=625, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-6-flash",
+      "metric": "MMAR-ja accuracy (fraction) [full JA]",
+      "value": 0.753,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.6 Flash row, MMAR-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-6-flash",
+      "metric": "MMAU-ja accuracy (fraction) [full JA]",
+      "value": 0.754,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.6 Flash row, MMAU-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-6-flash",
+      "metric": "MMAU-Pro-ja MCQ accuracy (fraction) [full JA]",
+      "value": 0.654,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.6 Flash row, MMAU-Pro-ja MCQ accuracy (fraction) [full JA]. Full JA column; n=4868, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-6-flash",
+      "metric": "MMAU-Pro-ja IF accuracy (fraction) [full JA]",
+      "value": 0.885,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.6 Flash row, MMAU-Pro-ja IF accuracy (fraction) [full JA]. Full JA column; n=87, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-6-flash",
+      "metric": "MMAU-Pro-ja Open judge score [full JA]",
+      "value": 2.438,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.6 Flash row, MMAU-Pro-ja Open judge score [full JA]. Full JA column; n=625, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-1-pro",
+      "metric": "MMAR-ja accuracy (fraction) [full JA]",
+      "value": 0.846,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.1 Pro row, MMAR-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-1-pro",
+      "metric": "MMAU-ja accuracy (fraction) [full JA]",
+      "value": 0.818,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.1 Pro row, MMAU-ja accuracy (fraction) [full JA]. Full JA column; n=1250, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-1-pro",
+      "metric": "MMAU-Pro-ja MCQ accuracy (fraction) [full JA]",
+      "value": 0.728,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.1 Pro row, MMAU-Pro-ja MCQ accuracy (fraction) [full JA]. Full JA column; n=4868, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-1-pro",
+      "metric": "MMAU-Pro-ja IF accuracy (fraction) [full JA]",
+      "value": 0.989,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.1 Pro row, MMAU-Pro-ja IF accuracy (fraction) [full JA]. Full JA column; n=87, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "mmax-ja",
+      "model": "gemini-3-1-pro",
+      "metric": "MMAU-Pro-ja Open judge score [full JA]",
+      "value": 2.662,
+      "source": "arXiv:2612.28201v1 Table 2, Gemini 3.1 Pro row, MMAU-Pro-ja Open judge score [full JA]. Full JA column; n=625, not JA-minus/English controls. Values kept in original units. Open judge: gpt-oss-120b; scale bounds not specified here. Nemotron thinking disabled; Gemini thinking minimal.",
+      "source_url": "https://arxiv.org/html/2612.28201v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-1-pro",
+      "metric": "CCPC [direct-audio judge audit]",
+      "value": 2.34,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3.1-P row, CCPC [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-1-pro",
+      "metric": "Directional masking response [direct-audio judge audit]",
+      "value": 0.842,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3.1-P row, Directional masking response [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-1-pro",
+      "metric": "One-sided 95% lower confidence bound [direct-audio judge audit]",
+      "value": 0.133,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3.1-P row, One-sided 95% lower confidence bound [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-1-pro",
+      "metric": "Audit-derived judge weight [direct-audio judge audit]",
+      "value": 0.755,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3.1-P row, Audit-derived judge weight [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-2-5-pro",
+      "metric": "CCPC [direct-audio judge audit]",
+      "value": 2.142,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-2.5-P row, CCPC [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-2-5-pro",
+      "metric": "Directional masking response [direct-audio judge audit]",
+      "value": -0.617,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-2.5-P row, Directional masking response [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-2-5-pro",
+      "metric": "One-sided 95% lower confidence bound [direct-audio judge audit]",
+      "value": -1.55,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-2.5-P row, One-sided 95% lower confidence bound [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-2-5-pro",
+      "metric": "Audit-derived judge weight [direct-audio judge audit]",
+      "value": 0.0,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-2.5-P row, Audit-derived judge weight [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-pro",
+      "metric": "CCPC [direct-audio judge audit]",
+      "value": 3.948,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3-P row, CCPC [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-pro",
+      "metric": "Directional masking response [direct-audio judge audit]",
+      "value": 0.0,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3-P row, Directional masking response [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-pro",
+      "metric": "One-sided 95% lower confidence bound [direct-audio judge audit]",
+      "value": -0.967,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3-P row, One-sided 95% lower confidence bound [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "causal-acoustic-grounding",
+      "model": "gemini-3-pro",
+      "metric": "Audit-derived judge weight [direct-audio judge audit]",
+      "value": 0.0,
+      "source": "arXiv:2612.28509v1 Table 3, Gemini-3-P row, Audit-derived judge weight [direct-audio judge audit]. P means Pro; 30 audit items. Positive weight requires both positive CCPC and positive directional lower bound. Original audit units; these are not generator task scores. API snapshot unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28509v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 64.76,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 7B row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 2.68,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 7B row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 518.0,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 7B row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 68.21,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 7B row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 61.87,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 3B row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 2.65,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 3B row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni-3b",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 508.0,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 3B row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "qwen2-5-omni-3b",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 67.15,
+      "source": "arXiv:2612.28106v1 Table 6, Qwen2.5 Omni 3B row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash-lite",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 54.28,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash Lite row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash-lite",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 1.61,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash Lite row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash-lite",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 2956.0,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash Lite row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash-lite",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 49.21,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash Lite row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "voxtral-small",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 50.48,
+      "source": "arXiv:2612.28106v1 Table 6, Voxtral Small 24B row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "voxtral-small",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 6.82,
+      "source": "arXiv:2612.28106v1 Table 6, Voxtral Small 24B row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "voxtral-small",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 1640.0,
+      "source": "arXiv:2612.28106v1 Table 6, Voxtral Small 24B row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "voxtral-small",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 47.67,
+      "source": "arXiv:2612.28106v1 Table 6, Voxtral Small 24B row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-audio",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 56.32,
+      "source": "arXiv:2612.28106v1 Table 6, GPT Audio row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-audio",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 43.04,
+      "source": "arXiv:2612.28106v1 Table 6, GPT Audio row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-audio",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 1023.0,
+      "source": "arXiv:2612.28106v1 Table 6, GPT Audio row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-audio",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 40.14,
+      "source": "arXiv:2612.28106v1 Table 6, GPT Audio row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 77.83,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 11.28,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 5352.0,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-flash",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 39.34,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Flash row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 68.38,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 Mini row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 12.64,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 Mini row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 5700.0,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 Mini row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1-mini",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 36.02,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 Mini row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 77.13,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 64.86,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 6607.0,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gpt-realtime-2-1",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 27.14,
+      "source": "arXiv:2612.28106v1 Table 6, GPT-Realtime-2.1 row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-pro",
+      "metric": "Accuracy (%) [December 2026 snapshot]",
+      "value": 77.79,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Pro row, Accuracy (%) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-pro",
+      "metric": "Full-run cost (USD) [December 2026 snapshot]",
+      "value": 59.97,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Pro row, Full-run cost (USD) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-pro",
+      "metric": "Mean response latency (ms) [December 2026 snapshot]",
+      "value": 12309.0,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Pro row, Mean response latency (ms) [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "decide",
+      "model": "gemini-2-5-pro",
+      "metric": "DECIDE Balance Score [December 2026 snapshot]",
+      "value": 22.45,
+      "source": "arXiv:2612.28106v1 Table 6, Gemini 2.5 Pro row, DECIDE Balance Score [December 2026 snapshot]. 4,867 questions; absent/invalid answers incorrect. Table units preserved, latency in ms and cost for the entire run. DBS copied, not recomputed. Direct audio; exact API revisions and serving conditions are unspecified.",
+      "source_url": "https://arxiv.org/html/2612.28106v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Present-source yes rate (%) [A]",
+      "value": 87.9,
+      "source": "arXiv:2612.28599v1 Table 2, Qwen3-Omni row, Present-source yes rate (%) [A]. Qwen3-Omni-30B-A3B-Instruct; A=native audio, F+A=audio plus video. Yes rates pooled over 636 pairs; sensitivity averaged within 300 parent clips, 95% CI in source cell: 56.2 [52.0, 60.3]. Lower removed yes is better. Identical WAV and question; video audio disabled.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Removed-source yes rate (%) [A]",
+      "value": 32.5,
+      "source": "arXiv:2612.28599v1 Table 2, Qwen3-Omni row, Removed-source yes rate (%) [A]. Qwen3-Omni-30B-A3B-Instruct; A=native audio, F+A=audio plus video. Yes rates pooled over 636 pairs; sensitivity averaged within 300 parent clips, 95% CI in source cell: 56.2 [52.0, 60.3]. Lower removed yes is better. Identical WAV and question; video audio disabled.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Removal sensitivity (pp) [A]",
+      "value": 56.2,
+      "source": "arXiv:2612.28599v1 Table 2, Qwen3-Omni row, Removal sensitivity (pp) [A]. Qwen3-Omni-30B-A3B-Instruct; A=native audio, F+A=audio plus video. Yes rates pooled over 636 pairs; sensitivity averaged within 300 parent clips, 95% CI in source cell: 56.2 [52.0, 60.3]. Lower removed yes is better. Identical WAV and question; video audio disabled.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Present-source yes rate (%) [F+A]",
+      "value": 96.2,
+      "source": "arXiv:2612.28599v1 Table 2, Qwen3-Omni row, Present-source yes rate (%) [F+A]. Qwen3-Omni-30B-A3B-Instruct; A=native audio, F+A=audio plus video. Yes rates pooled over 636 pairs; sensitivity averaged within 300 parent clips, 95% CI in source cell: 16.1 [13.3, 18.9]. Lower removed yes is better. Identical WAV and question; video audio disabled.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Removed-source yes rate (%) [F+A]",
+      "value": 80.2,
+      "source": "arXiv:2612.28599v1 Table 2, Qwen3-Omni row, Removed-source yes rate (%) [F+A]. Qwen3-Omni-30B-A3B-Instruct; A=native audio, F+A=audio plus video. Yes rates pooled over 636 pairs; sensitivity averaged within 300 parent clips, 95% CI in source cell: 16.1 [13.3, 18.9]. Lower removed yes is better. Identical WAV and question; video audio disabled.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Removal sensitivity (pp) [F+A]",
+      "value": 16.1,
+      "source": "arXiv:2612.28599v1 Table 2, Qwen3-Omni row, Removal sensitivity (pp) [F+A]. Qwen3-Omni-30B-A3B-Instruct; A=native audio, F+A=audio plus video. Yes rates pooled over 636 pairs; sensitivity averaged within 300 parent clips, 95% CI in source cell: 16.1 [13.3, 18.9]. Lower removed yes is better. Identical WAV and question; video audio disabled.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Unrelated-caption yes rate (%) [F+A controls]",
+      "value": 3.5,
+      "source": "arXiv:2612.28599v1 Table 3, Qwen3-Omni F+A row, Unrelated-caption yes rate (%) [F+A controls]. 636 pairs / 300 parents. Unrelated-caption yes and collateral suppression are clip-weighted; forced-choice accuracy is pair-weighted. Collateral suppression reports the drop for a still-present source; negative is retained. Source cell: 3.5.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Forced-choice accuracy (%) [F+A controls]",
+      "value": 93.4,
+      "source": "arXiv:2612.28599v1 Table 3, Qwen3-Omni F+A row, Forced-choice accuracy (%) [F+A controls]. 636 pairs / 300 parents. Unrelated-caption yes and collateral suppression are clip-weighted; forced-choice accuracy is pair-weighted. Collateral suppression reports the drop for a still-present source; negative is retained. Source cell: 93.4.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Collateral suppression (pp) [F+A controls]",
+      "value": -1.4,
+      "source": "arXiv:2612.28599v1 Table 3, Qwen3-Omni F+A row, Collateral suppression (pp) [F+A controls]. 636 pairs / 300 parents. Unrelated-caption yes and collateral suppression are clip-weighted; forced-choice accuracy is pair-weighted. Collateral suppression reports the drop for a still-present source; negative is retained. Source cell: −1.4-1.4 [−2.7-2.7,−0.2-0.2].",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Paired inventory success (%) [Initial 50; F+A]",
+      "value": 29.0,
+      "source": "arXiv:2612.28599v1 Table 4, Initial 50 row, Paired inventory success (%) [Initial 50; F+A]. Two-source videos: Initial 50; two removals per parent. Correct inventory required on full and matching removed mix, averaged over removals then parents. Initial cohort adaptive; replication frozen separately. Original percentage; no clinical or editing-quality interpretation.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Paired inventory success (%) [Initial 50; A]",
+      "value": 43.0,
+      "source": "arXiv:2612.28599v1 Table 4, Initial 50 row, Paired inventory success (%) [Initial 50; A]. Two-source videos: Initial 50; two removals per parent. Correct inventory required on full and matching removed mix, averaged over removals then parents. Initial cohort adaptive; replication frozen separately. Original percentage; no clinical or editing-quality interpretation.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Paired inventory success (%) [Replication 100; F+A]",
+      "value": 30.0,
+      "source": "arXiv:2612.28599v1 Table 4, Replication 100 row, Paired inventory success (%) [Replication 100; F+A]. Two-source videos: Replication 100; two removals per parent. Correct inventory required on full and matching removed mix, averaged over removals then parents. Initial cohort adaptive; replication frozen separately. Original percentage; no clinical or editing-quality interpretation.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "source-level-av-counterfactual",
+      "model": "qwen3-omni",
+      "metric": "Paired inventory success (%) [Replication 100; A]",
+      "value": 47.5,
+      "source": "arXiv:2612.28599v1 Table 4, Replication 100 row, Paired inventory success (%) [Replication 100; A]. Two-source videos: Replication 100; two removals per parent. Correct inventory required on full and matching removed mix, averaged over removals then parents. Initial cohort adaptive; replication frozen separately. Original percentage; no clinical or editing-quality interpretation.",
+      "source_url": "https://arxiv.org/html/2612.28599v1"
     }
   ]
 }

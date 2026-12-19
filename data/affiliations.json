@@ -29329,6 +29329,152 @@
     }
    ],
    "verify_note": "PDF v1 page 1 visually checked. Haowen Hu and last author Zhuosheng Zhang use affiliation 1 (SJTU); Liuxin Zhang and Hui Li use 2 (Lenovo); Pengzhou Cheng uses 3 (Shanghai University). No separate city or country is printed; institution names are not treated as a geographic address. Existing headquarters are not inherited; excluded from geographic counts."
+  },
+  "omni-psybench": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 13,
+   "institutions": [
+    {
+     "inst": "lyncia-lab",
+     "raw": "Lyncia Lab",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. First and last author affiliations verified. Only explicitly printed countries/cities used; no existing headquarters inherited. Country-only attribution has no city coordinate."
+  },
+  "mmax-ja": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 10,
+   "institutions": [
+    {
+     "inst": "noetra-corp",
+     "raw": "Noetra Corp.",
+     "unit": null,
+     "country": "JP",
+     "city": "Tokyo",
+     "lat": 35.68,
+     "lon": 139.69,
+     "placed": "printed",
+     "printed_city": "Tokyo",
+     "printed_country": "Japan",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. First and last author affiliations verified. Only explicitly printed countries/cities used; no existing headquarters inherited. Country-only attribution has no city coordinate."
+  },
+  "causal-acoustic-grounding": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 7,
+   "institutions": [
+    {
+     "inst": "beijing-university-of-posts-and-telecommunications",
+     "raw": "Beijing University of Posts and Telecommunications",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. First and last author affiliations verified. Only explicitly printed countries/cities used; no existing headquarters inherited. Country-only attribution has no city coordinate."
+  },
+  "decide": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 5,
+   "institutions": [
+    {
+     "inst": "tazo-labs",
+     "raw": "Tazo Labs",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "bolna",
+     "raw": "Bolna",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. First and last author affiliations verified. Only explicitly printed countries/cities used; no existing headquarters inherited. Country-only attribution has no city coordinate."
+  },
+  "source-level-av-counterfactual": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 3,
+   "institutions": [
+    {
+     "inst": "sogang-university",
+     "raw": "Sogang University",
+     "unit": null,
+     "country": "KR",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": "Republic of Korea",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF v1 page 1 visually checked. First and last author affiliations verified. Only explicitly printed countries/cities used; no existing headquarters inherited. Country-only attribution has no city coordinate."
   }
  },
  "models": {
@@ -36458,6 +36604,27 @@
    "evidence_url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-omni-flash",
    "evidence_quote": "The inference service provider of the qwen3-omni-flash model is Alibaba Cloud Model Studio.",
    "note": "Official model documentation identifies audio input and speech output. BAEmpEval Section 4 maps its Qwen3.0 table label to Qwen-3-Omni-Flash; the API snapshot is not stated. Builder identity verified on its own official source on 2026-12-16. No builder location is printed in the inspected source; no headquarters location inferred."
+  },
+  "nemotron-3-nano-omni-30b-a3b-reasoning-bf16": {
+   "status": "partial",
+   "verified": "confirmed",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "nvidia",
+     "unit": null,
+     "raw": "NVIDIA",
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "evidence_quote": "NVIDIA Nemotron 3 Nano Omni was developed by NVIDIA as part of the Nemotron model family.",
+   "note": "Official model card checked 2026-12-19: video/audio/image/text input and text output; BF16 Reasoning release distinguished from FP8/NVFP4. MMAX-ja disables thinking. No builder location is printed in the inspected description; no headquarters inferred."
   }
  }
 }
