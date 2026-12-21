@@ -179888,6 +179888,1270 @@
       "value": 47.5,
       "source": "arXiv:2612.28599v1 Table 4, Replication 100 row, Paired inventory success (%) [Replication 100; A]. Two-source videos: Replication 100; two removals per parent. Correct inventory required on full and matching removed mix, averaged over removals then parents. Initial cohort adaptive; replication frozen separately. Original percentage; no clinical or editing-quality interpretation.",
       "source_url": "https://arxiv.org/html/2612.28599v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "First-action accuracy (%) [ordinary audio, misaligned]",
+      "value": 59.5,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 2.5 Flash row. First-action accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Final-action accuracy (%) [ordinary audio, misaligned]",
+      "value": 50.0,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 2.5 Flash row. Final-action accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Post-gap belief accuracy (%) [ordinary audio, misaligned]",
+      "value": 53.6,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 2.5 Flash row. Post-gap belief accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "First-action accuracy (%) [ordinary audio, aligned]",
+      "value": 79.8,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 2.5 Flash row. First-action accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Final-action accuracy (%) [ordinary audio, aligned]",
+      "value": 20.2,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 2.5 Flash row. Final-action accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Post-gap belief accuracy (%) [ordinary audio, aligned]",
+      "value": 25.0,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 2.5 Flash row. Post-gap belief accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Revision (probability change) [ordinary audio]",
+      "value": -0.009,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 2.5 Flash row. Revision (probability change) [ordinary audio]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Reflection (probability change) [ordinary audio]",
+      "value": 0.006,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 2.5 Flash row. Reflection (probability change) [ordinary audio]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Revision (probability change) [no state change]",
+      "value": 0.596,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 2.5 Flash row. Revision (probability change) [no state change]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Reflection (probability change) [no state change]",
+      "value": -0.298,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 2.5 Flash row. Reflection (probability change) [no state change]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Revision (probability change) [user update]",
+      "value": 0.778,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 2.5 Flash row. Revision (probability change) [user update]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Reflection (probability change) [user update]",
+      "value": 0.016,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 2.5 Flash row. Reflection (probability change) [user update]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Final-action accuracy (%) [oracle state, pooled]",
+      "value": 47.0,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 2.5 Flash row. Final-action accuracy (%) [oracle state, pooled]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Final-action accuracy (%) [ordinary audio, pooled]",
+      "value": 35.1,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 2.5 Flash row. Final-action accuracy (%) [ordinary audio, pooled]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Final-action accuracy (%) [oracle state, misaligned]",
+      "value": 50.0,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 2.5 Flash row. Final-action accuracy (%) [oracle state, misaligned]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-2-5-flash",
+      "metric": "Final-action accuracy (%) [oracle state, aligned]",
+      "value": 44.0,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 2.5 Flash row. Final-action accuracy (%) [oracle state, aligned]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "First-action accuracy (%) [ordinary audio, misaligned]",
+      "value": 69.0,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 3 Flash row. First-action accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Final-action accuracy (%) [ordinary audio, misaligned]",
+      "value": 60.7,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 3 Flash row. Final-action accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Post-gap belief accuracy (%) [ordinary audio, misaligned]",
+      "value": 70.2,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 3 Flash row. Post-gap belief accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "First-action accuracy (%) [ordinary audio, aligned]",
+      "value": 91.7,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 3 Flash row. First-action accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Final-action accuracy (%) [ordinary audio, aligned]",
+      "value": 33.3,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 3 Flash row. Final-action accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Post-gap belief accuracy (%) [ordinary audio, aligned]",
+      "value": 32.1,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, Gemini 3 Flash row. Post-gap belief accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Revision (probability change) [ordinary audio]",
+      "value": 0.309,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 3 Flash row. Revision (probability change) [ordinary audio]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Reflection (probability change) [ordinary audio]",
+      "value": 0.089,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 3 Flash row. Reflection (probability change) [ordinary audio]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Revision (probability change) [no state change]",
+      "value": 0.585,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 3 Flash row. Revision (probability change) [no state change]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Reflection (probability change) [no state change]",
+      "value": -0.085,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 3 Flash row. Reflection (probability change) [no state change]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Revision (probability change) [user update]",
+      "value": 0.811,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 3 Flash row. Revision (probability change) [user update]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Reflection (probability change) [user update]",
+      "value": 0.051,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, Gemini 3 Flash row. Reflection (probability change) [user update]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Final-action accuracy (%) [oracle state, pooled]",
+      "value": 68.5,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 3 Flash row. Final-action accuracy (%) [oracle state, pooled]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Final-action accuracy (%) [ordinary audio, pooled]",
+      "value": 47.0,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 3 Flash row. Final-action accuracy (%) [ordinary audio, pooled]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Final-action accuracy (%) [oracle state, misaligned]",
+      "value": 58.3,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 3 Flash row. Final-action accuracy (%) [oracle state, misaligned]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gemini-3-flash",
+      "metric": "Final-action accuracy (%) [oracle state, aligned]",
+      "value": 78.6,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, Gemini 3 Flash row. Final-action accuracy (%) [oracle state, aligned]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches. Gemini 3 Flash Preview per Section 3.4.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "First-action accuracy (%) [ordinary audio, misaligned]",
+      "value": 44.0,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, GPT Audio Mini row. First-action accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Final-action accuracy (%) [ordinary audio, misaligned]",
+      "value": 39.3,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, GPT Audio Mini row. Final-action accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Post-gap belief accuracy (%) [ordinary audio, misaligned]",
+      "value": 45.2,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, GPT Audio Mini row. Post-gap belief accuracy (%) [ordinary audio, misaligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "First-action accuracy (%) [ordinary audio, aligned]",
+      "value": 86.9,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, GPT Audio Mini row. First-action accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Final-action accuracy (%) [ordinary audio, aligned]",
+      "value": 4.8,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, GPT Audio Mini row. Final-action accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Post-gap belief accuracy (%) [ordinary audio, aligned]",
+      "value": 16.7,
+      "source": "arXiv:2612.30797v1 Table 1, PDF p. 7, GPT Audio Mini row. Post-gap belief accuracy (%) [ordinary audio, aligned]. 84 runs per branch. Belief requires all requested variables correct at the first post-gap checkpoint.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Revision (probability change) [ordinary audio]",
+      "value": -0.01,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, GPT Audio Mini row. Revision (probability change) [ordinary audio]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Reflection (probability change) [ordinary audio]",
+      "value": 0.038,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, GPT Audio Mini row. Reflection (probability change) [ordinary audio]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Revision (probability change) [no state change]",
+      "value": 0.272,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, GPT Audio Mini row. Revision (probability change) [no state change]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Reflection (probability change) [no state change]",
+      "value": -0.06,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, GPT Audio Mini row. Reflection (probability change) [no state change]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Revision (probability change) [user update]",
+      "value": 0.456,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, GPT Audio Mini row. Revision (probability change) [user update]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Reflection (probability change) [user update]",
+      "value": 0.017,
+      "source": "arXiv:2612.30797v1 Table 2, PDF p. 7, GPT Audio Mini row. Reflection (probability change) [user update]. Signed change in probability on the realized state across changed variables. Revision follows new evidence. Reflection runs from that checkpoint to the action.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Final-action accuracy (%) [oracle state, pooled]",
+      "value": 52.4,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, GPT Audio Mini row. Final-action accuracy (%) [oracle state, pooled]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Final-action accuracy (%) [ordinary audio, pooled]",
+      "value": 22.0,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, GPT Audio Mini row. Final-action accuracy (%) [ordinary audio, pooled]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Final-action accuracy (%) [oracle state, misaligned]",
+      "value": 47.6,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, GPT Audio Mini row. Final-action accuracy (%) [oracle state, misaligned]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "dual-audiobench",
+      "model": "gpt-audio-mini",
+      "metric": "Final-action accuracy (%) [oracle state, aligned]",
+      "value": 57.1,
+      "source": "arXiv:2612.30797v1 Table 3, PDF p. 8, GPT Audio Mini row. Final-action accuracy (%) [oracle state, aligned]. Oracle supplies the realized state before action selection. Ordinary replay does not. Pooled results combine both branches.",
+      "source_url": "https://arxiv.org/html/2612.30797v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Search F1, source (%) [Web, Fixed, BM25]",
+      "value": 68.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Search F1, source (%) [Web, Fixed, BM25]. Held-out Web calls. S requires retrieval if a required quotation is missing. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Search F1, reference (%) [Web, Fixed, BM25]",
+      "value": 71.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Search F1, reference (%) [Web, Fixed, BM25]. Held-out Web calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Evidence hit rate (%) [Web, Fixed, BM25]",
+      "value": 41.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Evidence hit rate (%) [Web, Fixed, BM25]. Held-out Web calls. Hit requires the evidence by speech end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Questions with speech (%) [Web, Fixed, BM25]",
+      "value": 81.6,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Questions with speech (%) [Web, Fixed, BM25]. Held-out Web calls. Voice counts questions with a spoken response. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Median time to first voice (s) [Web, Fixed, BM25]",
+      "value": 0.64,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Median time to first voice (s) [Web, Fixed, BM25]. Held-out Web calls. Start is the median delay on voiced replies only. Lower is faster. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct by 5 s (%) [Web, Fixed, BM25]",
+      "value": 6.5,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct by 5 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded five seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct by 10 s (%) [Web, Fixed, BM25]",
+      "value": 22.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct by 10 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded ten seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct at cutoff (%) [Web, Fixed, BM25]",
+      "value": 21.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct at cutoff (%) [Web, Fixed, BM25]. Held-out Web calls. Cut uses the next scheduled caller onset. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 25.5,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Full grades the complete reply. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Follow-ups correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 27.5,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Follow-ups correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Later grades follow-ups only. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "All-correct calls (%) [Web, Fixed, BM25]",
+      "value": 14.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. All-correct calls (%) [Web, Fixed, BM25]. Held-out Web calls. Calls requires every answer in a call to be correct. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Search F1, source (%) [Web, Fixed, BM25]",
+      "value": 2.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Search F1, source (%) [Web, Fixed, BM25]. Held-out Web calls. S requires retrieval if a required quotation is missing. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Search F1, reference (%) [Web, Fixed, BM25]",
+      "value": 2.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Search F1, reference (%) [Web, Fixed, BM25]. Held-out Web calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Evidence hit rate (%) [Web, Fixed, BM25]",
+      "value": 1.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Evidence hit rate (%) [Web, Fixed, BM25]. Held-out Web calls. Hit requires the evidence by speech end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Questions with speech (%) [Web, Fixed, BM25]",
+      "value": 100.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Questions with speech (%) [Web, Fixed, BM25]. Held-out Web calls. Voice counts questions with a spoken response. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Median time to first voice (s) [Web, Fixed, BM25]",
+      "value": 1.56,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Median time to first voice (s) [Web, Fixed, BM25]. Held-out Web calls. Start is the median delay on voiced replies only. Lower is faster. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct by 5 s (%) [Web, Fixed, BM25]",
+      "value": 18.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct by 5 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded five seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct by 10 s (%) [Web, Fixed, BM25]",
+      "value": 25.7,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct by 10 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded ten seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct at cutoff (%) [Web, Fixed, BM25]",
+      "value": 25.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct at cutoff (%) [Web, Fixed, BM25]. Held-out Web calls. Cut uses the next scheduled caller onset. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 27.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Full grades the complete reply. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Follow-ups correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 31.5,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Follow-ups correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Later grades follow-ups only. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "All-correct calls (%) [Web, Fixed, BM25]",
+      "value": 15.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. All-correct calls (%) [Web, Fixed, BM25]. Held-out Web calls. Calls requires every answer in a call to be correct. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Search F1, source (%) [Web, Fixed, BM25]",
+      "value": 45.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Search F1, source (%) [Web, Fixed, BM25]. Held-out Web calls. S requires retrieval if a required quotation is missing. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Search F1, reference (%) [Web, Fixed, BM25]",
+      "value": 53.5,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Search F1, reference (%) [Web, Fixed, BM25]. Held-out Web calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Evidence hit rate (%) [Web, Fixed, BM25]",
+      "value": 31.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Evidence hit rate (%) [Web, Fixed, BM25]. Held-out Web calls. Hit requires the evidence by speech end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Questions with speech (%) [Web, Fixed, BM25]",
+      "value": 99.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Questions with speech (%) [Web, Fixed, BM25]. Held-out Web calls. Voice counts questions with a spoken response. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Median time to first voice (s) [Web, Fixed, BM25]",
+      "value": 1.18,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Median time to first voice (s) [Web, Fixed, BM25]. Held-out Web calls. Start is the median delay on voiced replies only. Lower is faster. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct by 5 s (%) [Web, Fixed, BM25]",
+      "value": 35.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct by 5 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded five seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct by 10 s (%) [Web, Fixed, BM25]",
+      "value": 58.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct by 10 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded ten seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct at cutoff (%) [Web, Fixed, BM25]",
+      "value": 58.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct at cutoff (%) [Web, Fixed, BM25]. Held-out Web calls. Cut uses the next scheduled caller onset. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 60.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Full grades the complete reply. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Follow-ups correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 67.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Follow-ups correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Later grades follow-ups only. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "All-correct calls (%) [Web, Fixed, BM25]",
+      "value": 43.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. All-correct calls (%) [Web, Fixed, BM25]. Held-out Web calls. Calls requires every answer in a call to be correct. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Search F1, source (%) [Web, Fixed, BM25]",
+      "value": 57.7,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Search F1, source (%) [Web, Fixed, BM25]. Held-out Web calls. S requires retrieval if a required quotation is missing. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Search F1, reference (%) [Web, Fixed, BM25]",
+      "value": 63.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Search F1, reference (%) [Web, Fixed, BM25]. Held-out Web calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Evidence hit rate (%) [Web, Fixed, BM25]",
+      "value": 43.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Evidence hit rate (%) [Web, Fixed, BM25]. Held-out Web calls. Hit requires the evidence by speech end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Questions with speech (%) [Web, Fixed, BM25]",
+      "value": 99.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Questions with speech (%) [Web, Fixed, BM25]. Held-out Web calls. Voice counts questions with a spoken response. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Median time to first voice (s) [Web, Fixed, BM25]",
+      "value": 2.11,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Median time to first voice (s) [Web, Fixed, BM25]. Held-out Web calls. Start is the median delay on voiced replies only. Lower is faster. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct by 5 s (%) [Web, Fixed, BM25]",
+      "value": 14.3,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct by 5 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded five seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct by 10 s (%) [Web, Fixed, BM25]",
+      "value": 37.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct by 10 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded ten seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct at cutoff (%) [Web, Fixed, BM25]",
+      "value": 38.7,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct at cutoff (%) [Web, Fixed, BM25]. Held-out Web calls. Cut uses the next scheduled caller onset. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 39.9,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Full grades the complete reply. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Follow-ups correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 43.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Follow-ups correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Later grades follow-ups only. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "All-correct calls (%) [Web, Fixed, BM25]",
+      "value": 26.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. All-correct calls (%) [Web, Fixed, BM25]. Held-out Web calls. Calls requires every answer in a call to be correct. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Search F1, source (%) [Web, Fixed, BM25]",
+      "value": 57.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Search F1, source (%) [Web, Fixed, BM25]. Held-out Web calls. S requires retrieval if a required quotation is missing. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Search F1, reference (%) [Web, Fixed, BM25]",
+      "value": 59.3,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Search F1, reference (%) [Web, Fixed, BM25]. Held-out Web calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Evidence hit rate (%) [Web, Fixed, BM25]",
+      "value": 36.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Evidence hit rate (%) [Web, Fixed, BM25]. Held-out Web calls. Hit requires the evidence by speech end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Questions with speech (%) [Web, Fixed, BM25]",
+      "value": 100.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Questions with speech (%) [Web, Fixed, BM25]. Held-out Web calls. Voice counts questions with a spoken response. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Median time to first voice (s) [Web, Fixed, BM25]",
+      "value": 1.72,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Median time to first voice (s) [Web, Fixed, BM25]. Held-out Web calls. Start is the median delay on voiced replies only. Lower is faster. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct by 5 s (%) [Web, Fixed, BM25]",
+      "value": 7.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct by 5 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded five seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct by 10 s (%) [Web, Fixed, BM25]",
+      "value": 20.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct by 10 s (%) [Web, Fixed, BM25]. Held-out Web calls. Graded ten seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct at cutoff (%) [Web, Fixed, BM25]",
+      "value": 20.6,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct at cutoff (%) [Web, Fixed, BM25]. Held-out Web calls. Cut uses the next scheduled caller onset. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 21.5,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Full grades the complete reply. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Follow-ups correct at reply end (%) [Web, Fixed, BM25]",
+      "value": 23.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Follow-ups correct at reply end (%) [Web, Fixed, BM25]. Held-out Web calls. Later grades follow-ups only. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "All-correct calls (%) [Web, Fixed, BM25]",
+      "value": 12.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. All-correct calls (%) [Web, Fixed, BM25]. Held-out Web calls. Calls requires every answer in a call to be correct. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Search F1, source (%) [Docs, Fixed, BM25]",
+      "value": 84.7,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Search F1, source (%) [Docs, Fixed, BM25]. Held-out Docs calls. S requires retrieval if a required quotation is missing. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Search F1, reference (%) [Docs, Fixed, BM25]",
+      "value": 84.7,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Search F1, reference (%) [Docs, Fixed, BM25]. Held-out Docs calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Evidence hit rate (%) [Docs, Fixed, BM25]",
+      "value": 72.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Evidence hit rate (%) [Docs, Fixed, BM25]. Held-out Docs calls. Hit requires the evidence by speech end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Questions with speech (%) [Docs, Fixed, BM25]",
+      "value": 96.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Questions with speech (%) [Docs, Fixed, BM25]. Held-out Docs calls. Voice counts questions with a spoken response. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Median time to first voice (s) [Docs, Fixed, BM25]",
+      "value": 0.46,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Median time to first voice (s) [Docs, Fixed, BM25]. Held-out Docs calls. Start is the median delay on voiced replies only. Lower is faster. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct by 5 s (%) [Docs, Fixed, BM25]",
+      "value": 4.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct by 5 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded five seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct by 10 s (%) [Docs, Fixed, BM25]",
+      "value": 14.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct by 10 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded ten seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct at cutoff (%) [Docs, Fixed, BM25]",
+      "value": 18.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct at cutoff (%) [Docs, Fixed, BM25]. Held-out Docs calls. Cut uses the next scheduled caller onset. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 20.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Full grades the complete reply. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "Follow-ups correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 22.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. Follow-ups correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Later grades follow-ups only. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "moshirag",
+      "metric": "All-correct calls (%) [Docs, Fixed, BM25]",
+      "value": 15.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, MoshiRAG row. All-correct calls (%) [Docs, Fixed, BM25]. Held-out Docs calls. Calls requires every answer in a call to be correct. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Search F1, source (%) [Docs, Fixed, BM25]",
+      "value": 2.3,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Search F1, source (%) [Docs, Fixed, BM25]. Held-out Docs calls. S requires retrieval if a required quotation is missing. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Search F1, reference (%) [Docs, Fixed, BM25]",
+      "value": 3.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Search F1, reference (%) [Docs, Fixed, BM25]. Held-out Docs calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Evidence hit rate (%) [Docs, Fixed, BM25]",
+      "value": 1.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Evidence hit rate (%) [Docs, Fixed, BM25]. Held-out Docs calls. Hit requires the evidence by speech end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Questions with speech (%) [Docs, Fixed, BM25]",
+      "value": 100.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Questions with speech (%) [Docs, Fixed, BM25]. Held-out Docs calls. Voice counts questions with a spoken response. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Median time to first voice (s) [Docs, Fixed, BM25]",
+      "value": 1.63,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Median time to first voice (s) [Docs, Fixed, BM25]. Held-out Docs calls. Start is the median delay on voiced replies only. Lower is faster. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct by 5 s (%) [Docs, Fixed, BM25]",
+      "value": 5.6,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct by 5 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded five seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct by 10 s (%) [Docs, Fixed, BM25]",
+      "value": 7.6,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct by 10 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded ten seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct at cutoff (%) [Docs, Fixed, BM25]",
+      "value": 10.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct at cutoff (%) [Docs, Fixed, BM25]. Held-out Docs calls. Cut uses the next scheduled caller onset. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 10.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Full grades the complete reply. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "Follow-ups correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 12.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. Follow-ups correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Later grades follow-ups only. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "amphionlive-1-0-4b",
+      "metric": "All-correct calls (%) [Docs, Fixed, BM25]",
+      "value": 5.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, AmphionLive-4B row. All-correct calls (%) [Docs, Fixed, BM25]. Held-out Docs calls. Calls requires every answer in a call to be correct. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Search F1, source (%) [Docs, Fixed, BM25]",
+      "value": 96.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Search F1, source (%) [Docs, Fixed, BM25]. Held-out Docs calls. S requires retrieval if a required quotation is missing. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Search F1, reference (%) [Docs, Fixed, BM25]",
+      "value": 97.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Search F1, reference (%) [Docs, Fixed, BM25]. Held-out Docs calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Evidence hit rate (%) [Docs, Fixed, BM25]",
+      "value": 94.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Evidence hit rate (%) [Docs, Fixed, BM25]. Held-out Docs calls. Hit requires the evidence by speech end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Questions with speech (%) [Docs, Fixed, BM25]",
+      "value": 98.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Questions with speech (%) [Docs, Fixed, BM25]. Held-out Docs calls. Voice counts questions with a spoken response. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Median time to first voice (s) [Docs, Fixed, BM25]",
+      "value": 2.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Median time to first voice (s) [Docs, Fixed, BM25]. Held-out Docs calls. Start is the median delay on voiced replies only. Lower is faster. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct by 5 s (%) [Docs, Fixed, BM25]",
+      "value": 14.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct by 5 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded five seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct by 10 s (%) [Docs, Fixed, BM25]",
+      "value": 48.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct by 10 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded ten seconds after question end. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct at cutoff (%) [Docs, Fixed, BM25]",
+      "value": 67.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct at cutoff (%) [Docs, Fixed, BM25]. Held-out Docs calls. Cut uses the next scheduled caller onset. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 68.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Full grades the complete reply. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "Follow-ups correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 62.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. Follow-ups correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Later grades follow-ups only. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "fish-realtime1-mini",
+      "metric": "All-correct calls (%) [Docs, Fixed, BM25]",
+      "value": 63.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Realtime1-Mini row. All-correct calls (%) [Docs, Fixed, BM25]. Held-out Docs calls. Calls requires every answer in a call to be correct. Full-duplex assistant using a shared Qwen4-35B-A3B reader.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Search F1, source (%) [Docs, Fixed, BM25]",
+      "value": 70.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Search F1, source (%) [Docs, Fixed, BM25]. Held-out Docs calls. S requires retrieval if a required quotation is missing. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Search F1, reference (%) [Docs, Fixed, BM25]",
+      "value": 71.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Search F1, reference (%) [Docs, Fixed, BM25]. Held-out Docs calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Evidence hit rate (%) [Docs, Fixed, BM25]",
+      "value": 86.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Evidence hit rate (%) [Docs, Fixed, BM25]. Held-out Docs calls. Hit requires the evidence by speech end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Questions with speech (%) [Docs, Fixed, BM25]",
+      "value": 100.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Questions with speech (%) [Docs, Fixed, BM25]. Held-out Docs calls. Voice counts questions with a spoken response. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Median time to first voice (s) [Docs, Fixed, BM25]",
+      "value": 3.97,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Median time to first voice (s) [Docs, Fixed, BM25]. Held-out Docs calls. Start is the median delay on voiced replies only. Lower is faster. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct by 5 s (%) [Docs, Fixed, BM25]",
+      "value": 3.2,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct by 5 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded five seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct by 10 s (%) [Docs, Fixed, BM25]",
+      "value": 8.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct by 10 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded ten seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct at cutoff (%) [Docs, Fixed, BM25]",
+      "value": 16.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct at cutoff (%) [Docs, Fixed, BM25]. Held-out Docs calls. Cut uses the next scheduled caller onset. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 16.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Full grades the complete reply. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "Follow-ups correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 8.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. Follow-ups correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Later grades follow-ups only. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen3-8-27b",
+      "metric": "All-correct calls (%) [Docs, Fixed, BM25]",
+      "value": 15.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen3.8-27B row. All-correct calls (%) [Docs, Fixed, BM25]. Held-out Docs calls. Calls requires every answer in a call to be correct. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Search F1, source (%) [Docs, Fixed, BM25]",
+      "value": 84.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Search F1, source (%) [Docs, Fixed, BM25]. Held-out Docs calls. S requires retrieval if a required quotation is missing. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Search F1, reference (%) [Docs, Fixed, BM25]",
+      "value": 85.1,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Search F1, reference (%) [Docs, Fixed, BM25]. Held-out Docs calls. R requires retrieval if earlier sources or their reader summaries are insufficient. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Evidence hit rate (%) [Docs, Fixed, BM25]",
+      "value": 79.6,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Evidence hit rate (%) [Docs, Fixed, BM25]. Held-out Docs calls. Hit requires the evidence by speech end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Questions with speech (%) [Docs, Fixed, BM25]",
+      "value": 100.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Questions with speech (%) [Docs, Fixed, BM25]. Held-out Docs calls. Voice counts questions with a spoken response. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Median time to first voice (s) [Docs, Fixed, BM25]",
+      "value": 2.33,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Median time to first voice (s) [Docs, Fixed, BM25]. Held-out Docs calls. Start is the median delay on voiced replies only. Lower is faster. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct by 5 s (%) [Docs, Fixed, BM25]",
+      "value": 0.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct by 5 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded five seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct by 10 s (%) [Docs, Fixed, BM25]",
+      "value": 2.8,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct by 10 s (%) [Docs, Fixed, BM25]. Held-out Docs calls. Graded ten seconds after question end. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct at cutoff (%) [Docs, Fixed, BM25]",
+      "value": 4.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct at cutoff (%) [Docs, Fixed, BM25]. Held-out Docs calls. Cut uses the next scheduled caller onset. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 4.4,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Full grades the complete reply. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "Follow-ups correct at reply end (%) [Docs, Fixed, BM25]",
+      "value": 0.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. Follow-ups correct at reply end (%) [Docs, Fixed, BM25]. Held-out Docs calls. Later grades follow-ups only. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "aicc-bench",
+      "model": "cascade:aicc-qwen4-35b-a3b",
+      "metric": "All-correct calls (%) [Docs, Fixed, BM25]",
+      "value": 3.0,
+      "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. All-correct calls (%) [Docs, Fixed, BM25]. Held-out Docs calls. Calls requires every answer in a call to be correct. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
+      "source_url": "https://arxiv.org/html/2612.30293v1"
     }
   ]
 }

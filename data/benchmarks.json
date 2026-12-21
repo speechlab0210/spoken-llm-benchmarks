@@ -14538,6 +14538,70 @@
       ],
       "summary": "A source-removal protocol tests whether audio-visual judgments track the soundtrack when one sound is removed while the video and other sounds remain fixed; separate cohorts test candidate inventories for editing.",
       "note": "Thirteen cells cover Qwen3-Omni-30B-A3B-Instruct in Tables 2–4. A is native audio and F+A adds unchanged video; the embedded video soundtrack is disabled. Other evaluated interfaces only see waveform/spectrogram images, so their results are not imported as native hearing. Yes rates are pair-weighted over 636 pairs; sensitivity and unrelated-caption controls are clip-weighted over 300 parents. These estimands must not be subtracted interchangeably. Inventory success requires correct source status in both full and removed mixtures; 50- and 100-video cohorts stay separate. The 50-video design was adaptive, followed by a frozen independent replication. Source stems are nonpublic; constructed removals lack an independent human audibility study, and paired mixes are not loudness-matched. No audio synthesis or completed edits were tested. An IEEE copyright footer is not verified acceptance evidence. Sogang University, Republic of Korea is printed, but no city."
+    },
+    {
+      "id": "dual-audiobench",
+      "name": "DUAL-AudioBench",
+      "full_title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+      "arxiv_id": "2612.30797",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.30797",
+      "code": "https://github.com/seun829/DUAL-AudioBench",
+      "data": "https://github.com/seun829/DUAL-AudioBench",
+      "categories": [
+        "voice-agent",
+        "dialogue"
+      ],
+      "tasks": [
+        "choose an action before a pause",
+        "update beliefs after the caller returns",
+        "act on the resulting state"
+      ],
+      "size": "84 scenarios in 42 matched pairs across 14 domains. Two runs per scenario and condition, 4,368 trajectories in total.",
+      "io": "turn-based synthetic speech replay → state probabilities and action choices",
+      "metrics": [
+        "First and final action accuracy (%)",
+        "Post-gap belief accuracy (%)",
+        "Revision and reflection (signed probability changes)"
+      ],
+      "summary": "Did a requested change go through while the caller was away? One early clue differs between paired calls. The simulator executes the agent’s first action, then tests what the agent believes and does when the same caller returns.",
+      "note": "Table 1 separates the two clue branches. The aligned clue implies success only if the initial action was correct. Belief accuracy requires every requested state variable to be correct. Table 2 reports signed changes in probability, pooled over changed variables. Table 3 compares ordinary replay with an explicit statement of the hidden state. The paper uses Gemini 3 Flash Preview. Synthetic turns have fixed boundaries. Speech generation is outside the test."
+    },
+    {
+      "id": "aicc-bench",
+      "name": "AICC Bench",
+      "full_title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+      "arxiv_id": "2612.30293",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30293",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "spoken-qa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "tasks": [
+        "decide when to search",
+        "reuse evidence from earlier searches",
+        "deliver a correct spoken answer by a deadline"
+      ],
+      "size": "1,092 scripted calls. The held-out set contains 732 Web calls and 200 Docs calls with 1,610 questions.",
+      "io": "full-duplex English calls and a searchable index → search decisions and spoken replies",
+      "metrics": [
+        "Source and reference search F1 (%)",
+        "Evidence hit and voice rates (%)",
+        "Median speech onset (s)",
+        "Answer accuracy by deadline (%)",
+        "All-correct calls (%)"
+      ],
+      "summary": "A follow-up question can require a fresh search in one conversation and none in another. The benchmark tracks what each assistant has already retrieved and when the caller actually hears a correct answer.",
+      "note": "Table 3 uses held-out calls, fixed caller timing and BM25. Web and Docs have separate indexes. Start measures the first sound on voiced replies. Cut scores answers by the next scheduled caller turn. Full scores them at reply end. Later covers follow-ups only. The three full-duplex assistants share a Qwen4-35B-A3B reader. The two streaming cascades have separate system records. The author announces a release but provides no verified download link in this version."
     }
   ]
 }

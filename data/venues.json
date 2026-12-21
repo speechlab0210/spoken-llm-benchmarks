@@ -251,6 +251,13 @@
    "full": "Speech and Audio Language Models Workshop",
    "kind": "workshop",
    "community": "speech"
+  },
+  {
+   "id": "iab",
+   "name": "IAB",
+   "full": "Interpreting Agent Behavior: Human-Centered Interpretation for Understanding Agents, Humans, and Interaction",
+   "kind": "workshop",
+   "community": "ml"
   }
  ],
  "benchmarks": {
@@ -12931,6 +12938,54 @@
    "cross_checked": null,
    "check_note": "PDF and arXiv source reviewed. Venue probe found no venue evidence for Omni-PsyBench; MMAX-ja query reached HTTP 429, then all remaining probes stopped. Copyright and template text are not proof of acceptance.",
    "checked_at": "2026-12-19"
+  },
+  "dual-audiobench": {
+   "status": "accepted",
+   "venue": "iab",
+   "venue_name_raw": "2026 NeurIPS IAB",
+   "venue_full": "Interpreting Agent Behavior: Human-Centered Interpretation for Understanding Agents, Humans, and Interaction",
+   "year": "2026",
+   "kind": "workshop",
+   "track": null,
+   "parent_venue": "NeurIPS 2026",
+   "display": "IAB 2026",
+   "evidence": "workshop_program",
+   "evidence_raw": "workshop_program",
+   "evidence_url": "https://iab-agents.github.io/accepted-papers/",
+   "evidence_quote": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+   "doi": null,
+   "confidence": "high",
+   "verified": "confirmed",
+   "publishable": true,
+   "note": "Checked 2026-12-22. The IAB workshop lists this paper as IAB-029. The record establishes workshop acceptance only.",
+   "check_url": "https://arxiv.org/abs/2612.30797",
+   "cross_checked": "https://arxiv.org/abs/2612.30797",
+   "check_note": "The workshop list matches the title and all three authors. The arXiv comment names NeurIPS IAB and the first page names the workshop.",
+   "checked_at": "2026-12-22"
+  },
+  "aicc-bench": {
+   "status": "preprint",
+   "venue": null,
+   "venue_name_raw": null,
+   "venue_full": null,
+   "year": null,
+   "kind": null,
+   "track": null,
+   "parent_venue": null,
+   "display": null,
+   "evidence": "arxiv",
+   "evidence_raw": "arxiv",
+   "evidence_url": "https://arxiv.org/abs/2612.30293",
+   "evidence_quote": null,
+   "doi": null,
+   "confidence": "high",
+   "verified": "cannot_verify",
+   "publishable": false,
+   "note": "Checked 2026-12-22. No official acceptance or proceedings entry verified.",
+   "check_url": "https://arxiv.org/abs/2612.30293",
+   "cross_checked": null,
+   "check_note": "The v1 paper and abstract page supply no confirmed venue. The first automated venue lookup reached a rate limit, so no further batch lookups were made.",
+   "checked_at": "2026-12-22"
   }
  }
 }
