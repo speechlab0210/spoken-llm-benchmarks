@@ -1,9 +1,57 @@
 {
-  "fetched_at": "2026-12-20T22:35:53Z",
+  "fetched_at": "2026-12-21T22:37:09Z",
   "window_days": 10,
   "scanned": 96,
-  "flagged_today": 0,
+  "flagged_today": 3,
   "candidates": [
+    {
+      "id": "2612.30797",
+      "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+      "abstract": "A voice agent files a booking change, the call pauses, and the caller returns ten minutes later. Nothing said aloud reveals whether the change went through. The agent has to derive it from the action it took, the time that passed, and what the caller now reports. Existing audio benchmarks score the endpoint, where a stale belief paired with a lucky action is indistinguishable from a correct inference. We introduce DUAL-AudioBench, a novel turn-based audio-replay benchmark of 84 scenarios in 42 matched pairs across 14 domains. The two branches of a pair, aligned and misaligned, differ in one early fact that changes the hidden outcome while the post-gap words and the action menus stay fixed. We score both the agent's state probabilities and chosen action. Across 4,368 trajectories with three audio-capable models the failure is asymmetric. On the misaligned clue branch, where the intended process fails under the correct pre-gap action, final-action accuracy is 39.3 to 60.7%. On the aligned clue branch, where it succeeds under that action, and the correct move is simply to close the request, accuracy collapses to 4.8 to 33.3%. These agents notice trouble and cannot conclude that the absence of trouble means the work is done. Two of the three show essentially no positive belief revision toward the state that actually holds after hearing the resumed evidence, and the third moves 0.309. Supplying the realized state in plain language lifts aligned-branch accuracy to 44.0 to 78.6%, showing that mistaken state inference explains much of the failure. However, even with the state provided, two models remain no better than a constant-action baseline, indicating an additional difficulty in mapping state to action. We therefore compare performance against baselines computed from each model's realized trajectories.",
+      "published": "2026-12-16T04:07:37Z",
+      "authors": [
+        "Seungho Lee",
+        "Aayush Singh",
+        "Arjun Bahuguna"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.30797",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.30293",
+      "title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+      "abstract": "Two voice assistants can make opposite search decisions on the same follow-up and both be right. They can also start speaking at the same time and deliver the answer seconds apart. We introduce AICC Bench, a full-duplex dialogue benchmark that tracks the evidence available at each search decision and scores the answer heard by each deadline. Its 1,092 scripted English calls span web queries and six software products. For the same web follow-ups across different retrieval histories, one more search raises a text reader's accuracy by 36 percentage points when earlier results lack the required evidence and by less than one point when they contain it. Yet each of three full-duplex assistants skips retrieval on over a fifth of web questions with missing evidence. Pooling the three assistants' replies across both collections, we find that only half of the correct answers arrive within five seconds of question end, even though over three quarters of the late replies begin by two seconds. AICC Bench reveals when another search can help and when a prompt reply still leaves the caller waiting.",
+      "published": "2026-12-18T08:29:32Z",
+      "authors": [
+        "Sungguk Cha"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.30293",
+      "score": 33,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.30247",
+      "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+      "abstract": "We present COMUS, an end-to-end conversational multi-talker S2ST framework that jointly models speaker-attributed translation and speaker-consistent speech generation leveraging full conversational context. Built on Qwen3-Omni, COMUS adapts the Thinker to autoregressively predict a single stream of text, speaker-label, and BiCodec speech tokens, replacing the original multi-token speech-generation module. Specifically, given the entire recording, COMUS predicts speaker profile tokens for each speaker alongside semantic tokens tagged with speaker labels, indicating speaker turns within a single autoregressive generation process. To provide the required supervision, we construct SODA-SoulX, comprising approximately 26K hours of paired speaker-consistent conversational speech across English and Chinese. Experiments on real conversational datasets, including AMI and AliMeeting, demonstrate that COMUS achieves speaker-attributed ASR-BLEU of 31.9 and 20.4 for English-to-Chinese and Chinese-to-English translation, respectively, outperforming most of the cascaded baselines. Further evaluations show translation advantages under noise and overlapping speech. Subjective listening tests show consistent advantages of COMUS in speaker similarity, translation accuracy and conversational naturalness over most cascaded baselines.",
+      "published": "2026-12-18T07:52:02Z",
+      "authors": [
+        "Haoyuan Yang",
+        "Dongmei Wang",
+        "Yang Liu",
+        "Xiaohang Sun",
+        "Fanjie Kong",
+        "Zhu Liu",
+        "Rohith Mysore Vijaya Kumar",
+        "Yuzong Liu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.30247",
+      "score": 24,
+      "status": "new — under review"
+    },
     {
       "id": "2612.28948",
       "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
@@ -1034,62 +1082,6 @@
       "url": "https://arxiv.org/abs/2612.12131",
       "score": 24,
       "status": "included — Cekura Bench: Evaluates repeated voice-agent task completion with simulated callers, stateless mock tools, deterministic argument checks and outcome judgments. Disturbances attach to conditional-script cues rather than fixed wall-clock times."
-    },
-    {
-      "id": "2612.12517",
-      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-      "abstract": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
-      "published": "2026-12-08T05:43:01Z",
-      "authors": [
-        "Jie Jin",
-        "Ziyin Ma",
-        "Min Yin",
-        "Jinyu Chen",
-        "Haigang Song",
-        "Zhaoyi Zhang",
-        "Shude Yang",
-        "Yu Yao"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.12517",
-      "score": 24,
-      "status": "reviewed — out of scope: Sophon-Realtime v2 introduces a thinking-while-speaking architecture and commitment policy evaluated on existing Big Bench Audio, VoiceBench and MMSU, not a new benchmark"
-    },
-    {
-      "id": "2612.12641",
-      "title": "Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge",
-      "abstract": "We present the UZH-CL system for the MISP 2026 Challenge on open-vocabulary, tri-modal (text, audio, and visual) query-by-example keyword spotting (QEKS). To overcome the fragility of audio-only systems in noisy environments, we replace the lightweight front-end of the official baseline with the audio and vision encoders of the Qwen3-Omni foundation model. Because the low token rate of Qwen3-Omni compresses temporal information, we introduce a learnable gated fusion module that integrates WavLM-Large features. The cross-modal matcher is optimized via a four-stage noise curriculum, culminating in a targeted out-of-vocabulary fine-tuning phase. Furthermore, we explore an alternative front-end adaptation using parameterefficient Wavelet Prompt Tuning. Evaluated on the blind Challenge Eval set, our best single model achieves an Area Under the Curve (AUC) of 0.8994 and 0.9365 on the inset and outset conditions, respectively, securing first place on the official primary ranking and demonstrating the efficacy of large-scale multimodal foundation models for keyword spotting. To support future research, our code is publicly available.",
-      "published": "2026-12-07T16:12:46Z",
-      "authors": [
-        "Lina Na",
-        "Aref Farhadipour",
-        "Teodora Vukovic",
-        "Srikanth Madikeri",
-        "Petr Motlicek",
-        "Volker Dellwo"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.12641",
-      "score": 21,
-      "status": "reviewed — out of scope: the UZH-CL submission proposes keyword-spotting methods for the existing MISP-QEKS challenge; its dedicated matcher is not a general-purpose spoken LLM"
-    },
-    {
-      "id": "2612.12661",
-      "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
-      "abstract": "In this paper, we propose cbias, an open-source toolkit for reproducible comparison of contextual biasing (CB) methods in automatic speech recognition (ASR). CB improves the recognition of context-specific words using a keyword list. However, existing CB methods are difficult to compare because studies differ in base ASR models, keyword lists, datasets, and evaluation metrics. To address this issue, cbias implements seven representative CB methods spanning four categories, with six methods supported on Whisper-large-v3 and five on Parakeet-CTC-0.6B. We evaluate these methods on LibriSpeech and Contextual Earnings-22 using shared keyword lists and common evaluation metrics. Our experiments reveal that the effectiveness of CB methods depends on the base ASR model, domain, and keyword list size. Methods that work well on LibriSpeech do not necessarily perform well on real-world earnings calls, and improvements in keyword recognition can come at the cost of substantial degradation in non-keyword recognition. Among the evaluated methods, LM shallow fusion consistently improves both overall and biased word error rates across the two ASR models and datasets. cbias also provides a unified API that enables researchers to evaluate new CB methods under the same conditions.",
-      "published": "2026-12-08T07:48:38Z",
-      "authors": [
-        "Taichi Nishimura",
-        "Murugan Rajenthiran",
-        "Clarence Dsouza",
-        "Amay Trivedi",
-        "Shota Nakada",
-        "Jihun Choi"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.12661",
-      "score": 21,
-      "status": "reviewed — out of scope: cbias standardizes contextual-biasing evaluation for Whisper and Parakeet speech recognizers, not general-purpose spoken LLMs"
     }
   ],
   "warnings": []
