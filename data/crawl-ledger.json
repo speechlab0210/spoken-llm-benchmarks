@@ -2,70 +2,82 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 499,
- "admitted": 154,
+ "admitted": 157,
  "entries": [
   {
    "id": "2612.34537",
    "title": "ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks",
    "published": "2026-12-21T11:11:12Z",
    "score": 30,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: ClockRace trains task-specific models on existing NeuroBench and event-camera tasks. Its speech task is few-shot keyword classification."
   },
   {
    "id": "2612.34134",
    "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
    "published": "2026-12-21T06:40:19Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: this study constructs a ten-dataset audio evaluation suite and compares human usability with general audio-language model performance.",
+   "catalogue_id": "audio-captcha-evaluation"
   },
   {
    "id": "2612.33372",
    "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
    "published": "2026-12-20T15:13:28Z",
    "score": 24,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: FrontierAnimation evaluates coding agents on executable animations. Audio is one source of evidence for the rendering tasks."
   },
   {
    "id": "2612.33049",
    "title": "MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models",
    "published": "2026-12-20T09:12:28Z",
    "score": 24,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: MUUNE evaluates music retrieval embeddings and their text alignment. The audio language model helps build representations and supervision."
   },
   {
    "id": "2612.32416",
    "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
    "published": "2026-12-19T17:17:49Z",
    "score": 54,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: DuplexCUA-Bench tests whether voice agents adjust work in progress when a user speaks, changes a goal or asks them to stop.",
+   "catalogue_id": "duplexcua-bench"
   },
   {
    "id": "2612.32383",
    "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
    "published": "2026-12-19T16:34:40Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: LiveAct is an agent architecture and training method tested on existing dialogue and full-duplex benchmarks, including Full-Duplex-Bench v3.0."
   },
   {
    "id": "2612.31986",
    "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
    "published": "2026-12-19T05:57:54Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: OmniStream-Bench defines separate single-turn and multi-turn spoken queries over audiovisual streams. The authors provide evaluation and data preparation code.",
+   "catalogue_id": "omnistream-bench"
   },
   {
    "id": "2612.31981",
    "title": "Can Your Large Language Model Play Rock Paper Scissors with You?",
    "published": "2026-12-19T05:53:02Z",
    "score": 24,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: D2-Omni adds streaming vision to a speech model. The study uses AVQA and Full-Duplex Bench, with rock-paper-scissors as a live demonstration."
   },
   {
    "id": "2612.31735",
    "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
    "published": "2026-12-18T23:03:23Z",
    "score": 39,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: the speech tracks of NusaBench 1.0 evaluate dedicated recognition and synthesis systems. The general tasks do not test spoken interaction with an audio language model."
   },
   {
    "id": "2612.30293",

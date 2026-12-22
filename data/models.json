@@ -1934,6 +1934,84 @@
       "name": "MiMo-V2.5-ASR + Qwen4-35B-A3B + Qwen3-TTS (AICC Bench)",
       "org": "—",
       "type": "cascade"
+    },
+    {
+      "id": "grok-voice-3-0",
+      "name": "Grok Voice 3.0",
+      "org": "xAI",
+      "type": "e2e"
+    },
+    {
+      "id": "qwen3-8-omni-flash-realtime",
+      "name": "Qwen3.8-Omni-Flash-Realtime",
+      "org": "Alibaba",
+      "type": "e2e"
+    },
+    {
+      "id": "seeduplex-realtime-speech-3-0",
+      "name": "Doubao Realtime Speech 3.0 (Seeduplex)",
+      "org": "ByteDance",
+      "type": "e2e"
+    },
+    {
+      "id": "cascade:duplexcua-cascade",
+      "name": "Qwen3-ASR-1.7B + Qwen3.8-27B + Qwen3-TTS (DuplexCUA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:duplexcua-omni",
+      "name": "Qwen3-Omni-30B + Qwen3-TTS (DuplexCUA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:duplexcua-astra",
+      "name": "GPT-Live 1.1 + GPT-6 Astra (DuplexCUA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:duplexcua-luna",
+      "name": "GPT-Live 1.1 + GPT-6 Luna (DuplexCUA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "omnistream-qwen3-omni-sft",
+      "name": "Qwen3-Omni-30B-A3B-Instruct + SFT (OmniStream)",
+      "org": "Meta / Johns Hopkins University",
+      "type": "e2e"
+    },
+    {
+      "id": "omnistream-qwen3-omni-vsft",
+      "name": "Qwen3-Omni-30B-A3B-Instruct + VSFT (OmniStream)",
+      "org": "Meta / Johns Hopkins University",
+      "type": "e2e"
+    },
+    {
+      "id": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-sft",
+      "name": "Nemotron-3-Nano-Omni-30B-A3B + SFT (OmniStream)",
+      "org": "Meta / Johns Hopkins University",
+      "type": "e2e"
+    },
+    {
+      "id": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-vsft",
+      "name": "Nemotron-3-Nano-Omni-30B-A3B + VSFT (OmniStream)",
+      "org": "Meta / Johns Hopkins University",
+      "type": "e2e"
+    },
+    {
+      "id": "omnistream-gemma-4-e4b-sft",
+      "name": "Gemma-4-E4B-it + SFT (OmniStream)",
+      "org": "Meta / Johns Hopkins University",
+      "type": "e2e"
+    },
+    {
+      "id": "omnistream-gemma-4-e4b-vsft",
+      "name": "Gemma-4-E4B-it + VSFT (OmniStream)",
+      "org": "Meta / Johns Hopkins University",
+      "type": "e2e"
     }
   ]
 }

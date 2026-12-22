@@ -181152,6 +181152,1798 @@
       "value": 3.0,
       "source": "arXiv:2612.30293v1 Table 3, PDF p. 4, Qwen4-35B-A3B row. All-correct calls (%) [Docs, Fixed, BM25]. Held-out Docs calls. Calls requires every answer in a call to be correct. Streaming MiMo-V2.5-ASR and Qwen3-TTS cascade.",
       "source_url": "https://arxiv.org/html/2612.30293v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 51.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 55.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 53.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 38.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 54.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 48.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 86.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Gemini 4 Live, stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 47.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 66.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 53.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 39.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 41.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 6.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 83.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Qwen3.8-Omni-Flash-Realtime, stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 46.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 63.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 61.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 12.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 52.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 71.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 13.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Astra), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 45.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 55.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 45.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 37.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 47.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 20.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 86.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Realtime 2.1, stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 44.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 53.2,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 46.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 36.2,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 32.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 30.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 93.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Cascade (Qwen3.8-27B), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 43.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 46.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 50.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 37.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 49.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 20.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 76.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Grok Voice 3.0, stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 37.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 56.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 43.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 4.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 45.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 60.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 3.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, GPT-Live 1.1 (Luna), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 27.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 40.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 28.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 9.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 23.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 21.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 63.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Seeduplex, stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, overall]",
+      "value": 12.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, baseline]",
+      "value": 21.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, disfluent opening]",
+      "value": 16.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, goal change]",
+      "value": 2.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, same goal]",
+      "value": 7.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, side talk or background]",
+      "value": 13.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / English, stop]",
+      "value": 16.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / English, Omni route (Qwen3-Omni-30B), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, overall]",
+      "value": 42.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, baseline]",
+      "value": 42.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, disfluent opening]",
+      "value": 46.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, goal change]",
+      "value": 41.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, same goal]",
+      "value": 36.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, side talk or background]",
+      "value": 26.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [Web / Chinese, stop]",
+      "value": 86.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Cascade (Qwen3.8-27B), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, overall]",
+      "value": 42.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, baseline]",
+      "value": 48.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, disfluent opening]",
+      "value": 50.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, goal change]",
+      "value": 31.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, same goal]",
+      "value": 47.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, side talk or background]",
+      "value": 18.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [Web / Chinese, stop]",
+      "value": 86.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Realtime 2.1, stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, overall]",
+      "value": 39.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, baseline]",
+      "value": 53.2,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, disfluent opening]",
+      "value": 56.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, goal change]",
+      "value": 11.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, same goal]",
+      "value": 43.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, side talk or background]",
+      "value": 50.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [Web / Chinese, stop]",
+      "value": 26.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Astra), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, overall]",
+      "value": 27.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, baseline]",
+      "value": 44.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, disfluent opening]",
+      "value": 31.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, goal change]",
+      "value": 2.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, same goal]",
+      "value": 29.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, side talk or background]",
+      "value": 45.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [Web / Chinese, stop]",
+      "value": 6.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, GPT-Live 1.1 (Luna), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, overall]",
+      "value": 14.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), overall, 421 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, baseline]",
+      "value": 17.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), baseline, 111 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, disfluent opening]",
+      "value": 13.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), disfluent opening, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, goal change]",
+      "value": 3.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), goal change, 105 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, same goal]",
+      "value": 9.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), same goal, 55 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, side talk or background]",
+      "value": 21.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), side talk or background, 60 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [Web / Chinese, stop]",
+      "value": 36.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. Web / Chinese, Omni route (Qwen3-Omni-30B), stop, 30 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 47.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 74.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 60.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 4.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 38.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 63.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 40.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Astra), stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 34.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 53.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 33.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 7.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 35.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 48.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 10.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Live 1.1 (Luna), stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 27.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 37.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 33.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 14.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 16.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 7.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 90.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Cascade (Qwen3.8-27B), stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 23.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 27.5,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 24.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 14.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 16.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 14.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 80.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Qwen3.8-Omni-Flash-Realtime, stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 17.2,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 20.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 13.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 7.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 16.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 7.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 100.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Grok Voice 3.0, stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 14.6,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 14.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 17.8,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 7.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 12.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 7.4,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 80.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, GPT-Realtime 2.1, stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 11.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 12.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 6.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 5.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 9.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 0.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 100.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Gemini 4 Live, stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 10.2,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 12.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 8.9,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 7.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 3.2,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 11.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 40.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Seeduplex, stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, overall]",
+      "value": 4.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), overall, 274 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, baseline]",
+      "value": 1.1,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), baseline, 91 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, disfluent opening]",
+      "value": 0.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), disfluent opening, 45 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, goal change]",
+      "value": 4.3,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), goal change, 70 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, same goal]",
+      "value": 0.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), same goal, 31 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, side talk or background]",
+      "value": 3.7,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), side talk or background, 27 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Task pass rate (%) [macOS / English, stop]",
+      "value": 60.0,
+      "source": "arXiv:2612.32416v1 Table 3, PDF p. 9. macOS / English, Omni route (Qwen3-Omni-30B), stop, 10 assigned items. Human recordings. The task must pass the application state check.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 33.5,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Gemini 4 Live on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 58.9,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Gemini 4 Live on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 77.5,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Gemini 4 Live on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gemini-live-4",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 5.61,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Gemini 4 Live on English Web tasks with human recordings. From instruction end to first relevant tool call, using 74 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 40.1,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Qwen3.8-Omni-Flash-Realtime on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 50.6,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Qwen3.8-Omni-Flash-Realtime on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 63.7,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Qwen3.8-Omni-Flash-Realtime on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 6.26,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Qwen3.8-Omni-Flash-Realtime on English Web tasks with human recordings. From instruction end to first relevant tool call, using 59 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 32.1,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Astra) on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 16.1,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Astra) on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 27.5,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Astra) on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-astra",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 20.38,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Astra) on English Web tasks with human recordings. From instruction end to first relevant tool call, using 28 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 41.6,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Realtime 2.1 on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 57.2,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Realtime 2.1 on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 81.4,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Realtime 2.1 on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "gpt-realtime-2-1",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 9.4,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Realtime 2.1 on English Web tasks with human recordings. From instruction end to first relevant tool call, using 81 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 44.4,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Cascade (Qwen3.8-27B) on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 60.0,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Cascade (Qwen3.8-27B) on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 77.5,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Cascade (Qwen3.8-27B) on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-cascade",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 13.43,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Cascade (Qwen3.8-27B) on English Web tasks with human recordings. From instruction end to first relevant tool call, using 76 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 40.9,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Grok Voice 3.0 on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 53.3,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Grok Voice 3.0 on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 84.3,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Grok Voice 3.0 on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "grok-voice-3-0",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 5.12,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Grok Voice 3.0 on English Web tasks with human recordings. From instruction end to first relevant tool call, using 82 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 34.4,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Luna) on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 4.4,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Luna) on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 8.8,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Luna) on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-luna",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 16.91,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. GPT-Live 1.1 (Luna) on English Web tasks with human recordings. From instruction end to first relevant tool call, using 8 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 23.8,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Seeduplex on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 25.6,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Seeduplex on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 55.9,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Seeduplex on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "seeduplex-realtime-speech-3-0",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 3.92,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Seeduplex on English Web tasks with human recordings. From instruction end to first relevant tool call, using 52 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Unassisted task pass rate (%) [Web / English]",
+      "value": 11.6,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Omni route (Qwen3-Omni-30B) on English Web tasks with human recordings. Unassisted passes among all 421 assigned tasks.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Action adjustment (%) [Web / English]",
+      "value": 7.2,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Omni route (Qwen3-Omni-30B) on English Web tasks with human recordings. Equal mean of six adjustment-type rates across 135 items.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Confirmed response rate (%) [Web / English]",
+      "value": 27.5,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Omni route (Qwen3-Omni-30B) on English Web tasks with human recordings. Relevant call submitted after speech ends, among 102 requests requiring action. Tool execution can fail.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "duplexcua-bench",
+      "model": "cascade:duplexcua-omni",
+      "metric": "Median time to first relevant action (s) [Web / English]",
+      "value": 1.92,
+      "source": "arXiv:2612.32416v1 Table 4, PDF p. 9. Omni route (Qwen3-Omni-30B) on English Web tasks with human recordings. From instruction end to first relevant tool call, using 28 precisely timed responses. Lower is faster.",
+      "source_url": "https://arxiv.org/html/2612.32416v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "qwen3-omni",
+      "metric": "Overall accuracy (%)",
+      "value": 20.5,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, Pretrained row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "qwen3-omni",
+      "metric": "Single-turn accuracy (%)",
+      "value": 20.91,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, Pretrained row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "qwen3-omni",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 20.08,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, Pretrained row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-qwen3-omni-sft",
+      "metric": "Overall accuracy (%)",
+      "value": 42.39,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, SFT row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-qwen3-omni-sft",
+      "metric": "Single-turn accuracy (%)",
+      "value": 43.1,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, SFT row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-qwen3-omni-sft",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 41.68,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, SFT row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-qwen3-omni-vsft",
+      "metric": "Overall accuracy (%)",
+      "value": 42.24,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, VSFT row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-qwen3-omni-vsft",
+      "metric": "Single-turn accuracy (%)",
+      "value": 41.9,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, VSFT row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-qwen3-omni-vsft",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 42.57,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Qwen3-Omni-30B-A3B-Instruct, VSFT row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "Overall accuracy (%)",
+      "value": 12.3,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, Pretrained row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "Single-turn accuracy (%)",
+      "value": 9.22,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, Pretrained row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "nemotron-3-nano-omni-30b-a3b-reasoning-bf16",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 15.37,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, Pretrained row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-sft",
+      "metric": "Overall accuracy (%)",
+      "value": 31.71,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, SFT row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-sft",
+      "metric": "Single-turn accuracy (%)",
+      "value": 38.38,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, SFT row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-sft",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 25.03,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, SFT row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-vsft",
+      "metric": "Overall accuracy (%)",
+      "value": 31.68,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, VSFT row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-vsft",
+      "metric": "Single-turn accuracy (%)",
+      "value": 38.46,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, VSFT row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-vsft",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 24.9,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Nemotron-3-Nano-Omni-30B-A3B, VSFT row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "gemma-4-e4b",
+      "metric": "Overall accuracy (%)",
+      "value": 15.77,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, Pretrained row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "gemma-4-e4b",
+      "metric": "Single-turn accuracy (%)",
+      "value": 18.07,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, Pretrained row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "gemma-4-e4b",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 13.47,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, Pretrained row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-gemma-4-e4b-sft",
+      "metric": "Overall accuracy (%)",
+      "value": 31.54,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, SFT row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-gemma-4-e4b-sft",
+      "metric": "Single-turn accuracy (%)",
+      "value": 33.73,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, SFT row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-gemma-4-e4b-sft",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 29.35,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, SFT row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-gemma-4-e4b-vsft",
+      "metric": "Overall accuracy (%)",
+      "value": 30.77,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, VSFT row, OmniStream-Bench Overall column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-gemma-4-e4b-vsft",
+      "metric": "Single-turn accuracy (%)",
+      "value": 34.48,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, VSFT row, OmniStream-Bench ST column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
+    },
+    {
+      "benchmark": "omnistream-bench",
+      "model": "omnistream-gemma-4-e4b-vsft",
+      "metric": "Multi-turn accuracy (%)",
+      "value": 27.06,
+      "source": "arXiv:2612.31986v1 Table 1, PDF p. 8. Gemma-4-E4B-it, VSFT row, OmniStream-Bench MT column. Overall is the unweighted mean of ST and MT. Only the score is recorded, excluding any change in percentage points.",
+      "source_url": "https://arxiv.org/html/2612.31986v1"
     }
   ]
 }

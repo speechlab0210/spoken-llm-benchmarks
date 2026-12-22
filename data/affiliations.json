@@ -29542,6 +29542,180 @@
    "n_authors": 1,
    "institutions": [],
    "verify_note": "The author block and correspondence footnote in the v1 PDF give a name and email only. No institution assigned from the email domain."
+  },
+  "duplexcua-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 9,
+   "institutions": [
+    {
+     "inst": "institute-of-software-chinese-academy-of-sciences",
+     "raw": "Institute of Software, Chinese Academy of Sciences",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "institute-of-computing-technology-chinese-academy-of-sciences",
+     "raw": "Institute of Computing Technology, Chinese Academy of Sciences",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "huazhong-university-of-science-and-technology",
+     "raw": "School of Mathematics and Statistics, Huazhong University of Science and Technology",
+     "unit": "School of Mathematics and Statistics",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "tsinghua-university",
+     "raw": "Department of Automation, Tsinghua University",
+     "unit": "Department of Automation",
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "cybopal-lab",
+     "raw": "CyboPal Lab",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Affiliations checked against the first page of the v1 PDF and the HTML. No country is printed. The first listed institution of the first author is marked as lead. The PDF has nine names including the project leader, while the arXiv feed lists eight."
+  },
+  "omnistream-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 4,
+   "institutions": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": false,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Affiliations checked against the first page of the v1 PDF and the HTML. No country is printed. The first listed institution of the first author is marked as lead."
+  },
+  "audio-captcha-evaluation": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 5,
+   "institutions": [
+    {
+     "inst": "wuhan-university",
+     "raw": "Wuhan University",
+     "unit": null,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": null,
+     "printed_country": null,
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "liaoning-technical-university",
+     "raw": "Liaoning Technical University – Huludao Campus",
+     "unit": "Huludao Campus",
+     "country": null,
+     "city": "Huludao",
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "printed_city": "Huludao",
+     "printed_country": null,
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Affiliations checked against the first page of the v1 PDF and the HTML. No country is printed. The first listed institution of the first author is marked as lead."
   }
  },
  "models": {
@@ -36759,6 +36933,284 @@
    "evidence_url": "https://arxiv.org/html/2612.30293v1#S4.SS1",
    "evidence_quote": null,
    "note": "AICC Bench Section 4.1 describes this streaming cascade. The text model decides whether to search and reads its own retrieval results. No single builder is assigned to the combined system."
+  },
+  "grok-voice-3-0": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "xai",
+     "raw": "xAI",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://grok.com/news/grok-voice-3",
+   "evidence_quote": "Introducing Grok Voice 3.0",
+   "note": "The release identifies the speech model used through the grok-voice-3.0 endpoint in DuplexCUA-Bench Table 9."
+  },
+  "qwen3-8-omni-flash-realtime": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Group",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://help.aliyun.com/en/model-studio/qwen3-8-omni-flash-realtime",
+   "evidence_quote": "qwen3.8-omni-flash-realtime",
+   "note": "The Alibaba Cloud model page names the exact real-time endpoint used in DuplexCUA-Bench Table 9."
+  },
+  "seeduplex-realtime-speech-3-0": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "bytedance",
+     "raw": "ByteDance",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://docs.volcengine.com/docs/doubao-voice/end-to-end-real-time-voice-full-duplex-version?lang=en",
+   "evidence_quote": "端到端实时语音（Seeduplex）",
+   "note": "The Volcengine documentation identifies the full-duplex service. DuplexCUA-Bench Table 9 and reference 39 specify Realtime Speech 3.0. The paper does not pin a finer build number."
+  },
+  "cascade:duplexcua-cascade": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.32416v1",
+   "evidence_quote": null,
+   "note": "DuplexCUA-Bench Appendix 11 and Table 9. The planner acts on a transcript. The local speech synthesizer is Qwen3-TTS-12Hz-1.7B-Base. The combined system has no single builder attribution."
+  },
+  "cascade:duplexcua-omni": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.32416v1",
+   "evidence_quote": null,
+   "note": "DuplexCUA-Bench Appendix 11 and Table 9. The planner receives audio directly. The local speech synthesizer is Qwen3-TTS-12Hz-1.7B-Base. The combined system has no single builder attribution."
+  },
+  "cascade:duplexcua-astra": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.32416v1",
+   "evidence_quote": null,
+   "note": "DuplexCUA-Bench Appendix 11 and Table 9. Delegated actions use gpt-6-astra at default effort. The combined system has no single builder attribution."
+  },
+  "cascade:duplexcua-luna": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.32416v1",
+   "evidence_quote": null,
+   "note": "DuplexCUA-Bench Appendix 11 and Table 9. Delegated actions use gpt-6-luna at default effort. The combined system has no single builder attribution."
+  },
+  "omnistream-qwen3-omni-sft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
+   "evidence_quote": "with LoRA",
+   "note": "The OmniStream authors trained this SFT adapter on Qwen3-Omni-30B-A3B-Instruct. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
+  },
+  "omnistream-qwen3-omni-vsft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
+   "evidence_quote": "with LoRA",
+   "note": "The OmniStream authors trained this VSFT adapter on Qwen3-Omni-30B-A3B-Instruct. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
+  },
+  "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-sft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
+   "evidence_quote": "with LoRA",
+   "note": "The OmniStream authors trained this SFT adapter on Nemotron-3-Nano-Omni-30B-A3B. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
+  },
+  "omnistream-nemotron-3-nano-omni-30b-a3b-reasoning-bf16-vsft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
+   "evidence_quote": "with LoRA",
+   "note": "The OmniStream authors trained this VSFT adapter on Nemotron-3-Nano-Omni-30B-A3B. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
+  },
+  "omnistream-gemma-4-e4b-sft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
+   "evidence_quote": "with LoRA",
+   "note": "The OmniStream authors trained this SFT adapter on Gemma-4-E4B-it. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
+  },
+  "omnistream-gemma-4-e4b-vsft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "meta",
+     "raw": "Meta",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "johns-hopkins-university",
+     "raw": "Johns Hopkins University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
+   "evidence_quote": "with LoRA",
+   "note": "The OmniStream authors trained this VSFT adapter on Gemma-4-E4B-it. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
   }
  }
 }

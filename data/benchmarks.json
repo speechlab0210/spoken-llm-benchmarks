@@ -14602,6 +14602,99 @@
       ],
       "summary": "A follow-up question can require a fresh search in one conversation and none in another. The benchmark tracks what each assistant has already retrieved and when the caller actually hears a correct answer.",
       "note": "Table 3 uses held-out calls, fixed caller timing and BM25. Web and Docs have separate indexes. Start measures the first sound on voiced replies. Cut scores answers by the next scheduled caller turn. Full scores them at reply end. Later covers follow-ups only. The three full-duplex assistants share a Qwen4-35B-A3B reader. The two streaming cascades have separate system records. The author announces a release but provides no verified download link in this version."
+    },
+    {
+      "id": "duplexcua-bench",
+      "name": "DuplexCUA-Bench",
+      "full_title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+      "arxiv_id": "2612.32416",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.32416",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "multilingual"
+      ],
+      "languages": [
+        "English",
+        "Mandarin Chinese"
+      ],
+      "tasks": [
+        "follow a spoken request",
+        "revise an ongoing task",
+        "distinguish side talk from instructions",
+        "stop on request"
+      ],
+      "size": "421 Web items per language across 15 applications and 274 English items across 14 native macOS applications. Each item has recorded and synthetic speech.",
+      "io": "spoken instructions during computer use + accessibility tree → interface actions and spoken responses",
+      "metrics": [
+        "Task pass rate (%)",
+        "Unassisted pass rate (%)",
+        "Action adjustment (%)",
+        "Confirmed response rate (%)",
+        "Median time to first relevant action (s)"
+      ],
+      "summary": "A user may change the goal, speak to someone else or ask the agent to stop. Timed utterances and application state checks reveal whether the agent changes its actions as well as its speech.",
+      "note": "The tables here use human recordings. Nine systems took the English tasks and five took the Chinese Web tasks. Table 3 reports pass rates by platform, language and task group. Table 4 adds English Web measures. A response is a relevant tool call after an instruction ends. Its execution can fail. The median uses only precisely timed responses. The two delegated systems share a voice model and use different planners."
+    },
+    {
+      "id": "omnistream-bench",
+      "name": "OmniStream-Bench",
+      "full_title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "arxiv_id": "2612.31986",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-19",
+      "url": "https://arxiv.org/abs/2612.31986",
+      "code": "https://github.com/facebookresearch/Omnistream",
+      "data": null,
+      "categories": [
+        "instruction-following",
+        "dialogue",
+        "audio-grounding"
+      ],
+      "tasks": [
+        "follow spoken instructions in a scene",
+        "answer follow-up questions using dialogue history"
+      ],
+      "size": "1,334 single-turn examples and 787 scored turns across 317 multi-turn conversations",
+      "io": "spoken queries mixed into time-ordered audiovisual streams → answers after each query",
+      "metrics": [
+        "Single-turn accuracy (%)",
+        "Multi-turn accuracy (%)",
+        "Unweighted mean of the two accuracies (%)"
+      ],
+      "summary": "Questions arrive in the scene audio as a video unfolds. A single request tests instruction following. In a conversation, each answer becomes part of the context for the next question.",
+      "note": "Table 1 separates the pretrained models from adapters trained with reference answers (SFT) or verified samples (VSFT). The overall score gives equal weight to single-turn and multi-turn accuracy. The authors use gpt-oss-20B to grade answers. Scores on the four external benchmarks and changes in percentage points are excluded. The official repository provides tools to prepare and evaluate the held-out data."
+    },
+    {
+      "id": "audio-captcha-evaluation",
+      "name": "Audio CAPTCHA Accessibility and Security Evaluation",
+      "full_title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
+      "arxiv_id": "2612.34134",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34134",
+      "code": null,
+      "data": null,
+      "categories": [
+        "robustness",
+        "reasoning"
+      ],
+      "tasks": [
+        "assess accessibility for human listeners",
+        "compare transcription and audio reasoning tasks"
+      ],
+      "size": "10 audio CAPTCHA datasets",
+      "io": "audio challenges → listener and model responses",
+      "metrics": [
+        "Human usability",
+        "Response accuracy"
+      ],
+      "summary": "A comparative evaluation of accessibility and security across ten audio challenge datasets. The study covers both transcription and reasoning, with human participants and general audio-language models.",
+      "note": "The Atlas supplies this descriptive name. This entry documents the scope of the evaluation and its human usability component. It contains no solver rankings or implementation instructions."
     }
   ]
 }
