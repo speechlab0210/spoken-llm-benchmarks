@@ -1,9 +1,177 @@
 {
-  "fetched_at": "2026-12-22T22:35:40Z",
+  "fetched_at": "2026-12-23T22:26:36Z",
   "window_days": 10,
-  "scanned": 129,
+  "scanned": 139,
   "flagged_today": 9,
   "candidates": [
+    {
+      "id": "2612.36113",
+      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+      "abstract": "Speech systems are increasingly expected to act on speech, not just transcribe it, yet most speech benchmarks target recognition, emotion, or quality rather than the decision the system must make. We present SpeechDecisionBench, a speech-to-decision benchmark that maps spoken audio and a predefined question to one structured decision: a binary judgment, a choice among options, or an ordinal score. It is fully synthetic and compositional: each item is assembled from sampled configuration settings that fix its decision, difficulty, and speech conditions, and a hardening loop sharpens items into a difficulty gradient, yielding the harder SpeechDecisionBench-Challenge subset. One interface scores audio-language models and transcribe-then-decide pipelines, reporting an overall decision score with per-type and configuration slices. The leading systems score high on the full set but leave wide headroom on SpeechDecisionBench-Challenge, and difficulty depends more on what is decided, such as state tracking, large option sets, and possibly ordinal scores, than on the rendered acoustic conditions.",
+      "published": "2026-12-22T01:51:47Z",
+      "authors": [
+        "Zefang Liu",
+        "Rongqing Huang",
+        "Sanjay Raghavendra",
+        "Chenyang Zhu",
+        "Pengshan Cai",
+        "Xujun Peng",
+        "Sangwoo Cho",
+        "Sambit Sahu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.36113",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "published": "2026-12-21T18:59:32Z",
+      "authors": [
+        "Chang Nie",
+        "Xiaoyu Liu",
+        "Yuhao Ji",
+        "Shaoqi Dong",
+        "Yuxuan Du",
+        "Chaoyou Fu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.36347",
+      "title": "ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set",
+      "abstract": "As voice agents and call center analytics become widespread, it is increasingly important to assess how automatic speech recognition (ASR) systems perform on customer calls. Widely used benchmarks are of limited value for this purpose: a system that achieves a low error rate on clean recordings may perform considerably worse on telephone calls, which are noisy and spontaneous. For Turkish, this gap is difficult to measure, as open conversational telephone data is scarce. We introduce \\textbf{ThinkVoice-Santral}, an evaluation set for Turkish call center speech recognition. It comprises 2.45 hours of manually verified customer speech in 1,759 segments from 104 role-played calls to voice agents over a telephone line, made by 10 speakers and covering eight customer service scenarios in four domains. The calls were recorded under a standard and a challenging condition, the latter including colloquial speech, background noise, spelling and e-mail dictation, and each segment is tagged according to whether it contains a number, a spelled word or an e-mail address. An evaluation of seven commercial ASR systems and Whisper large-v3 shows that error rates are 2.7 to 4.6 times higher in the challenging condition and that the most accurate system differs between the two conditions. The dataset and the evaluation code are publicly available at https://huggingface.co/datasets/ThinkVoiceAI/ThinkVoice-Santral.",
+      "published": "2026-12-22T06:06:30Z",
+      "authors": [
+        "Bilal Emir Uçar",
+        "Mert Sefa Yavuz",
+        "Nur Hazal Çufalcı",
+        "Büşra Hadimlioğlu",
+        "Yavuz Kömeçoğlu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.36347",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.36905",
+      "title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+      "abstract": "Any-to-any models are expected to follow user instructions and respond in multiple modalities. In this setting, instruction following is not limited to satisfying content or format constraints, but also requires understanding how the instruction is conveyed. To extensively assess this capability of any-to-any systems, we introduce a novel benchmark, OMNI-INSTRUCT, which evaluates instruction following in any-to-any models with various context, instruction and output modalities across text, image, and audio. Using our proposed framework, we extensively evaluate recent any-to-any models, decoupling the output-modality routing from instruction compliance. From our study, we discover that 1) routing failure is the dominant factor for most apparent performance drops, 2) even when correctly routed, models show distinct compliance failure patterns, and 3) models remain vulnerable to omnimodal instructions, struggling to understand and follow requests conveyed through images or speech.",
+      "published": "2026-12-22T12:21:24Z",
+      "authors": [
+        "Joonki Min",
+        "Hyungwook Choi",
+        "Jinbae Im",
+        "Joonseok Lee"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.36905",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.36535",
+      "title": "RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation",
+      "abstract": "This paper presents RAPM (Retrieval-Augmented Pragmatic Mapper), a non-parametric system for the Interspeech 2026 TOPI Challenge. We investigate whether retrieving cross-lingual exemplars from a datastore guides Speech-to-Speech Translation (S2ST) prosodic mapping more effectively than parametric models. Our best configuration retrieves neighbors in a 103-dim pragmatically-salient subspace, achieving 0.8331 cosine similarity on the blind test set ($\\pm 0.002$ over 10 runs), below the MLP baseline (0.8574). We report two statistically validated findings. First, retrieval in the full 1024-dim HuBERT space is significantly degraded by speaker identity interference on unseen speakers ($p < 0.05$); projecting queries into a curated subspace mitigates this effect. Second, the parametric fusion component yields negligible gains ($+0.0004 \\pm 0.002$) with only $\\sim 3$k training pairs, revealing a data-efficiency bottleneck in hybrid architectures at this scale.",
+      "published": "2026-12-22T08:26:03Z",
+      "authors": [
+        "Xiaoyang Luo",
+        "Siyuan Jiang",
+        "Shuya Yang",
+        "Dengfeng Ke",
+        "Yanlu Xie",
+        "Jinsong Zhang"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.36535",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.36760",
+      "title": "FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis",
+      "abstract": "Customer-service TTS requires natural, speaker-consistent speech, role-appropriate styles, controllable non-verbal events, and realistic dialogue delivery. However, conventional perceptual-quality and speaker-similarity metrics do not directly measure these behaviors. We present FineCtrl-TTS, a model-agnostic framework that combines utterance-level style and pace instructions with token-aligned non-verbal tags. We further construct FineCustomer, comprising 3,135 structured training pairs and 1,000 held-out evaluation items, and introduce ContextualHL, an auditable evaluation protocol that separately assesses style adherence, non-verbal event realization, and dialogue delivery. Our evaluation reveals fine-grained behavioral differences that are not adequately captured by the dimensions and protocols commonly used in prior TTS studies and benchmarks. Fine-tuning experiments on CosyVoice3 show ContextualHL average score boosts from 0.54 to 0.78 and from 0.43 to 0.74 on our FineCustomer-RealWorld and FineCustomer-SeedBench respectively, while conventional scores remain nearly unchanged. Ablations and human evaluation support the effectiveness of our fine-grained control design. Audio samples are available at https://anonymous.4open.science/r/FineCtrl-TTS.",
+      "published": "2026-12-22T10:50:31Z",
+      "authors": [
+        "Yueyi Chen",
+        "Xitong Chen",
+        "Yichen Xu",
+        "Kai Chang",
+        "Yizhou Peng",
+        "Changsong Liu",
+        "Eng Siong Chng",
+        "Chenyang Lyu"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.36760",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.37240",
+      "title": "dots.scribe Technical Report",
+      "abstract": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations. We present dots$.$scribe, a unified end-to-end bilingual (English and Chinese) speaker-attributed ASR (SA-ASR) model fine-tuned from Qwen3-Omni-30B-A3B-Instruct, coupling a 0.65B audio tower with a 30B-parameter (3B active) Mixture-of-Experts (MoE) language model. Primarily targeting 2-8 speaker conversations, dots$.$scribe processes recordings in a single inference pass without sliding windows and extrapolates to 12+ speakers and an estimated 25-30 minutes within its 64K token context. We introduce interleaved decimal timestamps for accurate temporal grounding without vocabulary expansion, and post-train the MoE language model with GSPO-token stabilized by Rollout Routing Replay (R3) and truncated importance correction (IcePOP). To expose overlap avoidance in evaluation, we pair standard transcription and diarization metrics with frame-level overlap F1 (ovF1) and Sustained Overlap Recall at 0.6 s (SOR@0.6s). Evaluated single-pass on the official blind CHiME-8 NOTSOFAR-1 single-channel test set, dots$.$scribe reaches 23.25% tcpWER@5s and 5.43% DER@0.25s. Across six standardized bilingual meeting splits covering short (<=60 s) and long (~10 min) sessions on AMI, AliMeeting, and AISHELL-4, it achieves state-of-the-art joint transcription and diarization accuracy over open-weight and proprietary baselines. On a human-annotated out-of-domain test set spanning 18 conversational scenarios, it achieves the lowest diarization error and lowest English cpWER. Across every evaluated suite, dots$.$scribe obtains the highest suite-level ovF1 and overlap recall, demonstrating reliable resolution of heavy overlapping speech.",
+      "published": "2026-12-22T15:08:19Z",
+      "authors": [
+        "Yufeng Ma",
+        "Jing Peng",
+        "Junfeng Tian",
+        "Da Zheng",
+        "Bohan Li",
+        "Hankun Wang",
+        "Shi Lian",
+        "Changtao Li"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.37240",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.37299",
+      "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+      "abstract": "Speech model benchmarking includes model inference and result evaluation; fair comparison requires consistent constraints for both stages. Centralized execution provides strong control at substantial computation and integration cost; distributed execution scales more easily but generally lacks verifiable evidence that the prescribed benchmark procedure was followed. To address this gap, we introduce TEA, Trusted Evaluation through Attestation, a framework for verifiable distributed speech benchmarking. Using trusted execution environments rather than full-pipeline cryptographic proving, TEA binds the benchmark configuration, raw outputs, and score to an attested run covering model inference and result evaluation, providing verifiable execution provenance. Experiments with the Whisper tiny.en prototype demonstrate detection of unauthorized changes and a 17.68% runtime overhead with unchanged WER. Controlled variations on Whisper tiny.en compare agent assessments with full-set impact categories, while experiments on Whisper small and Qwen3-ASR-0.6B examine cross-model sensitivity.",
+      "published": "2026-12-22T15:32:01Z",
+      "authors": [
+        "Jing Peng",
+        "Lizheng Wang",
+        "Bowen Wang",
+        "Hanqi Li",
+        "Ruichen Sun",
+        "Yuncong Hu",
+        "Kai Yu"
+      ],
+      "primary_category": "cs.CR",
+      "url": "https://arxiv.org/abs/2612.37299",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "abstract": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned $π_{0.5}$ executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original $π_{0.5}$. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+      "published": "2026-12-22T18:05:51Z",
+      "authors": [
+        "Geyi Fan",
+        "Yuji Wang",
+        "Yi Su",
+        "Tong Zhang",
+        "Shilin Ma",
+        "Mu Lin",
+        "Peilang Zou",
+        "Yansong Tang"
+      ],
+      "primary_category": "cs.RO",
+      "url": "https://arxiv.org/abs/2612.37610",
+      "score": 21,
+      "status": "new — under review"
+    },
     {
       "id": "2612.32416",
       "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
@@ -901,170 +1069,6 @@
       "url": "https://arxiv.org/abs/2612.14354",
       "score": 33,
       "status": "included — DuplexWorld-Omni: Tests full-duplex conversation, audiovisual cue handling and tool use in live computer-use, smart-home, Minecraft, pedestrian-navigation and in-car environments. Tasks and cues are graded separately using state, actions and transcript assertions."
-    },
-    {
-      "id": "2612.15377",
-      "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
-      "abstract": "Vision-language models, or VLMs, now do far more than describe images. They draw pictures and are starting to generate video. We ask whether this visual skill extends to a signal that is normally heard rather than seen, audio. Any audio clip can be turned into a picture called a spectrogram. Time runs from left to right, pitch runs from bottom to top, and loud parts are dark, so every speech sound leaves its own recognizable mark. We introduce SpectroBench, a benchmark of 500 items that tests two abilities, Read and Draw. In Read, a VLM sees only such a spectrogram and must say what was spoken or played. In Draw, a VLM writes code that draws the spectrogram of a requested word, phrase or melody, and we play the drawing back as audio to check whether it is correct. We test six frontier VLMs and find two things. First, VLMs can read audio. For example, given ten options, the four strongest models we test pick the word spoken by a real person 64% to 76% of the time. With no options at all they still name 6% to 11% of the words, so open-ended reading has emerged. However, a 2025 study found VLMs close to random guessing even with four options, which shows how fast these models are improving. Second, VLMs can draw audio, and they draw it far more reliably than they read it. The four strongest models we test recover only about one word in ten when reading a short phrase, but when they draw one, a speech recognizer hears half to four fifths of the words. They also draw melodies with every note in tune, and a VLM composer even draws complete songs with sung lyrics. To the best of our knowledge, this is the first work to show that general-purpose VLMs can both read sound content from spectrograms and draw spectrograms that become intelligible speech and music.",
-      "published": "2026-12-09T17:51:22Z",
-      "authors": [
-        "Jie Chu",
-        "Ying Wen",
-        "Muning Wen"
-      ],
-      "primary_category": "cs.LG",
-      "url": "https://arxiv.org/abs/2612.15377",
-      "score": 33,
-      "status": "reviewed — out of scope: SpectroBench tests visual reading of spectrogram images and code that draws spectrograms; tested VLMs receive no audio and return text or Python functions, while an external evaluator converts drawings to sound"
-    },
-    {
-      "id": "2612.14317",
-      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
-      "abstract": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, which we call writability. We train the same 350M autoregressive talker, with the same data, architecture, steps and audio exposure, to write ten targets. With reconstruction references within 0.4 CER points, the writability gap on long Chinese and English replies is +0.4-0.8 points for the audio encoder space of a speech LLM (before or after its projector), +1.9 for semantic S3 tokens at a matching frame rate, and +2.9 for codec tokens, across two training seeds. Discreteness accounts for a large part of the codec's gap: regressing the continuous latent of the same codec, rendered by the same decoder, lowers it to +0.9-1.2, though independent recognisers still place it behind the encoder spaces. Continuity is not sufficient either: off-the-shelf Whisper features are as hard as semantic tokens (+2.2), whereas two encoders initialised from the same Whisper model and then trained inside audio LLMs, Qwen2-Audio and Kimi-Audio, are as easy to write as ours (+0.4 and +0.8). Fine-tuning Whisper on in-domain transcription roughly halves its gap whether it is read by its own decoder (+1.0) or by an LLM (+0.7); the difference between readers is within run-to-run variation. On short read sentences only the token targets stay clearly behind, and in a listening test the codec path is rated least natural. We then describe a full-duplex system that speaks in a speech LLM's own audio-input embedding: a 350M talker writes it (2.6% CER), a streaming decoder renders it with a prompted voice, the same frozen LLM reads its own output without re-encoding audio, and first audio arrives in 0.24 s on one H100.",
-      "published": "2026-12-09T04:29:43Z",
-      "authors": [
-        "Jie Jin",
-        "Ziyin Ma",
-        "Min Yin",
-        "Jinyu Chen",
-        "Haigang Song",
-        "Zhaoyi Zhang",
-        "Shude Yang",
-        "Yu Yao"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.14317",
-      "score": 30,
-      "status": "reviewed — out of scope: a controlled speech-representation and generation-method study comparing ten targets with a fixed talker, followed by a full-duplex system; it does not introduce a separate general spoken-LLM benchmark"
-    },
-    {
-      "id": "2612.14337",
-      "title": "Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation",
-      "abstract": "Evaluating voice preservation in speech-to-speech translation is challenging because language mismatch can distort speaker similarity and reverse output rankings. Target-language references can reduce this mismatch but may be difficult to obtain in practice. To address this issue, we adapt a WavLM baseline model for more reliable cross-lingual voice-preservation evaluation. Specifically, our two-stage framework first performs bilingual identity adaptation to improve cross-lingual speaker representation, and then distills ranking preferences derived from target-language references into source-reference scoring, while retaining language regularization throughout training. We further introduce PairAcc to evaluate model performance. On the Mandarin-English EMIME dataset, the adapted WavLM evaluator achieves 78.53% Human PairAcc and 75.26% Proxy PairAcc, improving human agreement by 6.78 percentage points over the WavLM baseline. We have released model checkpoints for use in voice-preservation evaluation at https://github.com/QwenAudio/FunResearch/tree/main/S2ST-VoiceEval",
-      "published": "2026-12-09T04:58:57Z",
-      "authors": [
-        "Wenrui Liang",
-        "Yuxiang Zhao",
-        "Zhiyun Fan",
-        "Yu Pu",
-        "Baiji Liu",
-        "Tianhong Zhou",
-        "Zhifu Gao",
-        "Xiangang Li"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.14337",
-      "score": 21,
-      "status": "reviewed — out of scope: evaluates dedicated speaker-similarity estimators on voice preservation in speech translation, using EMIME-based pairs; the tested evaluators are not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.14829",
-      "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
-      "abstract": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutual interference. We present X-Live, a full-duplex voice agent system for real-time conversation and asynchronous background task execution. Its frontend model, X-Live Dual, uses an action-gated dual-branch architecture that generates natural dialogue and tool control concurrently across two parallel branches. Existing benchmarks, such as Full-Duplex-Bench v3, primarily focus on synchronous tool invocation and do not cover long-running asynchronous workflows. To bridge this gap, we introduce AsyncVoiceBench, a streaming speech benchmark for concurrent multi-task control and multi-turn dialogue. On Full-Duplex-Bench v3, X-Live leads open-source systems and matches or surpasses GPT-Realtime. On AsyncVoiceBench, it more than doubles the strongest external baseline's Pass@1 (0.470 vs. 0.230) and achieves substantial gains in response quality (0.471), naturalness (0.618), and follow-up answer rate (72.4%), demonstrating the effectiveness of dual-branch parallelism for speaking and acting. Code, models, dataset, and benchmark are available at https://hengtaowu.github.io/xlive.",
-      "published": "2026-12-09T11:48:18Z",
-      "authors": [
-        "Hengtao Wu",
-        "Zhanxun Liu",
-        "Ningkai Wu",
-        "Yifan Duan",
-        "Xie Chen"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.14829",
-      "score": 21,
-      "status": "included — AsyncVoiceBench: Evaluates concurrent task delegation, updates, inspection and cancellation while conversation continues. Frozen task materials and controlled background events test out-of-order results, failures and follow-up responses."
-    },
-    {
-      "id": "2612.14905",
-      "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
-      "abstract": "Large audio-language models (LALMs) have advanced rapidly in semantic audio understanding, but still struggle to reason about the spatial properties of queried sound events under interference, especially in multi-event binaural mixtures. Acoustic scenes often contain a variable number of interfering events, making full-scene decomposition difficult. We therefore study target-conditioned spatial audio reasoning, where a model extracts spatial evidence for a specified event while ignoring competing sources. We introduce TC-SpARQ (Target-Conditioned Spatial Audio Reasoning for Questions), a binaural question-answering benchmark covering static and dynamic spatial reasoning, absent-event queries, and held-out interference. We further propose SMOSS-Audio, which augments a LALM with an event-conditioned spatial encoder that combines binaural cues with query and mixture evidence to estimate frame-level activity, azimuth, elevation, and distance. Experiments show that SMOSS-Audio achieves higher macro QA accuracy than the evaluated baselines, while ablation and control studies confirm the importance of query conditioning, absent-event training, and audio-spatial evidence.",
-      "published": "2026-12-09T12:45:01Z",
-      "authors": [
-        "Yongqiang Chen",
-        "Peiwei Chang",
-        "Yuelan Cheng",
-        "Yaru Chen",
-        "Liting Gao",
-        "Junqi Zhao",
-        "Wei Xie",
-        "Xiatian Zhu"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.14905",
-      "score": 21,
-      "status": "included — TC-SpARQ: Tests target-specific spatial reasoning across 12 static and dynamic question types, absent events and interfering sounds. A held-out three-interferer split and input-removal controls probe generalization and shortcut use."
-    },
-    {
-      "id": "2612.13797",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "abstract": "Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fréchet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoured NeuralSound on both stems. However, A-weighted mel-spectral distance and residual levels during vocal-free passages showed no significant differences, while Moises performed better on individual tracks by up to 6.4 dB in vocal SI-SDR. Overall, NeuralSound demonstrated a modest but consistent objective advantage under the tested conditions, although perceptual superiority remains unverified. Disclosure: this comparison was conducted by NeuralSound, which has a commercial interest in the results; independent verification is encouraged.",
-      "published": "2026-12-08T16:06:55Z",
-      "authors": [
-        "Anik Ekka",
-        "Tashin Ahamed"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.13797",
-      "score": 18,
-      "status": "reviewed — out of scope: compares two dedicated music source-separation services on the existing MUSDB18-HQ test split, not general-purpose spoken LLMs"
-    },
-    {
-      "id": "2612.14740",
-      "title": "Qwen-Audio-3.1-Captioner Technical Report",
-      "abstract": "We present Qwen-Audio-3.1-Captioner, an audio-language model that produces dense, structured captions for long-form real-world audio. Given an input audio, the model generates a single JSON description organized into five keys: speaker-attributed speech segments with language, intonation, and other paralinguistic attributes, including non-verbal vocalizations; sound-event segments with tags and acoustic descriptions; background segments that track concurrent ambience and music layers; speaker profiles summarizing voice characteristics; and a global account of scene and mood. The model interleaves audio windows with captions that give fine-grained timestamps for overlapping events. A segment spanning windows appears once with its full interval in the caption for the window where it ends. The model is trained through continued pretraining (CPT) and supervised fine-tuning (SFT), followed by GRPO-based reinforcement learning. Its multi-head reward combines rule-based verifiers for transcription accuracy, diarization, and overlap handling with LLM-based judges that assess the semantic quality of sound-event and background descriptions. Evaluations cover speaker-diarized transcription, sound-event and background description, paralinguistic attributes, timestamp alignment, and holistic caption quality, demonstrating the model's ability to convert long, complex audio into faithful structured descriptions.",
-      "published": "2026-12-09T10:33:20Z",
-      "authors": [
-        "Xin Shu",
-        "Jianwei Yu",
-        "Xingchen Song",
-        "Qixi Zheng",
-        "Haina Zhu",
-        "Yuhang Dai",
-        "Chaohong Tan",
-        "Yanni Chen"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.14740",
-      "score": 18,
-      "status": "reviewed — out of scope: Qwen-Audio-3.1-Captioner is a model technical report; its public-task and internal test sets support model comparison and checkpoint selection, rather than a separately introduced benchmark release"
-    },
-    {
-      "id": "2612.15097",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-      "abstract": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
-      "published": "2026-12-09T14:53:42Z",
-      "authors": [
-        "Junjie Zhou",
-        "Ke Mei",
-        "Lei Li",
-        "Tianyi Wang",
-        "Qijie Wei",
-        "Guanyou He",
-        "Jinjing Huang",
-        "Chen Ling"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.15097",
-      "score": 18,
-      "status": "reviewed — out of scope: WeMM-Embedding-Omni introduces embedding models and evaluates them on existing public suites and in-house tasks, not a new spoken-LLM benchmark"
-    },
-    {
-      "id": "2612.11226",
-      "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
-      "abstract": "Real-world human-robot interaction is inherently continuous, multimodal and situated: robots must perceive, communicate and act while coordinating with humans and the surrounding environment. Despite rapid progress in embodied models, few support real-time omnimodal interaction, while existing benchmarks lack closed-loop settings that jointly evaluate these capabilities. We introduce ELLSA-Bench, a closed-loop benchmark for naturalistic omnimodal human-scene-robot interaction in simulated environments. ELLSA-Bench explicitly models human behaviors through speech, body motion, gestures and lip movements, and evaluates robots across audio-visual perception, spoken communication and physical action. It comprises 40 atomic scenarios across four families and three interaction levels, covering audiovisual grounding, human-robot collaboration, concurrent communication and action and interruption-aware interaction. To capture the continuous nature of real-world interaction, we incorporate full-duplex tasks requiring robots to listen and observe while speaking and acting. For evaluation, an LLM planner is used to generate scene-grounded interaction plans and synthesize temporally coordinated dialogue, human behaviors and robot actions for scalable naturalistic interaction generation. Finally, we introduce two complementary baselines for full-duplex interaction: a streaming end-to-end audio-visual-action model and an asynchronous agent-based framework, Robo-Harness. Experimental results show that current models can perform visual perception, speech interaction and action execution, yet struggle to coordinate these modalities during interaction.",
-      "published": "2026-12-07T14:52:30Z",
-      "authors": [
-        "Renrui Zhang",
-        "Siyin Wang",
-        "Lei Ding",
-        "Siyuan Hou",
-        "Jun Wang",
-        "Chao Zhang"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.11226",
-      "score": 48,
-      "status": "included — ELLSA-Bench: Tests simulated human–scene–robot interaction, including gesture grounding, cooperation, simultaneous action and speech, and interruptions. Closed-loop scene predicates, execution traces and aligned dialogue support separate task, social and spoken-interaction judgments."
     }
   ],
   "warnings": []
