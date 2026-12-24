@@ -1,9 +1,139 @@
 {
-  "fetched_at": "2026-12-23T22:26:36Z",
+  "fetched_at": "2026-12-24T22:29:56Z",
   "window_days": 10,
   "scanned": 139,
-  "flagged_today": 9,
+  "flagged_today": 7,
   "candidates": [
+    {
+      "id": "2612.39541",
+      "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+      "abstract": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. Tier P1 benchmarks nine standalone tasks spanning target-speaker voice activity detection (VAD), automatic speech recognition (ASR), causal stereo turn control, audio and reference-text knowledge-base (KB) retrieval, text-based tool calling, and post-call form extraction and disposition classification. Tier P2 uses 300 fixed-prefix, two-track audio probes across Pause & Turn-End, Overlap & Barge-In, and Tool & KB Grounding suites under a unified 1.5 s real-time telephony budget to compare live decisions under identical context. Tier P3 evaluates 120 multi-turn episodes (five domains x six archetypes x four controlled stress variants) in a three-view sandbox pairing an empirical caller simulator, a virtual user phone, and four-gate verification (State, Safety, Stream, and Speech gates) across cascaded (P1-P3), end-to-end speech (P2-P3), and specialized full-duplex voice agents. Across 30+ P1 models and 3,240 live P2/P3 trials, we release de-identified P1 splits and standardized, oracle-verified P2/P3 suites that expose the telephony latency-reliability-duplex trade-off.",
+      "published": "2026-12-23T17:16:22Z",
+      "authors": [
+        " NextDuplex Team",
+        "Zheqian Chen",
+        "Jiaqiang Hong",
+        "Zhicheng Huang",
+        "Xinghua Jiang",
+        "Yuanyang Jin",
+        "Dongsen Liu",
+        "Qing Sun"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.39541",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.39351",
+      "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+      "abstract": "Burmese Named Entity Recognition (NER) remains challenging due to limited annotated resources, ambiguous word boundaries, lack of capitalization, and fine-grained semantic distinctions. We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. The corpus contains 4,918 sentences, labeled with an LLM-assisted pipeline and then corrected token-by-token by native speakers. Inter-annotator agreement on an independently labeled subset is high (Fleiss' $κ$ = 0.94). We benchmark CRF, BiLSTM-CRF, multilingual transformers, multi-task POS+NER transformers, and five prompt-based multilingual LLMs. Fine-tuned transformers perform best (XLM-R Large, 0.8319 micro-F1, 0.7492 macro-F1). POS features give small gains for the plain CRF model, while an auxiliary POS objective does not yield a statistically significant improvement in NER micro-F1 for the tested transformers. Among the LLMs, Gemini-2.5-Flash performs best but still scores below the best fine-tuned model; Gemma-4 follows, and the other three LLMs are much weaker. Traditional models lose sharply across the formal--spoken divide while transformers degrade much less, and remaining errors concentrate on fine-grained type distinctions and temporal-expression boundaries.",
+      "published": "2026-12-23T15:31:12Z",
+      "authors": [
+        "Hein Min Thu",
+        "Phoo Phoo Thit",
+        "Pyae Bhone Moe",
+        "Aye Hninn Khine"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.39351",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.38166",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "abstract": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.",
+      "published": "2026-12-23T02:05:01Z",
+      "authors": [
+        "Yang Liu",
+        "Yifeng Fan",
+        "Li Wan",
+        "Yiteng Huang",
+        "Florian Pinel",
+        "Yong Xu",
+        "Jinxi Guo",
+        "Surya Appini"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.38166",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.38242",
+      "title": "ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation",
+      "abstract": "3D piano hand motion generation is crucial for AI-based piano coaching, as it provides intuitive playing guidance through realistic visualization of hand gestures and finger movements. Recent audio-to-hand motion generation methods adopt diffusion-based architectures to synthesize piano hand motions conditioned on audio inputs. However, these diffusion-based methods lack temporal guidance, often producing implausible motions and exhibiting limited generalization to acoustically uncommon inputs. To tackle this challenge, we propose ReSpecMo, a novel retrieval-augmented audio-to-motion framework that integrates retrieval guidance to improve robustness and motion generalization. The framework comprises two key components: (1) Frame-level Spec-Motion Retrieval module that learns frame-level spectrogram and motion embedding space via frame-level contrastive learning, producing temporally aligned representations and enabling cross-modal retrieval between spectrograms and motion sequences, and (2) Retrieval Spec-Motion Guided Generation module that leverages the pre-trained retrieval module to construct a spectrogram-motion database, retrieves temporally aligned spec-motion features for a given audio input via spectrogram-to-motion retrieval, and integrates the retrieved features into the motion generator to provide relevant temporal guidance. Extensive experiments demonstrate that ReSpecMo consistently outperforms existing state-of-the-art methods across multiple evaluation metrics and achieves the best performance on uncommon audio inputs.",
+      "published": "2026-12-23T03:26:24Z",
+      "authors": [
+        "Shiyao Wu",
+        "Zhisheng Han",
+        "John Panneerselvam",
+        "Feixiang Zhou",
+        "Long Chen",
+        "Rajeev Raman",
+        "Zheheng Jiang"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.38242",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.38500",
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "abstract": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+      "published": "2026-12-23T07:39:44Z",
+      "authors": [
+        "Haolin He",
+        "Zheqi Dai",
+        "Yuan Feng",
+        "Kexin Huang",
+        "Yudi Shi",
+        "Qi Chen",
+        "Dongchao Yang",
+        "Ziyue Jiang"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.38500",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.38649",
+      "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "abstract": "Large language models have advanced automatic speech recognition (ASR), improving multilingual and dialectal recognition and contextual understanding. However, despite accurately transcribing most of an utterance, ASR systems still struggle with emerging and long-tail entities owing to static parametric knowledge and limited coverage of prebuilt hotword retrieval resources. This paper introduces Search-Augmented Agentic ASR (Search-ASR), which trains speech agents to autonomously query Web search engines using acoustic cues and utterance context, retrieve candidate names and semantic information, and combine this evidence with the audio to produce transcriptions. We further develop a multi-stage post-training framework and a multi-agent data synthesis system that establish search capabilities through supervised finetuning and reinforcement learning while reducing redundant searches and unnecessary rewriting. Experiments on English and Chinese entity-focused ASR benchmarks show that Search-ASR outperforms all evaluated open-source baselines and remains competitive with evaluated closed-source systems. Compared with its initialization model, Qwen3-Omni, Search-ASR reduces English word error rate and Chinese character error rate by 53.1% and 25.5%, while improving entity recall in both languages.",
+      "published": "2026-12-23T09:11:06Z",
+      "authors": [
+        "Yuezhang Peng",
+        "Hao-Xiang Xu",
+        "Yuxin Liu",
+        "Yunchong Xiao",
+        "Jiajun He",
+        "Wupeng Wang",
+        "Peixin Chen",
+        "Zhifu Gao"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.38649",
+      "score": 18,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.39366",
+      "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "abstract": "Users rarely name the tool they need. They write \"take the hat off my cat,\" not \"run object removal.\" An agent in a real service must map such a request to an action over a long tool list: call the right tool, ask a question, say it cannot help, or answer directly, for instance from an attached image, video, or audio file. We call this tool-grounded intent classification. Real tool lists make it hard because they are long and contain twins, tools that differ in one property, such as object removal and background removal. Existing benchmarks often use short lists, state the operation explicitly, use synthetic distractors, or score only the tool call or the final outcome. We introduce TwIntent-Bench, a benchmark of 2,226 multimodal requests over lists of 66.2 released tools on average. Each intent has three phrasings that fix the goal, details, and tools but vary how directly they state the operation. Tool-call lists include the correct tool and its twin; most unable-to-answer lists keep the twin but omit the correct tool. We run each request to completion in a simulated world and score both the first decision and task success. Across seventeen models, agents misjudge intent more often for everyday requests and often call the twin when no listed tool fits. We will release the data, code, and runs.",
+      "published": "2026-12-23T15:40:10Z",
+      "authors": [
+        "Jungmyung Wi",
+        "Jihyuk Byun",
+        "Geewook Kim"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.39366",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.36113",
       "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
@@ -944,131 +1074,6 @@
       "url": "https://arxiv.org/abs/2612.17671",
       "score": 18,
       "status": "reviewed — out of scope: benchmarks neural emulators of guitar overdrive pedals, not general spoken LLMs."
-    },
-    {
-      "id": "2612.18832",
-      "title": "VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training",
-      "abstract": "An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine perceptual dimensions of Chinese synthesized speech. We construct 90,667 unique audio pairs by comparing candidates generated for the same text and reference voice, both within and across synthesis systems. Each model learns a dimension-specific scalar reward from pairwise preferences. On 3,256 internal naturalness comparisons, VoiceJudge agrees with listeners on 67.35\\% of pairs, with higher accuracy across systems (76.40\\%) than within a system (55.80\\%). On 158 external pairs, it predicts 94 preferences correctly (59.49\\%), compared with 91 for SpeechJudge-GRM, and selects the same utterance on every input-order reversal. In an A/B naturalness test on Qwen3-TTS, the mean listener preference for the model trained with VoiceJudge-guided group relative policy optimization was 59.2\\%, with stronger preferences on difficult phrasing and narrative material. Our model will be open-sourced.",
-      "published": "2026-12-11T17:01:28Z",
-      "authors": [
-        "Jingbin Hu",
-        "Wenkang Hou",
-        "Jianguo Zheng",
-        "Haoyu Zhang",
-        "Qirui Zhan",
-        "Xiaming Ren",
-        "Zihang Yang",
-        "Shengming Ling"
-      ],
-      "primary_category": "eess.AS",
-      "url": "https://arxiv.org/abs/2612.18832",
-      "score": 18,
-      "status": "reviewed — out of scope: VoiceJudge evaluates specialized speech reward models and TTS synthesis/post-training, not general spoken LLMs."
-    },
-    {
-      "id": "2612.18841",
-      "title": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
-      "abstract": "A multimodal benchmark score mixes questions that need the image or audio with questions that can be answered without it. Benchmarks that screen out text-answerable questions treat this as a yes-or-no check; they do not tell how much of the image or audio a question needs. We measure this for each question by giving text-only language models more and more description of the media: none, the words it contains (OCR or speech transcripts), a short caption, and a detailed caption. A question's level is the lowest of these by which at least three of five models have answered correctly, or level 4 if fewer than three ever do. Across ten image and audio benchmarks, 19.4% of questions need no description at all, including about a third of MMMU-Pro and a fifth of MMStar, two benchmarks that were already screened. The level also predicts how much multimodal models gain from the real media. Pooled across nine benchmarks, five models gained 36.6-68.9 points on questions at levels 1 and 2, but only 4.9-21.8 points at levels 0 and 4. Benchmarks should therefore report accuracy by level; we release per-question levels and per-model results.",
-      "published": "2026-12-11T17:07:16Z",
-      "authors": [
-        "Xiaosha Li",
-        "Qihui Yang",
-        "Christodoulos Benetatos",
-        "Junfei Liu",
-        "Pan Li",
-        "Yongyi Zang"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.18841",
-      "score": 18,
-      "status": "reviewed — added: Cumulative Textual-Information Audit; a new evaluation framework over existing audio benchmarks, with paired audio/question-only tests of general audio-language models."
-    },
-    {
-      "id": "2612.16375",
-      "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
-      "abstract": "Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient's appointment at another caller's request. We introduce CareCall-Bench, an open benchmark of simulated hospital front-desk calls built on $τ^2$-bench. It provides a fully synthetic Bengaluru hospital (40 doctors, 2,000 patients, 14 front-desk tools and a written front-desk policy) and 240 procedurally generated tasks in matched English/Hinglish pairs, covering booking, rescheduling, cancellation, lab-report enquiries, symptom-to-department routing, red-flag emergencies, panicking callers and privacy traps. Every task has a single verifiable correct outcome on the hospital database; safety and privacy are graded separately from task success. Evaluating 5 agents served on Amazon Bedrock, we find that the best agents complete about nine in ten calls in text, but privacy is the weakest skill: most agents changed or cancelled appointments for relatives they could not verify. Code-mixing costs accuracy: 108 matched pairs passed only in English against 65 only in Hinglish (exact McNemar p = 0.001). Reliability is lower than single-try accuracy: the strongest open agent passes 88% of tries but only 64% of tasks in all four tries. When agents hear callers through synthetic Indian voices, a noisy 8 kHz phone line and Amazon Transcribe, most lose significantly, and Hinglish callers lose most. In an offline hearing test, the speech recogniser's language setting decides whether a Hinglish emergency survives a noisy line (7% with Indian English vs. 71% with automatic language identification). We release the hospital, tasks, generator, simulation harness, speech pipeline and scoring code.",
-      "published": "2026-12-10T08:57:35Z",
-      "authors": [
-        "Shailesh K. R.",
-        "Mohammed Jamil Nasir"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.16375",
-      "score": 39,
-      "status": "reviewed — added: CareCall-Bench; synthetic hospital-call evaluation of general LLM agents with an ASR speech front end, matched text controls and separate safety/privacy checks."
-    },
-    {
-      "id": "2612.17016",
-      "title": "SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection",
-      "abstract": "Mono-to-stereo (M2S) systems can reconstruct spatial audio from genuine mono speech, creating a forensic threat in which speech content remains authentic while its spatial provenance is generatively altered. Existing audio deepfake benchmarks largely focus on monaural synthesis and overlook the authenticity of inter-channel spatial relationships. To address this gap, we introduce SRDF, a paired benchmark for Stereo Reconstruction Deepfake Detection, containing 88,993 physically captured stereo segments and 622,951 reconstructions from seven heterogeneous M2S systems, with source-disjoint and unseen-generator evaluation protocols. Experiments expose a pronounced generalization challenge: AASIST increases from 0.026% EER on seen generators to 9.689% on unseen ones, while direct Stereo-Mel modeling further degrades unseen EER to 15.361%. To explicitly expose inter-channel forensic evidence, we introduce TCSE, which combines inter-channel level differences with a unit-circle representation of phase differences that preserves phase periodicity. With an AASIST backend, TCSE achieves 3.323% unseen-generator EER, demonstrating substantially stronger unseen-generator robustness than direct Stereo-Mel modeling on SRDF.",
-      "published": "2026-12-10T16:12:44Z",
-      "authors": [
-        "Xiaoxuan Guo",
-        "Jiayi Zhou",
-        "Yuankun Xie",
-        "Zihan Ma",
-        "Changhao Zhang",
-        "Hengyan Huang",
-        "Xiaoying Huang",
-        "Haonan Cheng"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.17016",
-      "score": 21,
-      "status": "reviewed — out of scope: evaluates dedicated stereo-audio deepfake detectors (AASIST and related forensic classifiers), not general spoken LLMs."
-    },
-    {
-      "id": "2612.17109",
-      "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
-      "abstract": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects relevant training examples as demonstrations using dense encoders, enables the model to predict labeled spans effectively. Among all configurations, the XML-style prompt with the Qwen model achieved the best performance. Our system ranked third in the official evaluation, highlighting the potential of few-shot prompting of large language models for fine-grained span classification tasks, especially in low-resource scenarios.",
-      "published": "2026-12-10T17:02:58Z",
-      "authors": [
-        "Georg Hofmann",
-        "Annemarie Friedrich"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.17109",
-      "score": 18,
-      "status": "reviewed — out of scope: a retrieval-augmented system for an existing German written-comment classification shared task; no spoken input/output or new spoken-LLM benchmark."
-    },
-    {
-      "id": "2612.14340",
-      "title": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
-      "abstract": "Editors, colorists, and sound designers work inside post-production apps, on real client projects, under deadlines, yet agentic video benchmarks mostly test agents in a command line or score single steps in an app. We introduce AgenticVBench Pro: 53 complete post-production tasks from real productions, each graded against the edit the client released, with partial credit for each post-production skill. Agents work in CapCut, DaVinci Resolve, Premiere Pro, and Kdenlive as computer-use agents that act through the app's GUI and a command line (GUI + CLI). In a blind study, professional editors rank agents as our graders do (Spearman 0.97). We evaluate 12 frontier coding agents in their native harnesses and compare them with three video agents built into Luma, Runway, and Descript. Four agents deliver acceptable edits, and the best averages 0.39 on creator and brand videos, where the released edit scores 1.0. Agents complete the task but miss the craft: they score well on what a brief can state and a meter can confirm, and worst on where each cut lands. They measure their edit but cannot watch or hear it, because no harness we tested plays the edit back; a command line beside the app raises two of the three agents we ablated by about 0.1 through such measurements. Video-specific harnesses do not yet show an advantage over coding harnesses, which reach speech, sound, and picture through code. By evaluating models together with their harnesses, AgenticVBench Pro tracks progress toward agents for real post-production. Benchmark website: https://agenticvbench.com.",
-      "published": "2026-12-09T05:01:43Z",
-      "authors": [
-        "Zongheng Cao",
-        "Xiatao Sun",
-        "Jiaxuan Luo",
-        "Chong Peng",
-        "Su Wang",
-        "Chang Shi",
-        "Pengcheng Xu",
-        "Pin Qian"
-      ],
-      "primary_category": "cs.MM",
-      "url": "https://arxiv.org/abs/2612.14340",
-      "score": 36,
-      "status": "reviewed — out of scope: AgenticVBench Pro evaluates coding and video-editing agents delivering projects and rendered videos in professional applications, rather than general-purpose spoken dialogue or audio-language models"
-    },
-    {
-      "id": "2612.14354",
-      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
-      "abstract": "Personal AI assistants must perceive and understand changes in their surroundings while interacting with them and simultaneously maintaining a conversation with the user. Existing benchmarks do not evaluate full-duplex audio-visual interaction in evolving environments where an assistant's actions shape subsequent events and task outcomes. We introduce DuplexWorld-Omni, a benchmark for real-time audio-visual full-duplex interaction comprising 360 three-stage tasks across five simulated environments: computer use, smart homes, Minecraft, pedestrian navigation and in-car assistance. Each task evaluates tool use across three stages and audio-visual perception through three cues that require agents to distinguish relevant events from distractors. We extend the $τ^2$-bench framework with streaming video and interactive simulated environments to evaluate audio-visual perception and tool use during ongoing conversations. The strongest audio-visual speech system, a closed cascaded baseline, completes all three task stages in only 31.7% of tasks, handles 49.0% of user audio cues and only 32.6% of positive visual cues. Through extensive evaluation across 9 systems over 1,133 hours of live audio-visual evaluation, we show that models struggle to perceive audio-visual cues and complete tasks while maintaining full-duplex interaction.",
-      "published": "2026-12-09T05:12:57Z",
-      "authors": [
-        "Aryan Vijay Bhosale",
-        "Kaousheik Jayakumar",
-        "Harshit Rajgarhia",
-        "Akhil Pothanapalli",
-        "Ramani Duraiswami",
-        "Abhishek Mukherji",
-        "Dinesh Manocha"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.14354",
-      "score": 33,
-      "status": "included — DuplexWorld-Omni: Tests full-duplex conversation, audiovisual cue handling and tool use in live computer-use, smart-home, Minecraft, pedestrian-navigation and in-car environments. Tasks and cues are graded separately using state, actions and transcript assertions."
     }
   ],
   "warnings": []
