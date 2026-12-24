@@ -2,119 +2,143 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 515,
- "admitted": 157,
+ "admitted": 165,
  "entries": [
   {
    "id": "2612.39541",
    "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
    "published": "2026-12-23T17:16:22Z",
    "score": 42,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: NextDuplex tests the timing, tool use and task completion of voice agents in Chinese contact centers.",
+   "catalogue_id": "nextduplex"
   },
   {
    "id": "2612.39366",
    "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
    "published": "2026-12-23T15:40:10Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: TwIntent-Bench tests how agents choose actions for multimodal requests. Three models process the audio attachments directly.",
+   "catalogue_id": "twintent-bench"
   },
   {
    "id": "2612.39351",
    "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
    "published": "2026-12-23T15:31:12Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: myFineNER labels entities in written Burmese. The colloquial register is text and the evaluated systems receive tokens, not speech."
   },
   {
    "id": "2612.38649",
    "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
    "published": "2026-12-23T09:11:06Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: Search-ASR introduces English and Chinese test sets for recognizing uncommon names and compares general audio language models on both.",
+   "catalogue_id": "search-asr-entities"
   },
   {
    "id": "2612.38500",
    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
    "published": "2026-12-23T07:39:44Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Imagining contributes text-only training for streaming models and evaluates them on existing benchmarks, including ProactiveVideoQA and OmniPro."
   },
   {
    "id": "2612.38242",
    "title": "ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation",
    "published": "2026-12-23T03:26:24Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: ReSpecMo generates piano hand motions from music. It does not test general spoken language models."
   },
   {
    "id": "2612.38166",
    "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
    "published": "2026-12-23T02:05:01Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: AF-JEV trains audio adapters with replay and tests them on existing classification tasks and diagnostic probes. It introduces no standalone evaluation for general spoken language models."
   },
   {
    "id": "2612.37610",
    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
    "published": "2026-12-22T18:05:51Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: the Audio-Switch component of Talk2Switch tests whether speech-enabled agents respond to interruptions, revisions and questions during robot tasks.",
+   "catalogue_id": "talk2switch-audio-switch"
   },
   {
    "id": "2612.37299",
    "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
    "published": "2026-12-22T15:32:01Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: TEA verifies execution of a benchmark procedure. The evaluated speech systems are Whisper and Qwen3-ASR recognizers."
   },
   {
    "id": "2612.37240",
    "title": "dots.scribe Technical Report",
    "published": "2026-12-22T15:08:19Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: the dots.scribe report releases a shared meeting evaluation protocol and paired duration splits. General multimodal models are tested on speaker attribution, timing and overlapping speech.",
+   "catalogue_id": "dots-scribe-meeting"
   },
   {
    "id": "2612.36905",
    "title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
    "published": "2026-12-22T12:21:24Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: Omni-Instruct tests how any-to-any models follow requests delivered through speech, text or images. It measures delivery of the requested modality separately from compliance.",
+   "catalogue_id": "omni-instruct"
   },
   {
    "id": "2612.36760",
    "title": "FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis",
    "published": "2026-12-22T10:50:31Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: FineCustomer and ContextualHL test control of speech synthesis in dedicated TTS systems. The study does not test general spoken language models."
   },
   {
    "id": "2612.36535",
    "title": "RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation",
    "published": "2026-12-22T08:26:03Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: RAPM is a prosody mapping method for the existing TOPI Challenge. It introduces no evaluation suite for general spoken language models."
   },
   {
    "id": "2612.36347",
    "title": "ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set",
    "published": "2026-12-22T06:06:30Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: ThinkVoice-Santral measures transcription accuracy for eight speech recognition systems on Turkish calls. It does not evaluate a general audio language model."
   },
   {
    "id": "2612.36113",
    "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
    "published": "2026-12-22T01:51:47Z",
    "score": 42,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: SpeechDecisionBench compares audio models and transcription pipelines on structured decisions from speech.",
+   "catalogue_id": "speechdecisionbench"
   },
   {
    "id": "2612.35593",
    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
    "published": "2026-12-21T18:59:32Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: the paper introduces Skydive-Arena alongside its agent. It tests live desktop actions with timed speech and includes two general audio models.",
+   "catalogue_id": "skydive-arena"
   },
   {
    "id": "2612.34537",

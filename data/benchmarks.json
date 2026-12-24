@@ -14695,6 +14695,273 @@
       ],
       "summary": "A comparative evaluation of accessibility and security across ten audio challenge datasets. The study covers both transcription and reasoning, with human participants and general audio-language models.",
       "note": "The Atlas supplies this descriptive name. This entry documents the scope of the evaluation and its human usability component. It contains no solver rankings or implementation instructions."
+    },
+    {
+      "id": "speechdecisionbench",
+      "name": "SpeechDecisionBench",
+      "full_title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+      "arxiv_id": "2612.36113",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36113",
+      "code": null,
+      "data": null,
+      "categories": [
+        "reasoning",
+        "spoken-qa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "tasks": [
+        "binary judgments",
+        "choose among options",
+        "assign an ordinal score"
+      ],
+      "size": "7,672 decisions from 1,901 synthetic clips (42.9 hours), including 1,230 Challenge decisions",
+      "io": "speech clip + question and permitted answers → distribution over structured decisions",
+      "metrics": [
+        "Overall decision score",
+        "Accuracy",
+        "AUC",
+        "Brier score",
+        "Spearman correlation",
+        "Normalized mean absolute error",
+        "Ranked probability score",
+        "Median latency"
+      ],
+      "summary": "A caller may withdraw consent or change a booking. Each question asks for a decision based on the conversation. The same five models answer directly from speech and from Whisper transcripts.",
+      "note": "The Atlas uses point estimates from Tables 4 and 5 for the full set and the Challenge subset. The paper multiplies scores by 100 and reports median time per decision in seconds. Lower is better for Brier scores, nMAE, RPS and latency. Both Gemma-4-12B-IT rows are unranked on Challenge because that model helped select the subset. The tables here retain those estimates without ranking them."
+    },
+    {
+      "id": "skydive-arena",
+      "name": "Skydive-Arena",
+      "full_title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "arxiv_id": "2612.35593",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "code": "https://github.com/MiG-NJU/MiniSkydive",
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "tasks": [
+        "coordinate audio and visual events",
+        "react to live revisions",
+        "track changes over time"
+      ],
+      "size": "13 interactive tasks across five categories",
+      "io": "live browser state + timed speech → actions as the environment changes",
+      "metrics": [
+        "Overall mean points",
+        "Category mean points"
+      ],
+      "summary": "Desktop tasks keep running while the agent decides what to do. Spoken instructions can change what the agent should click, when to act or whether to hold back.",
+      "note": "Table 4 uses the English audio track and scores each task out of 1,000. The five category means and the overall mean are copied separately. The Atlas includes the proprietary reference, two audio models and four agent configurations with a documented streaming speech front end. The other two GUI baselines have no clearly identified speech path."
+    },
+    {
+      "id": "omni-instruct",
+      "name": "Omni-Instruct",
+      "full_title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+      "arxiv_id": "2612.36905",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36905",
+      "code": null,
+      "data": null,
+      "categories": [
+        "instruction-following",
+        "audio-grounding"
+      ],
+      "tasks": [
+        "recognize the requested output form",
+        "follow spoken requirements",
+        "satisfy task rubrics"
+      ],
+      "size": "1,800 instances in 12 context and output combinations covering 25 subtasks",
+      "io": "text, image or spoken request + optional context → text, image or audio",
+      "metrics": [
+        "Routing accuracy",
+        "Conditional compliance",
+        "End-to-end score"
+      ],
+      "summary": "A response can arrive in the requested format and still miss an instruction. This benchmark checks the output modality first, then scores the requirements that the user specified.",
+      "note": "Table 2 uses a 0–100 scale. Conditional compliance covers correctly routed responses. The end-to-end score assigns zero to routing failures. Each breakdown varies one axis, so an audio instruction, audio context and requested audio output describe different subsets. The MIO row retains the family label used by the authors."
+    },
+    {
+      "id": "dots-scribe-meeting",
+      "name": "dots.scribe Meeting Evaluation",
+      "full_title": "dots.scribe Technical Report",
+      "arxiv_id": "2612.37240",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37240",
+      "code": "https://github.com/studio-dots-ai/dots.scribe",
+      "data": null,
+      "categories": [
+        "long-form",
+        "paralinguistics",
+        "multilingual"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "tasks": [
+        "attribute words to speakers",
+        "locate speech in time",
+        "identify simultaneous speakers"
+      ],
+      "size": "2,163 short clips and 196 long sessions across three meeting corpora, plus 160 blind single-channel sessions",
+      "io": "meeting audio → transcripts with speaker labels and time spans",
+      "metrics": [
+        "cpWER or cpCER",
+        "Time-constrained error rate",
+        "Diarization error rate",
+        "Overlap F1",
+        "Sustained overlap recall",
+        "Exact speaker count accuracy"
+      ],
+      "summary": "The protocol pairs short and long meetings and applies a shared pause convention. Two measures check whether the system preserves simultaneous speech when speakers talk over one another.",
+      "note": "The Atlas supplies this descriptive title. Tables 2 and 3 cover general multimodal models only. AMI uses word errors and the two Chinese corpora use character errors. The published macro averages combine the three corpora. Lower is better for error rates, which can exceed 100%. Qwen3.8-Omni-Flash has no long-split result because of the input duration limit. The blind NOTSOFAR-1 scores use a separate protocol."
+    },
+    {
+      "id": "talk2switch-audio-switch",
+      "name": "Talk2Switch (Audio-Switch)",
+      "full_title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "arxiv_id": "2612.37610",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37610",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "dialogue"
+      ],
+      "tasks": [
+        "pause and resume a task",
+        "revise a goal",
+        "clarify a request",
+        "answer while working"
+      ],
+      "size": "370 cases spanning eight spoken interaction types",
+      "io": "spoken requests during robot execution → task-management actions or spoken answers",
+      "metrics": [
+        "Interaction success rate",
+        "Target success rate",
+        "Instruction success rate",
+        "Speech–action separation",
+        "Question answering success"
+      ],
+      "summary": "A robot may need to pause, defer a request or answer a question while moving an object. Audio-Switch checks whether it responds at the right time and preserves the intended task.",
+      "note": "Table 2 covers spoken interaction only. The instruction metric includes execution constraints. The ASR + Agent baseline receives oracle coordinates and stage-completion feedback. SHINE checks its own progress. The two external systems use their own configurations. The direct transcription-to-controller baseline and text-only task switching are outside this table."
+    },
+    {
+      "id": "nextduplex",
+      "name": "NextDuplex",
+      "full_title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+      "arxiv_id": "2612.39541",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39541",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "domain"
+      ],
+      "languages": [
+        "Chinese"
+      ],
+      "tasks": [
+        "Turn timing",
+        "Interruption handling",
+        "Tool use",
+        "Call resolution"
+      ],
+      "size": "9 component tasks, 300 audio replay probes and 120 simulated calls across 5 industries",
+      "io": "caller speech and access to tools → spoken replies, tool calls and final task state",
+      "metrics": [
+        "Joint pass rate",
+        "Balanced accuracy",
+        "Tool accuracy",
+        "Four-gate pass rate",
+        "Speech MOS",
+        "Response latency"
+      ],
+      "summary": "Can an agent wait through a pause, yield to an interruption and still finish a call? Fixed recordings isolate these behaviors. In simulated calls, the agent must also use the right tools and leave the database and simulated phone in the required state.",
+      "note": "Table 4 covers replay probes (P2) and simulated calls (P3) with a 1.5-second deadline. The Atlas shows four general speech models and one Pipecat pipeline. Time offsets, stop times and times to first audio are medians. GPT-RT-2.1 never yielded within the deadline, so its stop time is undefined. Speech MOS is an estimate from UTMOSv2. The paper does not specify the Qwen3.5-Omni realtime variant."
+    },
+    {
+      "id": "search-asr-entities",
+      "name": "Search-ASR Entity Benchmarks",
+      "full_title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "arxiv_id": "2612.38649",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38649",
+      "code": null,
+      "data": null,
+      "categories": [
+        "domain",
+        "multilingual"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "tasks": [
+        "Speech recognition",
+        "Entity transcription"
+      ],
+      "size": "498 synthetic English utterances covering 249 entities and 395 recorded Chinese utterances covering 200 entities",
+      "io": "speech containing an uncommon name → transcript",
+      "metrics": [
+        "Word error rate",
+        "Character error rate",
+        "Entity recall",
+        "Mean judge score"
+      ],
+      "summary": "A transcript can get nearly every word right and still miss the one name a listener needs. These tests measure how often models recover uncommon names in noisy English speech and in Chinese speech that includes English names.",
+      "note": "The Atlas uses a descriptive title for the two test sets in Section 4 and Appendix A. Table 1 supplies six general audio model baselines, including Gemini 3.1 Pro Preview. Error rates and entity recall are percentages. The judge assigns 0, 0.5 or 1 per example. Lower error rates are better."
+    },
+    {
+      "id": "twintent-bench",
+      "name": "TwIntent-Bench",
+      "full_title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
+      "arxiv_id": "2612.39366",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.39366",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "audio-grounding"
+      ],
+      "tasks": [
+        "Intent classification",
+        "Tool selection",
+        "Clarification",
+        "Task completion"
+      ],
+      "size": "2,226 multimodal requests with three phrasings per intent",
+      "io": "written request, optional media attachment and available tools → first action and task outcome",
+      "metrics": [
+        "Intent accuracy",
+        "Task success rate"
+      ],
+      "summary": "An agent must decide whether to call a tool, ask a question, answer directly or explain why it cannot help. A simulated environment then checks whether the agent completed the task. Some requests include a speech recording as an attachment.",
+      "note": "Only three models received audio directly (Table 4). Table 2 reports intent accuracy for audio attachments separately. Overall scores also include other modalities. “All three” requires success on every phrasing of the same intent. The paper uses short model names and does not give checkpoint revisions."
     }
   ]
 }

@@ -2012,6 +2012,156 @@
       "name": "Gemma-4-E4B-it + VSFT (OmniStream)",
       "org": "Meta / Johns Hopkins University",
       "type": "e2e"
+    },
+    {
+      "id": "gemma-4-e2b-it",
+      "name": "Gemma-4-E2B-it",
+      "org": "Google",
+      "type": "e2e"
+    },
+    {
+      "id": "cascade:sdb-whisper-large-v3-voxtral-small",
+      "name": "Whisper Large-v3 + Voxtral-Small-24B-2507 (SpeechDecisionBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:sdb-whisper-large-v3-voxtral-mini",
+      "name": "Whisper Large-v3 + Voxtral-Mini-3B-2507 (SpeechDecisionBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:sdb-whisper-large-v3-gemma-4-12b-it",
+      "name": "Whisper Large-v3 + Gemma-4-12B-IT (SpeechDecisionBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:sdb-whisper-large-v3-gemma-4-e4b",
+      "name": "Whisper Large-v3 + Gemma-4-E4B-IT (SpeechDecisionBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:sdb-whisper-large-v3-gemma-4-e2b-it",
+      "name": "Whisper Large-v3 + Gemma-4-E2B-IT (SpeechDecisionBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "skydive",
+      "name": "Skydive",
+      "org": "OpenAI",
+      "type": "e2e"
+    },
+    {
+      "id": "cascade:skydive-arena-baseline-cua",
+      "name": "Baseline CUA (Skydive-Arena)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:skydive-arena-freefall",
+      "name": "Freefall (Skydive-Arena)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:skydive-arena-open-skydive",
+      "name": "Open-Skydive (Skydive-Arena)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:skydive-arena-miniskydive",
+      "name": "MiniSkydive (Skydive-Arena)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "ar-omni",
+      "name": "AR-Omni",
+      "org": "HK PolyU / USTC / HIT",
+      "type": "e2e"
+    },
+    {
+      "id": "mio",
+      "name": "MIO",
+      "org": "Beihang University and collaborators",
+      "type": "e2e"
+    },
+    {
+      "id": "modaverse",
+      "name": "ModaVerse",
+      "org": "University of Adelaide / Monash University",
+      "type": "e2e"
+    },
+    {
+      "id": "hyperclova-x-8b-omni",
+      "name": "HyperCLOVA X 8B Omni",
+      "org": "NAVER Cloud",
+      "type": "e2e"
+    },
+    {
+      "id": "qwen3-8-omni-flash",
+      "name": "Qwen3.8-Omni-Flash",
+      "org": "Alibaba",
+      "type": "e2e"
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "org": "Google",
+      "type": "e2e"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "org": "OpenAI",
+      "type": "e2e"
+    },
+    {
+      "id": "ellsa",
+      "name": "ELLSA",
+      "org": "Tsinghua University / ByteDance",
+      "type": "e2e"
+    },
+    {
+      "id": "roboomni",
+      "name": "RoboOmni",
+      "org": "Fudan University and collaborators",
+      "type": "e2e"
+    },
+    {
+      "id": "cascade:talk2switch-asr-agent",
+      "name": "Whisper Large-v3 + Qwen3.8-27B + π0.5 (Audio-Switch)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:talk2switch-shine",
+      "name": "SHINE + π0.5 (Audio-Switch)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:nextduplex-pipecat-qwen-plus",
+      "name": "Pipecat + Qwen-Plus (NextDuplex)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "qwen3-5-omni-realtime",
+      "name": "Qwen3.5-Omni Realtime (variant unspecified)",
+      "org": "Alibaba",
+      "type": "e2e"
+    },
+    {
+      "id": "qwen-audio-3-1-realtime-flash",
+      "name": "Qwen-Audio-3.1-Realtime-Flash",
+      "org": "Alibaba Group",
+      "type": "e2e"
     }
   ]
 }

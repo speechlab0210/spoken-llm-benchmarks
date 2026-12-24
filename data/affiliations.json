@@ -29716,6 +29716,358 @@
     }
    ],
    "verify_note": "Affiliations checked against the first page of the v1 PDF and the HTML. No country is printed. The first listed institution of the first author is marked as lead."
+  },
+  "speechdecisionbench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 9,
+   "institutions": [
+    {
+     "inst": "capital-one",
+     "raw": "Capital One, USA",
+     "unit": null,
+     "country": "US",
+     "printed_country": "US",
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The PDF and HTML list nine authors with one shared affiliation. The feed displays only the first eight names."
+  },
+  "skydive-arena": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 6,
+   "institutions": [
+    {
+     "inst": "nanjing-university",
+     "raw": "Nanjing University",
+     "unit": "MiG Team",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The cover attributes the work to the MiG Team. The Contributors section lists six researchers. No country is printed."
+  },
+  "omni-instruct": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 4,
+   "institutions": [
+    {
+     "inst": "seoul-national-university",
+     "raw": "Seoul National University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "naver",
+     "raw": "NAVER Cloud AI",
+     "unit": "Cloud AI",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "kaist",
+     "raw": "KAIST AI",
+     "unit": "AI",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The author superscripts on page 1 place the first and last authors at Seoul National University and the third author at both other institutions. No country is printed."
+  },
+  "dots-scribe-meeting": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 16,
+   "institutions": [
+    {
+     "inst": "xiaohongshu",
+     "raw": "dots, Xiaohongshu Inc.",
+     "unit": "dots",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "shanghai-jiao-tong-university",
+     "raw": "X-LANCE Lab, School of Computer Science, Shanghai Jiao Tong University",
+     "unit": "X-LANCE Lab, School of Computer Science",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "nanjing-university",
+     "raw": "Nanjing University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The cover lists dots.scribe Team. The Contributors section on page 19 maps sixteen authors to three institutions. The first two authors contributed equally. No country is printed."
+  },
+  "talk2switch-audio-switch": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 8,
+   "institutions": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua Shenzhen International Graduate School, Tsinghua University",
+     "unit": "Tsinghua Shenzhen International Graduate School",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The first page gives one joint affiliation for eight authors. Shenzhen is part of the school name. No country is printed."
+  },
+  "nextduplex": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 15,
+   "institutions": [
+    {
+     "inst": "the-hong-kong-polytechnic-university",
+     "raw": "The Hong Kong Polytechnic University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "yiwise-zhivita-agentlab",
+     "raw": "Yiwise-Zhivita AgentLab",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The cover credits the NextDuplex Team. The roster on PDF page 15 lists three project leads and twelve contributors. No country is printed."
+  },
+  "search-asr-entities": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 10,
+   "institutions": [
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Token Hub, Alibaba Group",
+     "unit": "Alibaba Token Hub",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "university-of-science-and-technology-of-china",
+     "raw": "University of Science and Technology of China",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "shanghai-jiao-tong-university",
+     "raw": "Shanghai Jiao Tong University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Author superscripts on PDF page 1 link ten authors to three institutions. No country is printed."
+  },
+  "twintent-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 3,
+   "institutions": [
+    {
+     "inst": "naver",
+     "raw": "NAVER CLOUD AI",
+     "unit": "NAVER CLOUD AI",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "korea-university",
+     "raw": "Korea University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "yonsei-university",
+     "raw": "Yonsei University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF page 1 lists all three authors at NAVER CLOUD AI. The first and second authors also list Korea University and Yonsei University respectively. No country is printed."
   }
  },
  "models": {
@@ -37211,6 +37563,538 @@
    "evidence_url": "https://arxiv.org/html/2612.31986v1#S5.SS1",
    "evidence_quote": "with LoRA",
    "note": "The OmniStream authors trained this VSFT adapter on Gemma-4-E4B-it. The affiliations identify the adaptation team. The base model retains its own builder record. Training is described in Sections 4 and 5.1. The official evaluation instructions specify the underlying checkpoint."
+  },
+  "gemma-4-e2b-it": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "raw": "Google",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/google/gemma-4-E2B-it",
+   "evidence_quote": "gemma-4-E2B-it",
+   "note": "The official Google checkpoint matches the instruction-tuned E2B model in SpeechDecisionBench."
+  },
+  "cascade:sdb-whisper-large-v3-voxtral-small": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.36113v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 pairs Whisper Large-v3 with the transcript input of Voxtral-Small-24B-2507."
+  },
+  "cascade:sdb-whisper-large-v3-voxtral-mini": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.36113v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 pairs Whisper Large-v3 with the transcript input of Voxtral-Mini-3B-2507."
+  },
+  "cascade:sdb-whisper-large-v3-gemma-4-12b-it": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.36113v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 pairs Whisper Large-v3 with the transcript input of Gemma-4-12B-IT."
+  },
+  "cascade:sdb-whisper-large-v3-gemma-4-e4b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.36113v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 pairs Whisper Large-v3 with the transcript input of Gemma-4-E4B-IT."
+  },
+  "cascade:sdb-whisper-large-v3-gemma-4-e2b-it": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.36113v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 pairs Whisper Large-v3 with the transcript input of Gemma-4-E2B-IT."
+  },
+  "skydive": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "openai",
+     "raw": "OpenAI",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://openai.com/index/meet-skydive/",
+   "evidence_quote": "Meet Skydive",
+   "note": "The provider identifies the desktop agent. MiniSkydive Section 5.1 names it as the proprietary reference."
+  },
+  "cascade:skydive-arena-baseline-cua": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.35593v1",
+   "evidence_quote": null,
+   "note": "The tested configuration in Section 5.1 uses Silero-VAD, Qwen3-ASR-1.7B and DeepSeek-V4.1-Flash. The record describes the full system used for Table 4."
+  },
+  "cascade:skydive-arena-freefall": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.35593v1",
+   "evidence_quote": null,
+   "note": "The tested configuration in Section 5.1 uses Silero-VAD, Qwen3-ASR-1.7B and DeepSeek-V4.1-Flash. The record describes the full system used for Table 4."
+  },
+  "cascade:skydive-arena-open-skydive": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.35593v1",
+   "evidence_quote": null,
+   "note": "The tested configuration in Section 5.1 uses Silero-VAD, Qwen3-ASR-1.7B and DeepSeek-V4.1-Flash. The record describes the full system used for Table 4."
+  },
+  "cascade:skydive-arena-miniskydive": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.35593v1",
+   "evidence_quote": null,
+   "note": "The tested configuration in Section 5.1 uses Silero-VAD, Qwen3-ASR-1.7B and DeepSeek-V4.1-Flash. The record describes the full system used for Table 4."
+  },
+  "ar-omni": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "the-hong-kong-polytechnic-university",
+     "raw": "The Hong Kong Polytechnic University",
+     "unit": null,
+     "lead": true,
+     "country": "HK",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "university-of-science-and-technology-of-china",
+     "raw": "University of Science and Technology of China",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "harbin-institute-of-technology",
+     "raw": "Harbin Institute of Technology",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2601.17761v1",
+   "evidence_quote": null,
+   "note": "The author block lists Hong Kong Polytechnic University, USTC and Harbin Institute of Technology (Shenzhen)."
+  },
+  "mio": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "beihang-university",
+     "raw": "Beihang University",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "01-ai",
+     "raw": "01.AI",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "multimodal-art-projection-m-a-p",
+     "raw": "Multimodal Art Projection (M-A-P)",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "the-hong-kong-polytechnic-university",
+     "raw": "The Hong Kong Polytechnic University",
+     "unit": null,
+     "lead": false,
+     "country": "HK",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "aiwaves",
+     "raw": "AIWaves",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "university-of-alberta",
+     "raw": "University of Alberta",
+     "unit": null,
+     "lead": false,
+     "country": "CA",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "university-of-waterloo",
+     "raw": "University of Waterloo",
+     "unit": null,
+     "lead": false,
+     "country": "CA",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "university-of-manchester",
+     "raw": "University of Manchester",
+     "unit": null,
+     "lead": false,
+     "country": "GB",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "institute-of-automation-chinese-academy-of-sciences",
+     "raw": "Institute of Automation, Chinese Academy of Sciences",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "peking-university",
+     "raw": "Peking University",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "hong-kong-university-of-science-and-technology",
+     "raw": "Hong Kong University of Science and Technology",
+     "unit": null,
+     "lead": false,
+     "country": "HK",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2409.17692v1",
+   "evidence_quote": null,
+   "note": "The model paper lists the MIO collaboration. Omni-Instruct gives the family name without specifying an instruction-tuned checkpoint."
+  },
+  "modaverse": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "university-of-adelaide",
+     "raw": "University of Adelaide",
+     "unit": null,
+     "lead": true,
+     "country": "AU",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "monash-university",
+     "raw": "Monash University",
+     "unit": null,
+     "lead": false,
+     "country": "AU",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2401.06395v1",
+   "evidence_quote": null,
+   "note": "The model paper identifies the two participating universities."
+  },
+  "hyperclova-x-8b-omni": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "naver",
+     "raw": "NAVER",
+     "unit": null,
+     "lead": true,
+     "country": "KR",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/abs/2601.01792",
+   "evidence_quote": "NAVER Cloud HyperCLOVA X Team",
+   "note": "Omni-Instruct cites this technical report for HCX-Omni."
+  },
+  "qwen3-8-omni-flash": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Group",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://help.aliyun.com/en/model-studio/qwen-omni",
+   "evidence_quote": "qwen3.8-omni-flash",
+   "note": "The documentation lists the audio and video understanding model and the realtime endpoint separately."
+  },
+  "gemini-4-neon": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "raw": "Google",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+   "evidence_quote": "Gemini 4 Neon",
+   "note": "The Google DeepMind card identifies the Neon model. The evaluation used medium thinking effort."
+  },
+  "gpt-6-3-astra": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "openai",
+     "raw": "OpenAI",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+   "evidence_quote": "GPT-6.3 Astra",
+   "note": "The provider identifies the model used in a single multimodal API call per recording in the meeting evaluation."
+  },
+  "ellsa": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua University",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "bytedance",
+     "raw": "ByteDance",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2510.16756v1",
+   "evidence_quote": null,
+   "note": "The original paper identifies the end-to-end speech, vision and action model tested in Audio-Switch."
+  },
+  "roboomni": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "fudan-university",
+     "raw": "Fudan University",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "shanghai-innovation-institute",
+     "raw": "Shanghai Innovation Institute",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "national-university-of-singapore",
+     "raw": "National University of Singapore",
+     "unit": null,
+     "lead": false,
+     "country": "SG",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2510.23763v1",
+   "evidence_quote": null,
+   "note": "The author block names Fudan University, Shanghai Innovation Institute and the National University of Singapore."
+  },
+  "cascade:talk2switch-asr-agent": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.37610v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 specifies a single language agent with oracle coordinates and stage-completion feedback."
+  },
+  "cascade:talk2switch-shine": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.37610v1",
+   "evidence_quote": null,
+   "note": "Section 4.1 and reference 40 specify Qwen3.8-Omni-Flash-Realtime for speech and Qwen3.8-27B for the four agent roles with a fine-tuned π0.5 executor."
+  },
+  "cascade:nextduplex-pipecat-qwen-plus": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.39541v1",
+   "evidence_quote": "Pipecat paired with Qwen-Plus",
+   "note": "The authors combine a modular Pipecat voice pipeline with Qwen-Plus. No single builder is assigned."
+  },
+  "qwen3-5-omni-realtime": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Group",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://help.aliyun.com/en/model-studio/omni-realtime-api",
+   "evidence_quote": "qwen3.5-omni-plus-realtime",
+   "note": "Alibaba Cloud lists both Plus and Flash realtime variants. NextDuplex reports only Qwen3.5-Omni-RT, so this entry keeps the family label."
+  },
+  "qwen-audio-3-1-realtime-flash": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Group",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://help.aliyun.com/en/model-studio/qwen-audio-realtime-user-guides",
+   "evidence_quote": "qwen-audio-3.1-realtime-flash",
+   "note": "The Alibaba Cloud model guide identifies the Flash realtime model abbreviated as Qwen-Audio-3.1-Flash-RT in NextDuplex."
   }
  }
 }
