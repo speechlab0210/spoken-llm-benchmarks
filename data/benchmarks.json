@@ -14962,6 +14962,107 @@
       ],
       "summary": "An agent must decide whether to call a tool, ask a question, answer directly or explain why it cannot help. A simulated environment then checks whether the agent completed the task. Some requests include a speech recording as an attachment.",
       "note": "Only three models received audio directly (Table 4). Table 2 reports intent accuracy for audio attachments separately. Overall scores also include other modalities. “All three” requires success on every phrasing of the same intent. The paper uses short model names and does not give checkpoint revisions."
+    },
+    {
+      "id": "aac-bench",
+      "name": "AAC-Bench",
+      "full_title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "arxiv_id": "2612.40235",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40235",
+      "code": null,
+      "data": "https://huggingface.co/datasets/ML4USpeech/AAC-Bench",
+      "categories": [
+        "audio-grounding",
+        "voice-agent"
+      ],
+      "tasks": [
+        "Decide when to intervene",
+        "Adjust length and volume",
+        "Decide whom to address",
+        "Protect private information"
+      ],
+      "size": "2,254 synthetic audio scenes from 168 scenarios, including a human-rated subset of 523 clips",
+      "io": "spoken request and surrounding sounds → one choice for each of five response policies",
+      "metrics": [
+        "AAC-F1",
+        "Action recall",
+        "Action precision",
+        "False alarm rate",
+        "Event recognition",
+        "Unwarranted action rate"
+      ],
+      "summary": "Should an assistant read a private message aloud if someone else has just entered the room? Paired recordings change a sound around the speaker while keeping the request fixed. The model chooses how to respond, and the test scores those choices before any speech is generated.",
+      "note": "Table 3 reports macro F1 across five policies. Tables 4–6 separate the effects of hearing the request and hearing the scene. The text-only condition is a control. Scores on recognized events use a different subset for each model. A false alarm counts a policy change where the default was correct. An unwarranted action counts a clip with at least one such change. The MiMo label follows the paper, which gives no checkpoint suffix."
+    },
+    {
+      "id": "tango-realtime-human",
+      "name": "Tango-Realtime Human Eval",
+      "full_title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+      "arxiv_id": "2612.40543",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40543",
+      "code": null,
+      "data": null,
+      "categories": [
+        "interactivity",
+        "dialogue"
+      ],
+      "languages": [
+        "Mandarin Chinese"
+      ],
+      "tasks": [
+        "Track changing constraints",
+        "Handle interruptions",
+        "Switch tasks",
+        "Respond to a changing scene"
+      ],
+      "size": "80 scripts across 34 capabilities, with 40 voice tasks and 40 video tasks",
+      "io": "live Mandarin conversation with optional video → interactive responses rated by reviewers",
+      "metrics": [
+        "Mean human rating (0–4)"
+      ],
+      "summary": "A caller moves a Beijing meeting to 11:30 p.m. Does the assistant realize that Tokyo is already on the next day? Reviewers speak naturally while following shared goals and checking at least two points in each task.",
+      "note": "The Atlas uses a descriptive name for the task bank in Section 4.2. Figure 8(a) compares four systems on shared voice tasks only. Reviewers score each session from 0 to 4. The authors average scores within a task and give each task equal weight. The meeting example in Figure 8(b) is a single case and is excluded from the table."
+    },
+    {
+      "id": "duplexcua-ubuntu",
+      "name": "DuplexCUA-Ubuntu",
+      "full_title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "arxiv_id": "2612.40869",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40869",
+      "code": null,
+      "data": null,
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "multilingual"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "tasks": [
+        "Operate a live desktop",
+        "Interpret a hesitant request",
+        "Stop or revise an action",
+        "Ignore side conversations"
+      ],
+      "size": "834 episodes from 107 base tasks in 10 Ubuntu applications, including 415 English and 419 Chinese episodes",
+      "io": "streaming speech and desktop screenshots → keyboard and mouse actions on a live desktop",
+      "metrics": [
+        "Task success rate",
+        "Full-duplex retention",
+        "Start and completion latency",
+        "Process and stop violations",
+        "Paired success rate drop"
+      ],
+      "summary": "A user may correct a file name while the agent is already moving a document. The test checks both the final desktop state and the steps taken to get there. It also checks whether the agent stops when asked and ignores speech meant for someone else.",
+      "note": "Table 3 compares complete systems on desktop actions. Speech synthesis is inactive during testing. Retention divides full-duplex success by standard success. Latencies start at the end of the last request directed to the agent and cover successful tasks without a stop command. Tables 14 and 15 break down interactions and languages. One Chinese append task failed at the virtual machine level for Duopra with GUI-Owl, leaving 833 valid episodes for that pair. The earlier DuplexCUA-Bench covers Web and macOS tasks."
     }
   ]
 }

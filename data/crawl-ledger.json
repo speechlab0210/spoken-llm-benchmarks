@@ -2,42 +2,50 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 520,
- "admitted": 165,
+ "admitted": 168,
  "entries": [
   {
    "id": "2612.40984",
    "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
    "published": "2026-12-24T13:45:31Z",
    "score": 30,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: OneCritic evaluates generated videos against quality and consistency criteria. Speech in a video is part of the material being judged. The benchmark does not test voice agents responding to users."
   },
   {
    "id": "2612.40869",
    "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
    "published": "2026-12-24T12:08:19Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: DuplexCUA-Ubuntu tests spoken task changes on live Linux desktops. It has its own tasks, starting states and verification rules alongside the earlier Web and macOS benchmark.",
+   "catalogue_id": "duplexcua-ubuntu"
   },
   {
    "id": "2612.40543",
    "title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
    "published": "2026-12-24T08:04:20Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: Section 4.2 of the Tango-Realtime report introduces a shared bank of 80 interaction scripts and a human scoring protocol. Four systems are compared on the voice tasks.",
+   "catalogue_id": "tango-realtime-human"
   },
   {
    "id": "2612.40235",
    "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
    "published": "2026-12-24T03:17:27Z",
    "score": 51,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: AAC-Bench tests whether general audio models adapt their replies to nearby sounds, including when a distracting sound should change nothing.",
+   "catalogue_id": "aac-bench"
   },
   {
    "id": "2612.40210",
    "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
    "published": "2026-12-24T02:45:25Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "already catalogued",
+   "verdict": "reviewed — out of scope: the only audio task in FinDecide reuses the English vocal confidence test from DualEvasion, already in the Atlas. Table 3 attributes its general audio model results to the original study."
   },
   {
    "id": "2612.39541",

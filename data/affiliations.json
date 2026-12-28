@@ -30068,6 +30068,132 @@
     }
    ],
    "verify_note": "PDF page 1 lists all three authors at NAVER CLOUD AI. The first and second authors also list Korea University and Yonsei University respectively. No country is printed."
+  },
+  "aac-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 4,
+   "institutions": [
+    {
+     "inst": "ho-chi-minh-city-university-of-technology",
+     "raw": "Ho Chi Minh city University of Technology, VNU-HCM, Vietnam",
+     "unit": null,
+     "country": "VN",
+     "printed_country": "VN",
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "All four authors list the same university and Vietnam on PDF page 1."
+  },
+  "tango-realtime-human": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 21,
+   "institutions": [
+    {
+     "inst": "today-lab",
+     "raw": "Today Lab",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The cover credits Today Lab. Page 22 names five core contributors, fourteen contributors and two project leaders. No country is printed."
+  },
+  "duplexcua-ubuntu": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 8,
+   "institutions": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Department of Automation, Tsinghua University",
+     "unit": "Department of Automation",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "institute-of-computing-technology-chinese-academy-of-sciences",
+     "raw": "Institute of Computing Technology, Chinese Academy of Sciences",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "cybopal-lab",
+     "raw": "CyboPal Lab",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "institute-of-software-chinese-academy-of-sciences",
+     "raw": "Institute of Software, Chinese Academy of Sciences",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The cover credits the DuplexOne Team. The author list on page 21 assigns eight authors to four institutions. No country is printed."
   }
  },
  "models": {
@@ -38095,6 +38221,244 @@
    "evidence_url": "https://help.aliyun.com/en/model-studio/qwen-audio-realtime-user-guides",
    "evidence_quote": "qwen-audio-3.1-realtime-flash",
    "note": "The Alibaba Cloud model guide identifies the Flash realtime model abbreviated as Qwen-Audio-3.1-Flash-RT in NextDuplex."
+  },
+  "mimo-v2-6-flash": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "xiaomi",
+     "raw": "Xiaomi",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://hieugiaosu.github.io/AAC-Bench/",
+   "evidence_quote": "MiMo-V2.6-Flash",
+   "note": "The AAC-Bench project lists Xiaomi for the 309B Flash system. Xiaomi also lists the family at https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL. The benchmark does not name an RL checkpoint."
+  },
+  "step-audio-r1-1": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "stepfun",
+     "raw": "StepFun",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/stepfun-ai/Step-Audio-R1.1",
+   "evidence_quote": "stepfun-ai/Step-Audio-R1.1",
+   "note": "The StepFun model card identifies version R1.1 separately from R1."
+  },
+  "tango-realtime-36b": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "today-lab",
+     "raw": "Today Lab",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/pdf/2612.40543v1#page=1",
+   "evidence_quote": "Today Lab",
+   "note": "The technical report credits Today Lab on the cover. The team roster appears on page 22."
+  },
+  "cascade:duplexone-qwen-asr-tts-opencua-7b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Cascade + OpenCUA-7B",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-qwen-asr-tts-gui-owl-1.5-8b-instruct": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Cascade + GUI-Owl-1.5-8B-Instruct",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-qwen-asr-tts-scalecua-qwen3.5-osworld": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Cascade + ScaleCUA-qwen3.5-osworld",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-duopra-opencua-7b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Duopra + OpenCUA-7B",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-duopra-gui-owl-1.5-8b-instruct": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Duopra + GUI-Owl-1.5-8B-Instruct",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-duopra-scalecua-qwen3.5-osworld": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Duopra + ScaleCUA-qwen3.5-osworld",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-gander-opencua-7b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Gander + OpenCUA-7B",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-gander-gui-owl-1.5-8b-instruct": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Gander + GUI-Owl-1.5-8B-Instruct",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "cascade:duplexone-gander-scalecua-qwen3.5-osworld": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "Gander + ScaleCUA-qwen3.5-osworld",
+   "note": "Section 6 and Tables 3 and 14 identify this speech and desktop system. The scores belong to the complete configuration."
+  },
+  "duplexone-sft": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua University",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "institute-of-computing-technology-chinese-academy-of-sciences",
+     "raw": "Institute of Computing Technology, Chinese Academy of Sciences",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "cybopal-lab",
+     "raw": "CyboPal Lab",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "institute-of-software-chinese-academy-of-sciences",
+     "raw": "Institute of Software, Chinese Academy of Sciences",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "DuplexOne Team",
+   "note": "The report distinguishes supervised training from online reinforcement learning. The author list on page 21 supplies the team affiliations. No country is printed."
+  },
+  "duplexone-rl": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua University",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "institute-of-computing-technology-chinese-academy-of-sciences",
+     "raw": "Institute of Computing Technology, Chinese Academy of Sciences",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "cybopal-lab",
+     "raw": "CyboPal Lab",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "institute-of-software-chinese-academy-of-sciences",
+     "raw": "Institute of Software, Chinese Academy of Sciences",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.40869v1",
+   "evidence_quote": "DuplexOne Team",
+   "note": "The report distinguishes supervised training from online reinforcement learning. The author list on page 21 supplies the team affiliations. No country is printed."
   }
  }
 }
