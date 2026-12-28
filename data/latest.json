@@ -1,9 +1,104 @@
 {
-  "fetched_at": "2026-12-27T23:14:04Z",
+  "fetched_at": "2026-12-28T22:31:54Z",
   "window_days": 10,
-  "scanned": 0,
-  "flagged_today": 0,
+  "scanned": 92,
+  "flagged_today": 5,
   "candidates": [
+    {
+      "id": "2612.40235",
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "abstract": "Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a benchmark for evaluating Audio as Context: whether environmental audio appropriately shapes an agent's behavior, rather than serving as the prediction target itself. Even frontier models struggle: when context must be heard rather than read, AAC-F1 drops by 30% for MiMo-V2.6-Flash (from 79.7 to 55.6) and 45% for Gemini 3.8 Live (from 82.9 to 45.8). We identify two failure patterns. First, most models recognize key acoustic events less reliably when the user is speaking than when the sound occurs alone. Second, even when the event is recognized, models often fail to act on it, despite choosing correctly when the same scene is given as text. These results suggest that, for the strongest models, failures stem less from policy understanding than from how audio context is perceived and used, motivating more context-aware, proactive voice agents.",
+      "published": "2026-12-24T03:17:27Z",
+      "authors": [
+        "The Hieu Pham",
+        "Phuc Huynh",
+        "Long Quan Ton",
+        "Duc Dung Nguyen"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.40235",
+      "score": 51,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.40984",
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+      "published": "2026-12-24T13:45:31Z",
+      "authors": [
+        "Hongyi Fu",
+        "Bin Wen",
+        "Kai Cheng",
+        "Haonan Fan",
+        "Changyi Liu",
+        "Zeyu Wang",
+        "Xuanyu Zheng"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.40984",
+      "score": 30,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.40543",
+      "title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+      "abstract": "Human interaction is inherently streaming and always-on, yet most strong omnimodal models remain turn-based, and single-sequence streaming protocols interleave observations with reply tokens in ways that disrupt generation and shift the base output distribution. We present Tango-Realtime-36B and Tango-Realtime-Lite (9B), rapidly adapting turn-based backbones to full-duplex audiovisual interaction. Under shared parameters, our dual-branch protocol separates streaming decisions from continuous generation: the decision branch monitors incoming audio, video, and committed text each tick to stay silent, speak, break, or delegate, while the output branch decodes uninterrupted replies from the onset context and syncs committed text back to the main history. We pair this protocol with a four-stage dual-simulator data pipeline (combining text sources, real media, speech/video synthesis, and turn-level review) and joint dual-branch training. Across ten benchmarks and 80 scripted human evaluations, Tango-36B scores 83.46% on Daily-Omni versus 79.78% for Qwen3.8-Omni-Flash-Realtime. On MMAU-Pro, it scores 66.66 versus 64.22 for Qwen. Its FDB v3 tool-selection F1 reaches 96.73, ahead of Qwen (91.80) and Gemini 3.8 Live (88.10). On OmniInteract, Tango and Lite score 53.79 and 45.29 IA-QTF1, respectively, versus 43.14 for Qwen and 42.97 for Gemini, along with a mean interaction-experience rating of 3.39 compared with 3.31 for Qwen. These empirical results support a promising technical roadmap for developing future interaction models.",
+      "published": "2026-12-24T08:04:20Z",
+      "authors": [
+        "Mengze Hong",
+        "Brian Li",
+        "Hongyu Shan",
+        "Ethan Liu",
+        "Liang Zhu",
+        "Aaron Zecheng Qiu",
+        "Minlong Peng",
+        "Xianjie Wu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.40543",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.40869",
+      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "abstract": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline... We train the model in three phases: reasoning-augmented agentic SFT for core tool-calling and computer-use capabilities, full-duplex SFT for direct real-time turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops to directly optimize multi-step execution and real-time decision making from environment feedback. On Full-Duplex-Bench v3 for spoken tool calling, DuplexOne RL surpasses all released open-weight baselines with 55% Pass@1 and 94.8% Tool F1 (within 1pt of DuplexOne SFT at 56% Pass@1 and 96.0% Tool F1), while ranking first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall, exceeding GPT-Live-1 and Gemini 4 Live) and preserving strong turn-taking on Full-Duplex-Bench v1. To evaluate real-time full-duplex computer use, we further construct DuplexCUA-Ubuntu, a bilingual live-Ubuntu desktop benchmark of 834 episodes assessing collaborative agency across hesitations, mid-task interruptions, and background speech. On DuplexCUA-Ubuntu, DuplexOne achieves 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention), surpassing 12B--19B cascade and foreground--background baselines at 2.3--3.9x lower completion latency.",
+      "published": "2026-12-24T12:08:19Z",
+      "authors": [
+        "Yuxiao Cheng",
+        "Xinxin Song",
+        "Zhao Yang",
+        "Kaidi Yang",
+        "Shiyu Zhang",
+        "Jingduo Pan",
+        "Yinan Shi",
+        "Yawei Jueluo"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.40869",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.40210",
+      "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+      "abstract": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in the Korean financial domain remain underexplored. FinDecide covers 12 datasets, eight of which were developed by KakaoBank's Financial Tech Lab, across 21 experimental settings. The evaluation spans both financial AI applications and their supporting tasks, such as smishing detection, retrieval quality assessment, and harmful query detection. We evaluate 20 decision models across text, image, and audio tasks and compare their accuracy, macro-F1, and latency with those of large language models (LLMs) in a zero-shot setting. Performance varies widely across tasks: no single decision model performs best on all of them, and neither proprietary nor Korean-specialized models show a consistent advantage. Decision models are generally faster than LLMs, and across text tasks, the best decision model comes close to the best proprietary LLM in both average accuracy (84.8% vs. 85.8%) and macro-F1 (82.2% vs. 84.1%). These findings suggest that decision models offer a practical starting point for new tasks, while task-specific models or LLMs may be needed where higher performance is required. Finally, we identify Korean financial knowledge as a key area for improvement, where most decision models still lag behind proprietary LLMs.",
+      "published": "2026-12-24T02:45:25Z",
+      "authors": [
+        "Mirae Kim",
+        "Seonghun Jeong",
+        "Youngjun Kwak",
+        "Youngjun Jo",
+        "Hyunchul Ahn",
+        "Seulgi Choi",
+        "Daehee Han",
+        "Hyunkyu Kim"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.40210",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.39541",
       "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
@@ -981,105 +1076,7 @@
       "url": "https://arxiv.org/abs/2612.20996",
       "score": 21,
       "status": "reviewed — out of scope: ROAST is a sparse audio-event retrieval method evaluated on existing Clotho, AudioCaps and MECAT datasets, not a new spoken-LLM benchmark."
-    },
-    {
-      "id": "2612.21977",
-      "title": "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
-      "abstract": "Smartphones are ubiquitous interfaces for everyday human-computer interaction, motivating natural and responsive conversational AI. Full-duplex omni-modal models enable continuous audiovisual perception while generating speech, but executing these models entirely on smartphones remains challenging due to resource contention across heterogeneous processors, redundant work on latency-critical paths, and inefficient execution on mobile hardware. We present an open-source, fully on-device MiniCPM-o 4.5 inference system for Snapdragon 8 Elite smartphones. Our system combines interference-aware scheduling, adaptive sparse vision encoding, protocol-aware token execution, and hardware-optimized kernels and memory management. Experiments show that adaptive vision processing reduces concurrent CPU decoding latency by 28.8% while maintaining high visual feature similarity. Protocol-aware execution reduces CPU forwards per SPEAK unit by 52.0%. The optimized system achieves an end-to-end real-time factor (RTF) approaching 1 under stable CPU frequencies. Our code is available at https://github.com/Hailong-Zou/llama.cpp-omni-smartphone .",
-      "published": "2026-12-14T11:00:34Z",
-      "authors": [
-        "Hailong Zou",
-        "Kaiwen Lin",
-        "Maoliang Li",
-        "Taohong Han",
-        "Jiayu Chen",
-        "Zihao Zheng",
-        "Jiawei Yang",
-        "Haoze Chi"
-      ],
-      "primary_category": "cs.AR",
-      "url": "https://arxiv.org/abs/2612.21977",
-      "score": 21,
-      "status": "reviewed — out of scope: introduces a smartphone inference implementation for MiniCPM-o 4.5 with scheduling/kernel and latency studies, not a new general spoken-LLM evaluation benchmark."
-    },
-    {
-      "id": "2612.19132",
-      "title": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
-      "abstract": "Diffusion-based models have demonstrated strong generative capacity for portrait animation, yet their substantial computational overhead hinders deployment in real-time, interactive avatar systems. We introduce LightningHead, a lightweight, audio-driven portrait animation framework that supports real-time, one-shot, and arbitrarily long talking-head generation on consumer-grade GPUs. Given a single reference image, LightningHead enables full-duplex interaction, yielding expressive facial dynamics during speech and natural, responsive behaviors during listening. We first train a motion-appearance warping model that separates avatar videos into appearance features and motion latents. A KL-regularized motion encoder extracts motion latents on a smooth, motion-structured manifold suitable for diffusion-based motion synthesis. An audio-conditioned Diffusion Transformer (DiT) is subsequently trained to generate temporally coherent motion latents within this manifold. To retain rich audio semantics in a streaming setting, we propose Contextual Audio Queuing (CAQ), a mechanism that encodes long-range audio context while computing features only for the current temporal window. In addition, we introduce a latent contrastive synchronization loss to improve audio-lip alignment directly in the motion latent space. To facilitate comprehensive evaluation, we construct LightningBench, a benchmark comprising carefully curated in-the-wild videos. Extensive experiments show that LightningHead attains state-of-the-art performance, while achieving 27.4 FPS on a single NVIDIA L4 GPU.",
-      "published": "2026-12-06T10:07:08Z",
-      "authors": [
-        "Yudi Ruan",
-        "Eric Sheen",
-        "Huaiqu Feng",
-        "Weikai Li"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.19132",
-      "score": 18,
-      "status": "reviewed — out of scope: LightningBench evaluates audio-driven talking-head video animation systems, not general spoken LLMs."
-    },
-    {
-      "id": "2612.20609",
-      "title": "LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing",
-      "abstract": "Evaluating synthesized speech is a key bottleneck for Text-to-Speech (TTS) systems, as WER and Speaker Similarity have largely plateaued. The central challenge is judging higher-order expressiveness such as prosody, emotion, and naturalness. Human listening tests are accurate but labor-intensive and costly, limiting scalability; MOS predictors output an uninterpretable scalar per clip. Proprietary multimodal LLMs are costly, rate-limited, and cannot be trained. Recent dedicated speech reward models partially close this gap, yet they remain local (limited to pointwise or pairwise judgments), rigid in input cardinality, and biased by candidate ordering. Thus, we present LISTEN, a listwise speech-quality reward model that ingests a text prompt with a variable number of candidates and emits an interpretable analysis, fine-grained per-utterance scores, and a global ranking. LISTEN is built on three ideas: (i) Stronger: listwise judging conditions on all candidates jointly, injecting global ranking information that pointwise and pairwise judging cannot capture, thereby avoiding the intransitive preferences that local comparisons induce; (ii) Broader: a variable-cardinality model handles any number of candidates within one framework, unifying pointwise, pairwise, and listwise judging; and (iii) Fairer: Test-time Position Debiasing (TPD), a training-free procedure that marginalizes out position bias by averaging per-utterance scores over input permutations. LISTEN attains strong agreement with human judgments on scores and rankings, approaching Human Inter-Rater Consistency (Oracle) with only a 0.025 gap, while improving Ranking Spearman Correlation over Gemini-3-Pro by 46%. It also selects higher-quality samples, and improves TTS quality as a GRPO reward. Thus, it turns speech evaluation from an opaque scalar into an interpretable, rankable, trainable and alignable reward infrastructure.",
-      "published": "2026-12-13T10:08:53Z",
-      "authors": [
-        "Songcheng Xu",
-        "Yunzhe Hao",
-        "Hao Gu",
-        "Jun Yuan",
-        "Zhengkun Tian",
-        "Xiaocheng Yang",
-        "Jinkun Chen",
-        "Ye Bai"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.20609",
-      "score": 18,
-      "status": "reviewed — out of scope: LISTEN introduces a listwise speech reward model and position-debiasing method for TTS selection/post-training, not a new general spoken-LLM benchmark."
-    },
-    {
-      "id": "2612.18324",
-      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-      "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
-      "published": "2026-12-11T10:53:23Z",
-      "authors": [
-        "Tianle Liang",
-        "Chong Deng",
-        "Yifu Chen",
-        "Shengpeng Ji",
-        "Yijun Chen",
-        "Jingyu Lu",
-        "Qian Chen",
-        "Xiangang Li"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.18324",
-      "score": 21,
-      "status": "reviewed — out of scope: WaveRL is a reinforcement-learning/distillation method tested on existing VStyle, EchoMind and VoiceBench benchmarks; it does not introduce a benchmark or evaluation framework."
-    },
-    {
-      "id": "2612.17671",
-      "title": "Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals",
-      "abstract": "Virtual Analog (VA) modeling aims to digitally reproduce the behavior of analog audio devices. Among these, an interesting use case is provided by guitar pedals, in particular overdrive pedals. They represent a particularly challenging application because of the strong nonlinear dynamics and user-adjustable controls that characterize them. While neural networks have demonstrated promising results for black-box VA modeling, the growing number of proposed architectures and conditioning strategies has made fair comparison increasingly difficult due to the lack of homogeneous datasets, experimental protocols, and evaluation metrics. This article presents a comprehensive benchmark of neural architectures and Feature-wise Linear Modulation (FiLM) conditioning mechanisms for the parametric modeling of guitar overdrive pedals using the Parametric OverDrive Dataset (pOD-set), the largest publicly available dataset specifically designed for this task. We evaluate five representative neural architectures in combination with three conditioning methods over all devices in the dataset, for a total of 405 models trained and evaluated under a unified protocol, enabling a systematic comparison in terms of parametric modeling accuracy, parameter count, and estimated computational cost. Results show that time-varying FiLM improves convolutional models, achieving the best waveform-domain reconstruction when combined with a gated convolutional architecture, while a state-space model with standard FiLM yields the lowest spectral errors. The proposed benchmark establishes a reproducible reference for conditioned neural VA modeling and provides practical insights into the trade-offs between architectural design, conditioning strategy, reconstruction accuracy, and computational complexity, paving the way toward the development of increasingly effective neural VA models.",
-      "published": "2026-12-10T21:06:39Z",
-      "authors": [
-        "Francesco Ardan Dal Rí",
-        "Oliviero Massi",
-        "Riccardo Giampiccolo",
-        "Alberto Bernardini",
-        "Nicola Conci"
-      ],
-      "primary_category": "cs.LG",
-      "url": "https://arxiv.org/abs/2612.17671",
-      "score": 18,
-      "status": "reviewed — out of scope: benchmarks neural emulators of guitar overdrive pedals, not general spoken LLMs."
     }
   ],
-  "warnings": [
-    "query failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l",
-    "query failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l",
-    "query failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l",
-    "query failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
-  ]
+  "warnings": []
 }
