@@ -1,9 +1,113 @@
 {
-  "fetched_at": "2026-12-28T22:31:54Z",
+  "fetched_at": "2026-12-29T22:34:23Z",
   "window_days": 10,
-  "scanned": 92,
-  "flagged_today": 5,
+  "scanned": 113,
+  "flagged_today": 6,
   "candidates": [
+    {
+      "id": "2612.44674",
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "abstract": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), spanning from-scratch training, Greek fine-tuning, and zero-shot use, under three text-normalization conditions (raw, deterministic rules, and a self-hosted Greek large language model). The benchmark comprises 5,040 clips; a held-out validation set pairs training-excluded natural recordings from two training speakers with matched syntheses. The framework combines normalization-aware word/character error rates, an offline stack (WhisperX, UTMOS, ECAPA speaker similarity), an LLM audio judge, and a 30-listener human study assessing how each metric aligns with listener mean opinion scores. Text normalization substantially reduces word error rate, with deterministic rules capturing most of the gain. Code-switching is hardest, and the phenomena fall into a needs-nothing, needs-rules, or needs-context taxonomy. We release the benchmark, evaluation code, prompts, and per-clip outputs to support similar evaluations in other under-served languages.",
+      "published": "2026-12-28T11:27:08Z",
+      "authors": [
+        "Georgios Syllas",
+        "Kosmas Kritsis",
+        "Georgios Paraskevopoulos",
+        "Vassilis Katsouros"
+      ],
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.44674",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.41890",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "abstract": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.",
+      "published": "2026-12-25T07:40:15Z",
+      "authors": [
+        "Yangzhuo Li",
+        "Yifu Chen",
+        "Shengpeng Ji",
+        "Shangyue Jia",
+        "Hongchen Pan",
+        "Changhao Pan",
+        "Jingyu Lu",
+        "Tianle Liang"
+      ],
+      "primary_category": "eess.AS",
+      "url": "https://arxiv.org/abs/2612.41890",
+      "score": 36,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.43663",
+      "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+      "abstract": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost. Our reference comprises 55 voice conversations between adults seeking support and Amanda, a GPT-4o chatbot. We compare 22 model configurations from Google, Anthropic and OpenAI playing the patient in 88 scenarios, with GPT-4o following an equivalent therapist prompt. Because the human studies excluded participants who screened positive for active risk, we selected scenarios without assigned active risk. We compare language at two levels, using 802 individual human replies and the participants' words across all 55 conversations. We ask both how closely simulated replies resemble human examples and how well each model reproduces the range of human language. Claude Opus 4.6 ranks first at 1.85-1.97 times GPT-4o's patient cost per conversation. Claude Sonnet 5 ranks second and leads within our 1.5-times cost limit (0.87-0.92 times GPT-4o's cost). GPT-5.4 ranks third at a similar cost to GPT-4o (1.00-1.08 times), and GPT-6.1 Terra ranks fourth at about a quarter of the cost (0.23-0.25 times). GPT-4o itself produces the closest matches to individual human replies. Whether the same models can reproduce patient behaviour in high-risk conversations remains an open question.",
+      "published": "2026-12-27T14:58:26Z",
+      "authors": [
+        "Matthew J. Vowels",
+        "Apoorv Jha",
+        "Shivali Sharma",
+        "Laura M. Vowels"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.43663",
+      "score": 24,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.44715",
+      "title": "PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents",
+      "abstract": "Can a multimodal agent read a handwritten word when neither the pen tip nor the writing is visible? To answer this question, we introduce PEN-EVAL, a benchmark in which agents infer English words from videos showing only the upper part of a pen and part of the writer's hand. The benchmark comprises 100 recordings of words ranging from 2 to 15 letters and spanning three capitalization patterns. Of the five models we evaluated as agents, only GPT-6.3 Astra recovered any complete words. In a paired evaluation with the clips in shuffled order, it reproduced both spelling and capitalization for 84\\% of words in the audio condition and 93\\% in the silent condition. Intermediate outputs show that the agent tracked the position and angle of the pen barrel to estimate the motion of the hidden tip. It then used stroke geometry, letter shapes, and English spelling patterns to infer the word. PEN-EVAL offers a way to study how multimodal agents reason about motion when key parts of an action are out of view.",
+      "published": "2026-12-28T11:52:10Z",
+      "authors": [
+        "Shiwei Chen",
+        "Fangfang Lu",
+        "Dandan Zhu",
+        "Kaiwei Zhang"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.44715",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.45065",
+      "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+      "abstract": "Large pretrained models have been posited to construct a universal representation of concepts, akin to a map: an idea that several analyses support; brain models, still in a low-data regime, are far from the same feat. Nevertheless, just as a country, a language or a dish has its place on the world map, so does the stimulus that elicits a brain state on the map of concepts. In this work, we ask if the similarity between brain activity and the inner representations of pretrained models is enough to identify the stimuli underpinning brain states. Inspired by the Platonic Representation Hypothesis, we introduce EIDOS: a brain decoder that cross-modally links representations in a closed form, leveraging concept similarity with pretrained models. EIDOS reaches about 80 % top-10 accuracy at identifying heard speech segments from fMRI on two datasets, against the current best of 43 %; it also outperforms the best published method at matching fMRI and silent video in both directions on a standard benchmark, and matches the best published speech decoder with a fraction of its training data. These gains are in line with the Platonic Representation Hypothesis and suggest that pretrained encoders, with a universal map of concepts ready to use, can advance machine learning for brain science without waiting for brain datasets of comparable scale.",
+      "published": "2026-12-28T16:00:01Z",
+      "authors": [
+        "Giovanni Marraffini",
+        "Victoria Shevchenko",
+        "Trinidad Borrell",
+        "Demian Wassermann"
+      ],
+      "primary_category": "cs.LG",
+      "url": "https://arxiv.org/abs/2612.45065",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.44721",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "abstract": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+      "published": "2026-12-28T12:01:03Z",
+      "authors": [
+        "Haoxing Chen",
+        "Kun Chen",
+        "Xueyi Chen",
+        "Zhiyu Cui",
+        "Jinjie Gu",
+        "Zhangxuan Gu",
+        "Yuge Huang",
+        "Yilei Jiang"
+      ],
+      "primary_category": "cs.SD",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.40235",
       "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
@@ -966,116 +1070,6 @@
       "url": "https://arxiv.org/abs/2612.20888",
       "score": 48,
       "status": "reviewed — added: ReplayBench; new evaluation framework for general audio-language models, verified against full text."
-    },
-    {
-      "id": "2612.21810",
-      "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
-      "abstract": "Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings. The framework contains 5,436 dialogue pairs collected from three speech sources, where models evaluate listener responses across six fine-grained dimensions spanning both vocal perception (Vocal Warmth, Perceived Genuineness, Prosodic Attunement) and conversational response strategies (Exploration, Interpretation, Emotional Reaction). Experiments reveal a challenging setting: experiments across recent LALMs reveal uneven alignment with human relational judgments across empathy dimensions and speech conditions. Our findings suggest that empathetic response judgment remains a challenging multidimensional perceptual task for current LALMs and highlight the importance of evaluation frameworks that account for subjective relational variability. We release benchmark annotations, source identifiers, and evaluation code to support future research in human-centric AI.",
-      "published": "2026-12-14T09:11:39Z",
-      "authors": [
-        "Jingxi Liang",
-        "Pengze Guo",
-        "Zhiwen Xie",
-        "Qifeng Wang",
-        "Yujia Huo",
-        "Derek F. Wong"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.21810",
-      "score": 48,
-      "status": "reviewed — added: BAEmpEval; new evaluation framework for general audio-language models, verified against full text."
-    },
-    {
-      "id": "2612.21664",
-      "title": "Fish Audio Realtime1-Mini Technical Report",
-      "abstract": "We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid linear-attention mixture-of-experts language model that reasons in an explicit thinking block before it replies or calls a tool. We convert a pre-trained non-causal audio encoder into a causal one, so that audio can be encoded as it arrives and never has to be encoded again, then align it to the frozen Realtime1-Mini-Thinker and keep it frozen for the rest of training. Realtime1-Mini-Thinker is then trained with audio-text mid-training, supervised fine-tuning for reasoning and voice-agent behavior, and three stages of reinforcement learning, the last on simulated noisy phone calls with interrupting callers, where one outcome reward trains how the model uses what it hears together with how it thinks and acts; during this stage its thinking per turn became about a fifth shorter. With a language model that activates 3B of its 35B parameters per token, our voice agent reaches an index of 84.9 on the Artificial Analysis Speech-to-Speech leaderboard, fifth among 23 systems; among the flagship real-time systems of major labs that we compare against, it is third on the index and first on Big Bench Audio (99.7) and $τ$-Voice 2.0 (80.7). On Audio MultiChallenge, evaluated on the standalone Thinker model (offline text-output, not the full-duplex voice agent) using the open-source release, Realtime1-Mini passes 63.6% of the multi-turn spoken dialogues; only Gemini 4 models score higher on the official text-output leaderboard. We open-source Realtime1-Mini, and readers can try our real-time voice agents at https://fish.audio.",
-      "published": "2026-12-14T07:30:46Z",
-      "authors": [
-        "Yifan Cheng",
-        "Shijia Liao",
-        "Jiahua Liu",
-        "Qingzheng Wang",
-        "Chang Zeng",
-        "Haoyang Zhang",
-        "Xiangyu Zhang",
-        "Xin Chen"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.21664",
-      "score": 33,
-      "status": "reviewed — out of scope: Fish Audio Realtime1-Mini is a model/voice-agent technical report evaluated on existing Artificial Analysis, Audio MultiChallenge, MMSU and MMAR benchmarks; it does not introduce a benchmark."
-    },
-    {
-      "id": "2612.19202",
-      "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
-      "abstract": "Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledge, the first test-retest noise ceiling for a speech NAS resource ($ρ=0.953$ \\ci{0.922}{0.972} on the TC-ResNet-style family). We ask how much in-domain ground truth is needed for automatic proxy specialization. Proxies evolved on vision only with genetic programming transfer weakly to the TC-ResNet-style family ($ρ=0.46\\pm0.19$), while specialization with 50 speech models increases this to $0.70\\pm0.06$. Specialization does not surpass current rankers: \\texttt{nwot} reaches $0.864$, while FLOPs has the highest point estimate, $0.879$ \\ci{0.837}{0.910} (CI overlapping \\texttt{nwot}'s), and lies $0.07$ \\ci{0.04}{0.11} below the ceiling. The protocol and success criteria were pre-registered, and the major results are reproduced on 550 additional architectures trained after the claims were fixed.",
-      "published": "2026-12-11T02:14:50Z",
-      "authors": [
-        "Naeem Shahabi Sani",
-        "Ferial Najiantabriz",
-        "Shayan Shafaei",
-        "Dean F. Hougen"
-      ],
-      "primary_category": "cs.LG",
-      "url": "https://arxiv.org/abs/2612.19202",
-      "score": 24,
-      "status": "reviewed — out of scope: SC-ZCP-Bench evaluates zero-cost architecture-ranking proxies for specialized keyword-spotting CNN/ResNet models, not general spoken LLMs."
-    },
-    {
-      "id": "2612.20632",
-      "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
-      "abstract": "Real-world understanding, reasoning, and control require models to track fine-grained visual and auditory evidence as events unfold. Omni-modal video captioning provides a natural interface, translating audiovisual streams into detailed text for downstream understanding and control. Supervised fine-tuning instills detailed captioning patterns, but teacher-forced imitation introduces exposure bias, allowing errors to compound in long, dense captions. Reinforcement learning enables on-policy optimization beyond imitation learning, but prevalent LLM-as-a-judge rewards reduce open-ended caption quality to a holistic scalar score with limited transparency and verifiability. We propose Verifiable Caption Reward (VCR), which converts fine-grained audiovisual annotations into attribute-level multiple-choice questions (MCQs) spanning visual, auditory, temporal, and cross-modal evidence, and scores each caption by a frozen proxy LLM's answer accuracy. Yet this sequence-level scalar reward does not directly supervise attention allocation across audiovisual and textual tokens. We further propose Advantage-Guided Attention Calibration (AGC), which uses VCR-derived rollout advantages to calibrate attention patterns associated with audiovisual evidence preservation. Using VCR and AGC, we train VINTAGE, a 3B omni-modal captioner that outperforms 7B and 30B open-source baselines across fine-grained captioning, caption-based QA, and audio-only reasoning, achieves the best open-source UGC-VideoCap audio score, and surpasses Gemini-3.0-Pro on VDC accuracy (+4.7 points) and Video-SALMONN2 missing-information error (-1.21). Code will be released at https://github.com/echo-ikun/VINTAGE.",
-      "published": "2026-12-13T10:38:22Z",
-      "authors": [
-        "Yuk Kwan Chong",
-        "Weihao Gao",
-        "Qiao Jin",
-        "Zeyu Xie",
-        "Haorong Hong",
-        "Yuexian Zou"
-      ],
-      "primary_category": "cs.CV",
-      "url": "https://arxiv.org/abs/2612.20632",
-      "score": 24,
-      "status": "reviewed — out of scope: VINTAGE introduces a captioning model and VCR/AGC reinforcement-learning methods, evaluated on existing captioning and audio-QA benchmarks; no new benchmark is introduced."
-    },
-    {
-      "id": "2612.21820",
-      "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
-      "abstract": "Large Audio Language Models (LALMs) are increasingly used for speech understanding, yet it remains unclear whether they meaningfully utilize subtle speech-conditioned emotional cues beyond coarse acted emotions. In this work, we investigate whether the evaluated LALMs exhibit measurable sensitivity to fine-grained emotional variation in speech through controlled perturbation experiments, fine-grained emotion elicitation tasks, and representation geometry analysis. Our results show that vocal delivery variations systematically influence both model behavior and hidden representations, indicating that the evaluated LALMs encode non-trivial speech-conditioned affective information. However, the evaluated models struggle under emotionally ambiguous settings, particularly for semantically related fine-grained emotions. Representation analysis further suggests that subtle emotional structure is partially preserved in their hidden states despite weak downstream utilization. Overall, our findings suggest that the evaluated LALMs do not completely ignore subtle speech emotion cues, but instead utilize them inconsistently under ambiguous affective conditions.",
-      "published": "2026-12-14T09:18:18Z",
-      "authors": [
-        "Jingxi Liang",
-        "Pengze Guo",
-        "Zhiwen Xie",
-        "Qifeng Wang",
-        "Yujia Huo",
-        "Derek F. Wong"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.21820",
-      "score": 24,
-      "status": "reviewed — added: Encoded but Not Express; new evaluation framework for general audio-language models, verified against full text."
-    },
-    {
-      "id": "2612.20996",
-      "title": "Audio Event Retrieval using Latent Sparse Terms",
-      "abstract": "Text-to-audio event retrieval matches natural-language queries against audio recordings. Current systems rely on dense embeddings, which standard inverted-index search cannot serve. We introduce Retrieval Over Audio using latent Sparse Terms, a post-hoc method that extracts a shared sparse vocabulary from a frozen audio-text encoder. We train a top-k sparse autoencoder (SAE) on the encoder's embeddings and read each active feature as a latent term for BM25 retrieval. Despite training only on text, the learned vocabulary generalizes to audio embeddings and matches dense retrieval on three audio event retrieval benchmarks: Clotho, AudioCaps, and MECAT. We then expand each recording with automatically generated captions and fine-tune only the SAE with a contrastive relevance loss. The resulting sparse retriever surpasses its dense backbone by up to 6.0% on Clotho, 3.1% on AudioCaps, and 10.7% on MECAT, and beats every baseline at every reported metric, while shrinking the index. We also compare three SAE objectives, namely text-only, joint audio-text, and group-sparse multimodal alignment, and show that explicit cross-modal alignment helps on out-of-domain data. To our knowledge, ROAST is the first method to extract a sparse, indexable vocabulary shared by text and audio from a frozen audio-text encoder, with no retraining of the encoder and no predefined vocabulary.",
-      "published": "2026-12-13T17:40:54Z",
-      "authors": [
-        "Reihaneh Iranmanesh",
-        "Debashish Chakraborty",
-        "Andrew Yates",
-        "Eugene Yang",
-        "William Walden",
-        "Reno Kriz",
-        "Alexander Martin",
-        "Ophir Frieder"
-      ],
-      "primary_category": "cs.IR",
-      "url": "https://arxiv.org/abs/2612.20996",
-      "score": 21,
-      "status": "reviewed — out of scope: ROAST is a sparse audio-event retrieval method evaluated on existing Clotho, AudioCaps and MECAT datasets, not a new spoken-LLM benchmark."
     }
   ],
   "warnings": []
