@@ -18,7 +18,7 @@
       "primary_category": "cs.LG",
       "url": "https://arxiv.org/abs/2612.44674",
       "score": 42,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: AthenaTTS-Bench tests how dedicated speech synthesis systems pronounce difficult Modern Greek text. It does not evaluate general voice assistants."
     },
     {
       "id": "2612.41890",
@@ -38,7 +38,7 @@
       "primary_category": "eess.AS",
       "url": "https://arxiv.org/abs/2612.41890",
       "score": 36,
-      "status": "new — under review"
+      "status": "reviewed — added: WavAgentBench tests how voice agents handle questions and use tools while a separate worker carries out tasks. It includes fixed conversation snapshots and live sandbox runs."
     },
     {
       "id": "2612.43663",
@@ -54,7 +54,7 @@
       "primary_category": "cs.CL",
       "url": "https://arxiv.org/abs/2612.43663",
       "score": 24,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: the patient simulators generate text. The human conversations were transcribed before comparison, so the models were not tested on speech."
     },
     {
       "id": "2612.44715",
@@ -70,7 +70,7 @@
       "primary_category": "cs.AI",
       "url": "https://arxiv.org/abs/2612.44715",
       "score": 21,
-      "status": "new — under review"
+      "status": "reviewed — added: PEN-EVAL asks multimodal agents to use writing sounds alongside video. Its paired test removes the sound while keeping every frame fixed, so we can check whether those cues help."
     },
     {
       "id": "2612.45065",
@@ -86,7 +86,7 @@
       "primary_category": "cs.LG",
       "url": "https://arxiv.org/abs/2612.45065",
       "score": 21,
-      "status": "new — under review"
+      "status": "reviewed — out of scope: EIDOS retrieves speech or video segments from brain scans. The system under test is a brain decoder, not a general audio language model."
     },
     {
       "id": "2612.44721",
@@ -106,7 +106,7 @@
       "primary_category": "cs.SD",
       "url": "https://arxiv.org/abs/2612.44721",
       "score": 18,
-      "status": "new — under review"
+      "status": "reviewed — added: Section 6.1.3 introduces a way to test whether general spoken models follow instructions about how to speak. We include the six vocal controls in Table 7 and exclude the synthesis quality tests in Table 6."
     },
     {
       "id": "2612.40235",

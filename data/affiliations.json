@@ -30194,6 +30194,99 @@
     }
    ],
    "verify_note": "The cover credits the DuplexOne Team. The author list on page 21 assigns eight authors to four institutions. No country is printed."
+  },
+  "wavagentbench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 15,
+   "institutions": [
+    {
+     "inst": "xiamen-university",
+     "raw": "Xiamen University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "zhejiang-university",
+     "raw": "Zhejiang University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "nanjing-university",
+     "raw": "Nanjing University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "PDF page 1 lists three universities. The first and last authors both have superscript 1. Two names have no superscript. No country is printed."
+  },
+  "pen-eval": {
+   "status": "no_affiliation_text",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 4,
+   "institutions": [],
+   "verify_note": "Four authors on the working paper. No affiliation is printed on the cover or in the HTML author block."
+  },
+  "llada-live-vocal-control": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 38,
+   "institutions": [
+    {
+     "inst": "ant-group",
+     "raw": "Ant Group",
+     "unit": "Inclusion AI, AntAfu, Venus Team",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The first and last authors are from Inclusion AI and AntAfu respectively. Page 1 groups all three teams under Ant Group without a country."
   }
  },
  "models": {
@@ -38459,6 +38552,170 @@
    "evidence_url": "https://arxiv.org/html/2612.40869v1",
    "evidence_quote": "DuplexOne Team",
    "note": "The report distinguishes supervised training from online reinforcement learning. The author list on page 21 supplies the team affiliations. No country is printed."
+  },
+  "llada-3-0-live": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "ant-group",
+     "raw": "Ant Group",
+     "unit": "Inclusion AI, AntAfu, Venus Team",
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+   "evidence_quote": "Ant Group",
+   "note": "The official project and the paper credit Inclusion AI, AntAfu and Venus Team at Ant Group. No location is given on the cover."
+  },
+  "cascade:wavagentbench-gpt-live-1": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "GPT-Live-1",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-qwen-audio-3-1-live": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Qwen-Audio-3.1-Live",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-moss-live-1-1": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "MOSS-Live-1.1",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-amphionlive": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "AmphionLive",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-realtime-venus": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Realtime-Venus",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-gander": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Gander",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-qwen3-8-omni-flash-realtime": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Qwen3.8-Omni-Flash-Realtime",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-gpt-realtime-2-1": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "GPT-Realtime-2.1",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-gemini-3-8-live": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Gemini-3.8-Live",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-doubao-seed-realtime-1-0": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Doubao-Seed-Realtime-1.0",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-chronicle-gander-rl": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Chronicle-Gander (RL)",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-chronicle-realtime-venus-rl": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Chronicle-Realtime-Venus (RL)",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:wavagentbench-chronicle-gander-sft": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.41890v1",
+   "evidence_quote": "Chronicle-Gander (SFT)",
+   "note": "Section 6.1 and Table 9 use this voice component with the fixed Codex and Qwen3.8-Max worker. The metric identifies the coordination protocol. These are system results."
+  },
+  "cascade:pen-eval-gpt-6-3-astra-codex": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.44715v1",
+   "evidence_quote": "GPT-6.3 Astra",
+   "note": "Tables 3 and 4 report a tool-using agent in Codex with reasoning effort Max. Its results include the chosen file processing tools."
+  },
+  "cascade:pen-eval-gpt-6-2-astra-codex": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.44715v1",
+   "evidence_quote": "GPT-6.2 Astra",
+   "note": "Tables 3 and 4 report a tool-using agent in Codex with reasoning effort Max. Its results include the chosen file processing tools."
+  },
+  "cascade:pen-eval-gpt-6-2-sol-codex": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.44715v1",
+   "evidence_quote": "GPT-6.2 Sol",
+   "note": "Tables 3 and 4 report a tool-using agent in Codex with reasoning effort Max. Its results include the chosen file processing tools."
+  },
+  "cascade:pen-eval-gemini-4-carbon-antigravity": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.44715v1",
+   "evidence_quote": "Gemini 4 Carbon",
+   "note": "Tables 3 and 4 report a tool-using agent in Antigravity with reasoning effort High. Its results include the chosen file processing tools."
+  },
+  "cascade:pen-eval-grok-4-7-cursor": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.44715v1",
+   "evidence_quote": "Grok 4.7",
+   "note": "Tables 3 and 4 report a tool-using agent in Cursor with reasoning effort Default. Its results include the chosen file processing tools."
   }
  }
 }
