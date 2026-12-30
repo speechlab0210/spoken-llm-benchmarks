@@ -30287,6 +30287,148 @@
     }
    ],
    "verify_note": "The first and last authors are from Inclusion AI and AntAfu respectively. Page 1 groups all three teams under Ant Group without a country."
+  },
+  "avsg": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 4,
+   "institutions": [
+    {
+     "inst": "university-of-texas-at-dallas",
+     "raw": "The University of Texas at Dallas",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Checked author affiliations against the PDF on page 1 and arXiv HTML. The author block gives no country. Locations are left unassigned."
+  },
+  "ragsqa-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": true,
+   "countries_complete": true,
+   "n_authors": 8,
+   "institutions": [
+    {
+     "inst": "university-of-science-and-technology-beijing",
+     "raw": "University of Science and Technology Beijing, China",
+     "unit": null,
+     "country": "CN",
+     "printed_country": "CN",
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "zhengzhou-university",
+     "raw": "Zhengzhou University, China",
+     "unit": null,
+     "country": "CN",
+     "printed_country": "CN",
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "queens-university-belfast",
+     "raw": "Queen’s University Belfast, United Kingdom",
+     "unit": null,
+     "country": "GB",
+     "printed_country": "GB",
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Checked author affiliations against the PDF on page 1 and arXiv HTML. Countries are printed. No locations inferred."
+  },
+  "visualfd-bench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 14,
+   "institutions": [
+    {
+     "inst": "shenzhen-loop-area-institute",
+     "raw": "Shenzhen Loop Area Institute",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "harbin-institute-of-technology",
+     "raw": "Harbin Institute of Technology, Shenzhen",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "the-chinese-university-of-hong-kong-shenzhen",
+     "raw": "The Chinese University of Hong Kong, Shenzhen",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Checked author affiliations against the PDF on page 1 and arXiv HTML. The author block gives no country. Locations are left unassigned."
   }
  },
  "models": {
@@ -38716,6 +38858,253 @@
    "evidence_url": "https://arxiv.org/html/2612.44715v1",
    "evidence_quote": "Grok 4.7",
    "note": "Tables 3 and 4 report a tool-using agent in Cursor with reasoning effort Default. Its results include the chosen file processing tools."
+  },
+  "qwen3-omni-instruct": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "alibaba-group",
+     "raw": "Alibaba Group",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://github.com/QwenLM/Qwen3-Omni",
+   "evidence_quote": "developed by the Qwen team at Alibaba Group",
+   "note": "AVSG reports the instruct and thinking variants separately."
+  },
+  "nemotron-3-nano-omni-thinking": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "nvidia",
+     "raw": "NVIDIA",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "evidence_quote": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "note": "NVIDIA model family. AVSG Table 4 and reference 31 identify the family and evaluation regime. The card establishes the builder only. No precision assumed."
+  },
+  "nemotron-3-nano-omni-instruct": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "nvidia",
+     "raw": "NVIDIA",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "evidence_quote": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "note": "NVIDIA model family. AVSG Table 4 and reference 31 identify the family and evaluation regime. The card establishes the builder only. No precision assumed."
+  },
+  "video-salmonn-2-plus": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "tsinghua-university",
+     "raw": "Tsinghua University",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "bytedance",
+     "raw": "ByteDance",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://github.com/bytedance/video-SALMONN-2",
+   "evidence_quote": "Department of Electronic Engineering at Tsinghua University and ByteDance",
+   "note": "The project lists the 7B release of video-SALMONN 2+. AVSG Table 4 gives the size."
+  },
+  "qwen2-5-omni-avsg-lora": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "university-of-texas-at-dallas",
+     "raw": "The University of Texas at Dallas",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.45514v1",
+   "evidence_quote": "827 training clips from 364 videos",
+   "note": "Table 5. Attribution covers the authors of the adapter. No country printed."
+  },
+  "qwen3-omni-instruct-avsg-lora": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "university-of-texas-at-dallas",
+     "raw": "The University of Texas at Dallas",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.45514v1",
+   "evidence_quote": "827 training clips from 364 videos",
+   "note": "Table 5. Attribution covers the authors of the adapter. No country printed."
+  },
+  "path-qwen2-audio": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "university-of-science-and-technology-beijing",
+     "raw": "University of Science and Technology Beijing",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "zhengzhou-university",
+     "raw": "Zhengzhou University",
+     "unit": null,
+     "lead": false,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "queens-university-belfast",
+     "raw": "Queen’s University Belfast",
+     "unit": null,
+     "lead": false,
+     "country": "GB",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.46021v1",
+   "evidence_quote": "PATH is initialized from Qwen2-Audio-7B-Instruct",
+   "note": "The PATH team trained a LoRA adapter for search and answering. Author affiliations and countries appear on page 1."
+  },
+  "minicpm-o-4-5-visualfd-27k": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "shenzhen-loop-area-institute",
+     "raw": "Shenzhen Loop Area Institute",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "harbin-institute-of-technology",
+     "raw": "Harbin Institute of Technology",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "the-chinese-university-of-hong-kong-shenzhen",
+     "raw": "The Chinese University of Hong Kong, Shenzhen",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://arxiv.org/html/2612.46430v1",
+   "evidence_quote": "fine-tune MiniCPM-o 4.5 on VisualFD-27k",
+   "note": "Table 5. Institutions of the team that fine-tuned the model. No country printed."
+  },
+  "cascade:ragsqa-qwen3-asr-qwen3-5-9b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.46021v1",
+   "evidence_quote": "Qwen3-ASR + Qwen3.5-9B",
+   "note": "Combined system in Table 1(a). No single builder assigned."
+  },
+  "cascade:ragsqa-qwen3-asr-llama-3-1-8b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.46021v1",
+   "evidence_quote": "Qwen3-ASR + LLaMA-3.1-8B",
+   "note": "Combined system in Table 1(a). No single builder assigned."
+  },
+  "cascade:ragsqa-fireredasr-qwen3-5-9b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.46021v1",
+   "evidence_quote": "FireRedASR + Qwen3.5-9B",
+   "note": "Combined system in Table 1(a). The table calls the recognizer FireRedASR. Section 3.1 says FireRedLLM. No checkpoint inferred."
+  },
+  "cascade:ragsqa-fireredasr-llama-3-1-8b": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/html/2612.46021v1",
+   "evidence_quote": "FireRedASR + LLaMA-3.1-8B",
+   "note": "Combined system in Table 1(a). The table calls the recognizer FireRedASR. Section 3.1 says FireRedLLM. No checkpoint inferred."
   }
  }
 }

@@ -2,42 +2,50 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 531,
- "admitted": 171,
+ "admitted": 174,
  "entries": [
   {
    "id": "2612.46430",
    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
    "published": "2026-12-29T11:35:10Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: VisualFD-Bench tests interruptions and changes of intent in live conversations about video.",
+   "catalogue_id": "visualfd-bench"
   },
   {
    "id": "2612.46332",
    "title": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
    "published": "2026-12-29T10:14:04Z",
    "score": 27,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: NAJD adapts a speech model to Najdi Arabic. The 500 held-out questions compare this adaptation with its starting model in Table XIII. The authors introduce no separate benchmark."
   },
   {
    "id": "2612.46021",
    "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
    "published": "2026-12-29T06:20:35Z",
    "score": 42,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: RagSQA-Bench tests when to search for evidence to answer spoken questions.",
+   "catalogue_id": "ragsqa-bench"
   },
   {
    "id": "2612.45903",
    "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
    "published": "2026-12-29T04:17:34Z",
    "score": 24,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: Realtime-Venus-Omni-1.5 is a model and runtime update. The report uses existing tests including InteractionBench and OmniVideoBench."
   },
   {
    "id": "2612.45514",
    "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
    "published": "2026-12-28T20:13:56Z",
    "score": 42,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: AVSG tests how well multimodal models connect visible entities with the sounds they make.",
+   "catalogue_id": "avsg"
   },
   {
    "id": "2612.45065",

@@ -2360,6 +2360,78 @@
       "name": "Grok 4.7 in Cursor (PEN-EVAL)",
       "org": "—",
       "type": "cascade"
+    },
+    {
+      "id": "qwen3-omni-instruct",
+      "name": "Qwen3-Omni-Instruct",
+      "org": "Alibaba",
+      "type": "e2e"
+    },
+    {
+      "id": "nemotron-3-nano-omni-thinking",
+      "name": "Nemotron 3 Nano Omni (thinking)",
+      "org": "NVIDIA",
+      "type": "e2e"
+    },
+    {
+      "id": "nemotron-3-nano-omni-instruct",
+      "name": "Nemotron 3 Nano Omni (instruct)",
+      "org": "NVIDIA",
+      "type": "e2e"
+    },
+    {
+      "id": "video-salmonn-2-plus",
+      "name": "video-SALMONN 2+ 7B",
+      "org": "Tsinghua University and ByteDance",
+      "type": "e2e"
+    },
+    {
+      "id": "qwen2-5-omni-avsg-lora",
+      "name": "Qwen2.5-Omni + LoRA (AVSG)",
+      "org": "AVSG authors",
+      "type": "e2e"
+    },
+    {
+      "id": "qwen3-omni-instruct-avsg-lora",
+      "name": "Qwen3-Omni-Instruct + LoRA (AVSG)",
+      "org": "AVSG authors",
+      "type": "e2e"
+    },
+    {
+      "id": "path-qwen2-audio",
+      "name": "PATH (Qwen2-Audio)",
+      "org": "PATH authors",
+      "type": "e2e"
+    },
+    {
+      "id": "minicpm-o-4-5-visualfd-27k",
+      "name": "MiniCPM-o 4.5 + VisualFD-27k",
+      "org": "VisualFD authors",
+      "type": "e2e"
+    },
+    {
+      "id": "cascade:ragsqa-qwen3-asr-qwen3-5-9b",
+      "name": "Qwen3-ASR + Qwen3.5-9B (RagSQA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:ragsqa-qwen3-asr-llama-3-1-8b",
+      "name": "Qwen3-ASR + LLaMA-3.1-8B (RagSQA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:ragsqa-fireredasr-qwen3-5-9b",
+      "name": "FireRedASR + Qwen3.5-9B (RagSQA-Bench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:ragsqa-fireredasr-llama-3-1-8b",
+      "name": "FireRedASR + LLaMA-3.1-8B (RagSQA-Bench)",
+      "org": "—",
+      "type": "cascade"
     }
   ]
 }

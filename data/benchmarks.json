@@ -15161,6 +15161,106 @@
       ],
       "summary": "If a user asks the assistant to speak faster, what counts as fast? The test compares the requested change with the same system’s default voice. It also checks whether the assistant can convey an emotion, make a nonverbal sound or use a requested dialect.",
       "note": "The Atlas uses a descriptive name for the vocal instruction test in the LLaDA3.0-Live report. Section 6.1.3 describes a paired comparison with the default voice and a separate judge for dialect. Table 7 evaluates the spoken outputs of general models. The 400 cases mentioned in the report belong to a different robustness test in Table 6."
+    },
+    {
+      "id": "avsg",
+      "name": "AVSG",
+      "full_title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+      "arxiv_id": "2612.45514",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45514",
+      "code": "https://github.com/Wang-Yuanqing/AVSG-Audio-Visual-Scene-Graphs-Measure-What-Omni-Modal-Models-Actually-Hear",
+      "data": null,
+      "categories": [
+        "audio-grounding",
+        "reasoning"
+      ],
+      "tasks": [
+        "Identify visible entities and sounds",
+        "Link sounds to sources",
+        "Describe relations between sounds"
+      ],
+      "size": "1,024 clips from 455 videos with human-corrected scene graphs",
+      "io": "video with or without sound → a graph of entities, sounds and their relations",
+      "metrics": [
+        "Node F1",
+        "Edge F1",
+        "Overall F1",
+        "F1 by relation type"
+      ],
+      "summary": "When two people speak in a video, can a model tell who spoke and which voice answered the other? AVSG asks models to draw those connections. A second test removes the soundtrack to check how much the model can infer from the pictures alone.",
+      "note": "Table 4 covers all clips. Its overall F1 pools nodes and edges. Table 5 compares video with and without audio on 197 clips from 91 held-out videos. The two LoRA variants trained on a separate set of 827 clips. All F1 scores use the original 0–1 scale."
+    },
+    {
+      "id": "ragsqa-bench",
+      "name": "RagSQA-Bench",
+      "full_title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+      "arxiv_id": "2612.46021",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46021",
+      "code": null,
+      "data": null,
+      "categories": [
+        "spoken-qa",
+        "voice-agent",
+        "multilingual"
+      ],
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "tasks": [
+        "Answer from speech alone",
+        "Retrieve one piece of evidence",
+        "Combine evidence from multiple searches"
+      ],
+      "size": "1,189 examples over 3.77 hours, with 600 human recordings and 589 synthesized clips",
+      "io": "speech and a question → optional searches and an answer",
+      "metrics": [
+        "Token F1 (%)",
+        "BERTScore (%)",
+        "Mean search actions"
+      ],
+      "summary": "A spoken question may contain enough information to answer directly, or it may take a web search to identify a person or connect two facts. RagSQA-Bench measures answer quality and how often a system searches.",
+      "note": "The 299 direct, 301 single-retrieval and 589 multi-retrieval examples differ in source and recording conditions. Compare systems within each group. Required search covers only retrieval questions. Gold evidence is a diagnostic condition. The table preserves published averages and omits dashes."
+    },
+    {
+      "id": "visualfd-bench",
+      "name": "VisualFD-Bench",
+      "full_title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "arxiv_id": "2612.46430",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46430",
+      "code": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
+      "data": null,
+      "categories": [
+        "interactivity",
+        "dialogue",
+        "multilingual"
+      ],
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "tasks": [
+        "Yield to an interruption",
+        "Follow a corrected request",
+        "Update an answer when the scene changes"
+      ],
+      "size": "300 examples from 67 videos. Each of 150 scenarios runs in Chinese and English.",
+      "io": "streaming video and speech → timed spoken responses and revisions",
+      "metrics": [
+        "Interruption success (%)",
+        "Revised intent coverage (%)",
+        "Revision rates (%)",
+        "Latency (s)",
+        "Quality (1–5)"
+      ],
+      "summary": "Can a video assistant stop speaking when interrupted, wait while a user changes their request and correct itself when the picture changes? The last test gives the assistant 15 seconds to speak up without another prompt.",
+      "note": "Table 5 compares MiniCPM-o 4.5 before and after training on VisualFD-27k. VisualFD-Bench is the development set, with 50 scenarios for each behavior. An interruption succeeds if the assistant stops within 2.5 seconds. A shorter delay and a lower premature response rate are preferable."
     }
   ]
 }
