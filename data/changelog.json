@@ -2,6 +2,11 @@
  "entries": [
   {
    "date": "2026-12-30",
+   "change": "Linked the AICC Bench call data and evaluation scripts. The release includes the saved runs for offline rescoring.",
+   "source": "Official release at huggingface.co/datasets/sungguk/aicc-bench and its scripts directory. The dataset card describes the usage restrictions."
+  },
+  {
+   "date": "2026-12-30",
    "change": "Reviewed six papers and added three evaluations. WavAgentBench contributes 559 results for voice agents coordinating with a background worker. PEN-EVAL contributes 20 scores for reading pen movements with and without sound. The vocal control test in the LLaDA3.0-Live report contributes 30 instruction-following scores. The Atlas now covers 550 evaluations, 393 models and systems, and 23,670 results.",
    "source": "arXiv:2612.41890v1 Tables 3 and 9. arXiv:2612.44715v1 Tables 3 and 4. arXiv:2612.44721v1 Section 6.1.3 and Table 7. Each result was checked against the PDF."
   },
