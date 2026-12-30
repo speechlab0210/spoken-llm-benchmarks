@@ -1,9 +1,103 @@
 {
-  "fetched_at": "2026-12-29T22:34:23Z",
+  "fetched_at": "2026-12-30T22:28:54Z",
   "window_days": 10,
-  "scanned": 113,
-  "flagged_today": 6,
+  "scanned": 117,
+  "flagged_today": 5,
   "candidates": [
+    {
+      "id": "2612.45514",
+      "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+      "abstract": "Videos contain not only entities and audible events, but also relationships that give them meaning. A summary may identify a musician, a guitar, and applause without saying whether the guitar is audible or the audience is responding to the performance. We introduce the Audio-Visual Scene Graph (AVSG) benchmark, which asks omni-modal models to summarize a clip as an audio-visual scene graph, with visible entities and sounds as nodes and visual-visual, visual-audio, and audio-audio relations as typed edges. Such graphs can be compared, queried, and scored directly, with potential applications in relational retrieval and structured summarization. AVSG contains 1,024 clips from 455 source videos with human-corrected graphs, assesses reference quality through a blinded edge audit, and scores predictions deterministically without an LLM judge. Across twelve model configurations, relation scores consistently trail node recognition, and rankings shift across relation families. Removing audio drops Gemini-3.1-Pro's audio-audio $F_1$ from 0.762 to 0.459, while LoRA fine-tuning raises Qwen2.5-Omni's overall $F_1$ from 0.406 to 0.638 on held-out clips. Whether fine-tuning increases the performance gain from audio for audio-audio relations remains inconclusive. AVSG makes audio-visual relational understanding a measurable target, separating what models recognize from how they connect sight and sound. We release the annotations, saved predictions, and evaluation code on GitHub.",
+      "published": "2026-12-28T20:13:56Z",
+      "authors": [
+        "Yuanqing Wang",
+        "Shijian Deng",
+        "Baris Coskunuzer",
+        "Yapeng Tian"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.45514",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.46021",
+      "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+      "abstract": "Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to search, formulate a query and reason over retrieved evidence. We define this setting as agentic retrieval-augmented SQA (RagSQA). To learn this policy, we introduce RagSQA-Corpus, containing 11,332 audio-grounded tool-use trajectories over 38.68 hours of audio. Building on this corpus, we propose a Policy learning framework for Audio-grounded Tool use with adaptive retrieval Hops (PATH). We introduce RagSQA-Bench for live web-rollout evaluation with 1,189 held-out samples spanning Direct Answer, Single Retrieval and Multiple Retrieval questions. Under live web rollouts, PATH improves overall F1 by 38.4 points over direct answering and by 40.2 points over an agent harness with the same Qwen2-Audio backbone. PATH turns web search from a callable tool into an audio-grounded retrieval policy for SQA. Data and code will be released.",
+      "published": "2026-12-29T06:20:35Z",
+      "authors": [
+        "Yuwen Wang",
+        "Tian-hao Zhang",
+        "Ziyang Jiang",
+        "Yilin Ren",
+        "Xueyan Chen",
+        "Qingyu Pan",
+        "Chen Feng",
+        "Xinyuan Qian"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.46021",
+      "score": 42,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.46332",
+      "title": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
+      "abstract": "End-to-end spoken language models have demonstrated significant advances in speech understanding and generation. However, Gulf Arabic dialects remain underrepresented in existing research. We introduce NAJD (Najdi Audio for Joint Dialogue), a parameter-efficient end-to-end speech-to-speech assistant for Gulf Arabic, with a particular focus on Najdi, the dialect of central Saudi Arabia. It extends a released two-billion- parameter audio language model to listen to a question, answer it in Najdi text and speak the answer, while its language model stays frozen. Listening and answering train only 24.1M parameters, about 1.4% of the size of the language model. The voice is trained separately and switched on only after the answer is written, so it leaves the text unchanged. A frozen Arabic self-supervised encoder with a small adapter, together with a low-rank adapter on the frozen language model and more training speech, lowers the character error rate (CER) on held-out Najdi speech from 64.0% to 7.7%, the second-lowest of the six systems tested. After training on synthetic conversations, the share of replies that only repeat the question falls from 85% to at most 2%. The talker reads held-out texts with a CER of 3.5% by our listening model and 4.1% by Whisper large-v3. We also show why standard preference optimisation fails on a small talker, and present a guarded version whose CER is about 5 points lower than that of the standard version. On 500 spoken Najdi questions, the system answers 26.6% correctly, against 1.2% for the released model, and two native speakers rate the clarity of 30 spoken answers 3.7 out of 5.",
+      "published": "2026-12-29T10:14:04Z",
+      "authors": [
+        "Jumana Alsubhi",
+        "Ahmed Alhusayni",
+        "Abdulrahman Gharawi",
+        "Israa Hamdine",
+        "Ibrahim Aldailami",
+        "Ahmad Shabana"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.46332",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.46430",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages.",
+      "published": "2026-12-29T11:35:10Z",
+      "authors": [
+        "Kuang Wang",
+        "Yunxin Li",
+        "Zhaokai Sun",
+        "Zhenyu Liu",
+        "Yitian Rong",
+        "Longteng Zhao",
+        "Taihua Chen",
+        "Xuanyu Zhang"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.46430",
+      "score": 27,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.45903",
+      "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+      "abstract": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from one-second input chunks, natural-language delegation of every tool request to the backend, and delays between video frame arrival and sampling. Streaming audiovisual understanding remained challenging when recalling earlier sounds, timing alerts, or distinguishing acknowledgments from interruptions. Realtime-Venus-Omni-1.5 is a 9B model that retains the dual-loop architecture of Realtime-Venus-Omni. We shorten input chunks from 1 s to 500 ms and synchronize speech synthesis with turn-taking decisions. Native tool calling lets the frontend invoke available tools without an extra round of backend inference. At the system level, OmniBus optimizes transport to ensure timely delivery of audiovisual inputs, further reducing interaction latency. A unified data pipeline covers offline, streaming, and proactive QA, full-duplex dialogue, and asynchronous task delegation. Duplex State Transition Learning (Duplex-STL) teaches when to speak, continue, or yield. OmniStream Memory extends vision-driven memory by retaining audio and visual tokens independently. On Full-Duplex-Bench v1, Realtime-Venus-Omni-1.5 reduces mean turn-taking latency from 1.87 to 0.82 s relative to its predecessor. On Full-Duplex-Bench v3, it ranks first among evaluated open-source models with 69.0% Pass@1 for tool use with streaming speech. Realtime-Venus-Omni-1.5 outperforms Qwen3-Omni on seven of eight video understanding benchmarks and GPT-Realtime-2 on all five online video interaction benchmarks.",
+      "published": "2026-12-29T04:17:34Z",
+      "authors": [
+        "Enzhi Zhou",
+        "Jiayi Zhou",
+        "Ruixiang Zhao",
+        "Yuandong Yang",
+        "Jiangkai Wu",
+        "Jincenzi Wu",
+        "Hualei Wang",
+        "Renhe Sun"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.45903",
+      "score": 24,
+      "status": "new — under review"
+    },
     {
       "id": "2612.44674",
       "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
@@ -979,97 +1073,6 @@
       "url": "https://arxiv.org/abs/2612.24081",
       "score": 39,
       "status": "reviewed — out of scope: HAVABench evaluates human-centric joint audio-video generators such as LTX-Video, MagiHuman, NAVA and Ovi, not general spoken LLMs."
-    },
-    {
-      "id": "2612.23279",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
-      "published": "2026-12-14T20:15:31Z",
-      "authors": [
-        "Kirill Borodin",
-        "Maxim Maslov",
-        "Vasilii Kudryavtsev",
-        "German Berezin",
-        "Ksenia Lysikova",
-        "Nikita Vasiliev",
-        "Ivan Viakhirev",
-        "Grach Mkrtchian"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.23279",
-      "score": 30,
-      "status": "reviewed — out of scope: AASIST4 and its new test sets evaluate dedicated speech deepfake detectors using bona-fide logits and equal-error rates, not general spoken LLMs."
-    },
-    {
-      "id": "2612.25128",
-      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-      "abstract": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
-      "published": "2026-12-15T18:56:04Z",
-      "authors": [
-        "Haochen Luo Qi Liu"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.25128",
-      "score": 27,
-      "status": "reviewed — out of scope: Pitch-RoPE is a model adaptation method evaluated on existing PitchBench, MusicListenBench and speech/audio benchmarks; its synthetic training and OOD probes do not establish a separately introduced benchmark framework."
-    },
-    {
-      "id": "2612.23690",
-      "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
-      "abstract": "Visual similarity alone cannot establish whether brain-conditioned video reconstruction preserves who attends to, communicates with, or interacts with whom. We introduce \\seciEmph{Social, Emotional, and Cognitive Interactions (SECI)}, a benchmark linking machine-generated event graphs for 8,100 CineBrain clips to 32,400 participant--clip observations. The graphs encode speech, affect, and directed interactions across five temporal bins. Independent annotations of 156 representative clips yielded attention F1 scores of 0.322 for same-bin agreement and 0.179 when actor identity and direction also had to match. A blinded audit of 202 jointly annotated clips confirmed gaze in 13 of 14 jointly marked cases and shared direction in three of six. We develop NeuroSECI and benchmark five decoders using electroencephalography (EEG), functional magnetic resonance imaging (fMRI), or both. All five joint decoders surpassed the training prior in actor-presence timing, but none in directed-relation macro F1. Recording exchanges changed 0.1\\% to 13.8\\% of direction decisions without a clear accuracy advantage for matched recordings. Human review of 200 held-out clips raised the original NeuroSECI's matched F1 from \\seciEmph{0.1724~to~0.5235} on 37 attention queries, whereas recording exchange changed human-scored F1 by only \\seciEmph{0.0011}. Further review of 99 clips found agreement with human direction on 16 of 27 eligible queries under either recording assignment. Two blinded readers confirmed original actors and gaze direction in \\seciResult{9~of~21} reconstructions using visually selected inputs, but \\seciResult{none} using brain-selected inputs. SECI establishes a framework for evaluating stimulus-specific social event fidelity beyond visual similarity. We release the \\mbox{\\href{\\DataURL}{\\seciHFmark SECI annotations}} and \\mbox{\\href{\\CodeURL}{\\seciGHmark SECI benchmark code}}.",
-      "published": "2026-12-15T04:07:59Z",
-      "authors": [
-        "Shuai Huang",
-        "Haodong Jing",
-        "Jiaqi Zhang",
-        "Zhehao Xiao",
-        "Yongwei Zheng",
-        "Wenbo Li",
-        "Shuhui Zheng",
-        "Chendong Qin"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.23690",
-      "score": 24,
-      "status": "reviewed — out of scope: SECI evaluates EEG/fMRI neural decoders and brain-conditioned video reconstruction, not general spoken LLMs; speech is an event-annotation target rather than a spoken model interface."
-    },
-    {
-      "id": "2612.19604",
-      "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
-      "abstract": "A listener's head rotation or translation changes the perceived direction or distance of a sound source even when the source itself stays fixed. Both listener motion and source motion therefore change what is heard. Existing spatial audio benchmarks primarily assess source localization and tracking, with limited coverage of the acoustic consequences of listener motion. We introduce MovingListenerBench to evaluate the spatial perception and reasoning of large audio-language models (LALMs) under listener and source motion. Its 6 task families and 22 subtypes include tracking a moving source, predicting the effects of successive listener movements, and selecting all motions consistent with a recording. We render each scene with and without room reflections in both binaural and first-order Ambisonic (FOA) formats. Pairing the same 2,150 questions with all four versions yields 8,600 question--audio pairs. Evaluating 19 models shows that strong localization does not ensure accurate reasoning about listener motion. On head rotation, no configuration other than Qwen3.8-Omni-Flash with reasoning exceeds its random baseline, and within the translation family one configuration judged distance with 91.43\\% accuracy while identifying the direction of the listener's step with 1.76\\%. A text-only diagnostic shows that the two groups fail at different stages: accurate spatial hearing and reliable motion reasoning are both required.",
-      "published": "2026-12-12T03:33:06Z",
-      "authors": [
-        "Zhengding Luo",
-        "Haowen Li",
-        "Haozhe Ma",
-        "Yanghao Zhou",
-        "Boxiang Wang",
-        "Yang Xiao",
-        "Wenwu Wang",
-        "Woon-Seng Gan"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.19604",
-      "score": 57,
-      "status": "reviewed — added: MovingListenerBench; new evaluation framework for general audio-language models, verified against full text."
-    },
-    {
-      "id": "2612.20888",
-      "title": "ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?",
-      "abstract": "Audio large language models (ALLMs) enable real-time, full-duplex dialogue. Before acting on sensitive requests, voice assistants must verify the speaker's identity without interrupting the conversation. Can ALLMs support this check by detecting spoofed speech directly? Prior studies have evaluated ALLMs on audio deepfake detection (ADD), but few have examined replay attack detection (RAD). Both human and synthetic speech can be replayed. A model can flag a replayed deepfake based on synthesis cues alone and still miss the replay. We introduce ReplayBench, a three-level audio question answering benchmark for ADD and RAD. For each clip, we evaluate source, presentation, and authenticity separately, test joint recognition of source and presentation, and measure consistency across answers. Across the five ALLMs, supervised fine-tuning raises the average joint macro-F1 on EchoFake Open from 13.52% to 69.33%. On both cross-corpus tests of joint recognition, most fine-tuned ALLMs outperform the strongest conventional detector based on self-supervised learning.",
-      "published": "2026-12-13T15:41:04Z",
-      "authors": [
-        "Yuankun Xie",
-        "Xiaoxuan Guo",
-        "Shaole Li",
-        "Siqing Qin",
-        "Xiaopeng Wang",
-        "Kong Aik Lee"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.20888",
-      "score": 48,
-      "status": "reviewed — added: ReplayBench; new evaluation framework for general audio-language models, verified against full text."
     }
   ],
   "warnings": []
