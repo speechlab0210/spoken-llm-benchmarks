@@ -1,9 +1,45 @@
 {
-  "fetched_at": "2026-12-30T22:28:54Z",
+  "fetched_at": "2026-12-31T22:37:54Z",
   "window_days": 10,
-  "scanned": 117,
-  "flagged_today": 5,
+  "scanned": 112,
+  "flagged_today": 2,
   "candidates": [
+    {
+      "id": "2612.47781",
+      "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+      "abstract": "Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging. Models must understand spoken requests across diverse speakers, dialects, and acoustic conditions while adapting to different tool schemas, following context-dependent rules, and responding to execution feedback. We introduce T-Audio, an audio large language model that generates structured tool calls and natural language responses directly from speech and contextual information without intermediate transcription. T-Audio is fine-tuned from Qwen3-Omni-30B-A3B on 405k audio-text and text-only examples focused on Chinese-language voice interactions. Our training mixture combines opensource datasets, real-world user interactions, and synthetic examples derived from device specifications. To improve generalization, we vary tool schemas, construct paired examples in which changing a single rule alters the required action, and simulate multi-step interactions with execution feedback. Speech inputs include both original user recordings and synthesized speech across diverse acoustic conditions. On an internal benchmark of 12,062 spoken requests spanning smart homes, in-vehicle assistants, and mobile applications, T-Audio achieves 93.75% overall accuracy, outperforming the strongest commercial speech baseline by 5.25 percentage points, with particularly large gains on dialectal and multi-command requests. On public benchmarks, T-Audio ranks first among the evaluated open-weight models on five of 12 tool-use tasks and achieves the lowest character error rate (4.86%) on noisy Chinese speech. Compared with a cascaded ASR-LLM pipeline, T-Audio achieves similar throughput while reducing median time to first token by up to 44.6% and median end-to-end latency by up to 20.5% for concurrent tool-calling requests.",
+      "published": "2026-12-30T05:16:56Z",
+      "authors": [
+        "Yilin Chen",
+        "Mingan Lin",
+        "Xiaoyi Wang",
+        "Kaiquan Chen",
+        "Yue Ma",
+        "Moyang Qin",
+        "Jianyong Wang",
+        "Guannan Ma"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.47781",
+      "score": 21,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.48413",
+      "title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
+      "abstract": "Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. Evaluating seven ALMs across two interaction formats, we uncover a discrepancy between conventional evaluation metrics and successful correction. All seven models improve their reference edit matching rates under joint processing, yet two repair fewer sentences. To explain this discrepancy, we propose Verdict-Span-Replacement (VSR), a framework that decomposes corrective feedback into error detection, span selection, and replacement generation. Our causal interventions reveal that increasing a model's tendency to report errors does not necessarily improve correction, whereas expanding the selected span increases repair success by a factor of 3.4 on a targeted set of failed edits. Building on these insights, we develop ReEdit, a selective revision strategy that improves sentence repair without increasing false alarms in our controlled evaluation. Our findings provide a framework for diagnosing and improving the reliability of ALMs in language tutoring.",
+      "published": "2026-12-30T13:10:03Z",
+      "authors": [
+        "Yanzhang Wang",
+        "Junchi Yao",
+        "Yi Xu",
+        "Lijie Hu"
+      ],
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.48413",
+      "score": 18,
+      "status": "new — under review"
+    },
     {
       "id": "2612.45514",
       "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
@@ -1034,45 +1070,6 @@
       "url": "https://arxiv.org/abs/2612.26525",
       "score": 18,
       "status": "reviewed — out of scope: this Sri Lankan Tamil isolated-word benchmark evaluates fully fine-tuned Whisper, XLSR-53 and MMS ASR systems, not general spoken LLMs."
-    },
-    {
-      "id": "2612.23753",
-      "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
-      "abstract": "Reliable customer relationship management (CRM) voice agents must translate spoken requests into correct, authorized actions and accurately report their outcomes. We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. A grounded dynamic caller synthesizes each utterance on demand and adapts to the agent's returned dialogue, while agents operate a persistent CRM through a shared public tool contract. Evaluation combines the complete interaction, committed state, and transaction audit history in one whole-case judgment supplemented by deterministic checks. We evaluate 11 configurations across six capability metrics and first-audio response waiting time. Under the recorded evaluation protocols, current systems fall short of reliable task completion: every configuration leaves at least one quarter of scenarios unsuccessful, and policy violations are recorded for every configuration. High partial completion of business requirements does not translate into dependable completion of the full workflow. Our analysis identifies failures in record manipulation, policy adherence, spoken reporting, and cross-call consistency, alongside substantial variation in response waiting time. Source-bound evidence and preserved protocol history support investigation of these failures while making evaluator limitations explicit. The findings expose substantial remaining challenges for CRM voice agents and motivate evaluating complete business outcomes rather than fluent replies or isolated successful actions.",
-      "published": "2026-12-15T05:20:14Z",
-      "authors": [
-        "Jielin Qiu",
-        "Zhepeng Cen",
-        "Wenting Zhao",
-        "Liangwei Yang",
-        "Flora Lan",
-        "Defu Cao",
-        "Guangchen Lan",
-        "Akshara Prabhakar"
-      ],
-      "primary_category": "cs.SE",
-      "url": "https://arxiv.org/abs/2612.23753",
-      "score": 42,
-      "status": "reviewed — added: CRMVoiceBench introduces an executable evaluation framework for general voice agents performing stateful CRM workflows; native-model capability and response-wait results retain protocol and denominator caveats."
-    },
-    {
-      "id": "2612.24081",
-      "title": "HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation",
-      "abstract": "Recent advances in joint audio-video generation have enabled models to synthesize compelling human-centric videos with speech, environmental sounds, and synchronized actions. Existing benchmarks have advanced evaluation, but their coverage is often shaped by available automatic metrics. Specialist evaluators provide useful quantitative signals, yet scalar outputs offer limited diagnostic detail, while broad dimensions such as realism or visual quality may not fully distinguish specific generation failures. We introduce HAVABench, a failure-driven, metric-first diagnostic benchmark for human-centric audio-video generation. Human experts first collect recurring failures and organize them into six modality-hierarchical dimensions and 20 fine-grained metrics. For each metric, we define what capability is tested and what evidence should be checked in the generated video. We then design generation prompts, evaluation questions, and evaluator routes from these definitions, producing over 1,300 video cases. Expert-constrained autoresearch refines the prompts and metric-specific questions on development generators without changing the expert-defined metrics. HAVABench also enforces modality-isolated evaluation: audio metrics use audio only, video metrics use muted video, and cross-modal metrics use both. MLLMs provide scores and explanations, while specialist models provide complementary measurements. Experiments across representative generators reveal distinct failure profiles and metric-dependent ranking changes that aggregate scores cannot show.",
-      "published": "2026-12-15T09:28:15Z",
-      "authors": [
-        "Zijin Zhou",
-        "Zihan Jin",
-        "Yi Jiang",
-        "Yitian Tu",
-        "Jiadi Su",
-        "Ethan Chern",
-        "Pengfei Liu"
-      ],
-      "primary_category": "cs.MM",
-      "url": "https://arxiv.org/abs/2612.24081",
-      "score": 39,
-      "status": "reviewed — out of scope: HAVABench evaluates human-centric joint audio-video generators such as LTX-Video, MagiHuman, NAVA and Ovi, not general spoken LLMs."
     }
   ],
   "warnings": []
