@@ -2,21 +2,24 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 533,
- "admitted": 174,
+ "admitted": 175,
  "entries": [
   {
    "id": "2612.48413",
    "title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
    "published": "2026-12-30T13:10:03Z",
    "score": 18,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: ParleFix tests seven audio language models on spoken French. It checks both whether the suggested edit matches a reference and whether applying it corrects the sentence.",
+   "catalogue_id": "parlefix"
   },
   {
    "id": "2612.47781",
    "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
    "published": "2026-12-30T05:16:56Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: T-Audio is a tool-using speech model. Section 4.1 compares models on 12,062 internal requests without introducing a standalone evaluation resource. The additional tests in Appendix D use text inputs."
   },
   {
    "id": "2612.46430",

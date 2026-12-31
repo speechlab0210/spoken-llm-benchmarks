@@ -15261,6 +15261,42 @@
       ],
       "summary": "Can a video assistant stop speaking when interrupted, wait while a user changes their request and correct itself when the picture changes? The last test gives the assistant 15 seconds to speak up without another prompt.",
       "note": "Table 5 compares MiniCPM-o 4.5 before and after training on VisualFD-27k. VisualFD-Bench is the development set, with 50 scenarios for each behavior. An interruption succeeds if the assistant stops within 2.5 seconds. A shorter delay and a lower premature response rate are preferable."
+    },
+    {
+      "id": "parlefix",
+      "name": "ParleFix",
+      "full_title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
+      "arxiv_id": "2612.48413",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48413",
+      "code": null,
+      "data": null,
+      "categories": [
+        "domain",
+        "multilingual"
+      ],
+      "languages": [
+        "French"
+      ],
+      "tasks": [
+        "Transcribe learner speech",
+        "Locate and classify errors",
+        "Propose corrections",
+        "Check the revised sentence"
+      ],
+      "size": "1,576 recordings across six error categories. The set includes 476 learner recordings and 1,100 synthetic clips with paired controls.",
+      "io": "spoken French → transcript, error locations, corrections and explanations",
+      "metrics": [
+        "Exact repair rate (%)",
+        "Sentence repairs (count)",
+        "Transcript fidelity (%)",
+        "Transcript and feedback stability (%)",
+        "Error detection (%)",
+        "Span and class accuracy (%)"
+      ],
+      "summary": "Does matching more of a teacher’s edits mean correcting more sentences? ParleFix checks what happens when the tutor’s edits are applied. It compares asking for a transcript first and corrections in a second turn with asking for both in one turn.",
+      "note": "Exact repair scores measure agreement with annotated edits. Pronunciation has no written repair target. Sentence repair counts use 848 shared trials per format, or a separate subset for each model where all four transcripts match. Only compare those subsets within a model. ReEdit results cover Qwen3-Omni alone."
     }
   ]
 }

@@ -30429,6 +30429,48 @@
     }
    ],
    "verify_note": "Checked author affiliations against the PDF on page 1 and arXiv HTML. The author block gives no country. Locations are left unassigned."
+  },
+  "parlefix": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 4,
+   "institutions": [
+    {
+     "inst": "shanghai-jiao-tong-university",
+     "raw": "Institute of Cultural and Creative Industry, Shanghai Jiao Tong University",
+     "unit": "Institute of Cultural and Creative Industry",
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "mohamed-bin-zayed-university-of-artificial-intelligence",
+     "raw": "Mohamed bin Zayed University of Artificial Intelligence",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": true,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "The author block on PDF page 1 and the arXiv HTML agree. No country or city appears separately from the institution names."
   }
  },
  "models": {
