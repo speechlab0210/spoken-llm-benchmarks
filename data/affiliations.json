@@ -30471,6 +30471,64 @@
     }
    ],
    "verify_note": "The author block on PDF page 1 and the arXiv HTML agree. No country or city appears separately from the institution names."
+  },
+  "fd-toolbench": {
+   "status": "ok",
+   "verified": "confirmed",
+   "publishable": false,
+   "countries_complete": false,
+   "n_authors": 11,
+   "institutions": [
+    {
+     "inst": "shandong-university",
+     "raw": "Shandong University",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": true,
+     "first_author": true,
+     "last": true,
+     "evidence": "printed"
+    },
+    {
+     "inst": "huawei",
+     "raw": "Huawei Inc.",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    },
+    {
+     "inst": "institute-of-automation-chinese-academy-of-sciences",
+     "raw": "Institute of Automation, Chinese Academy of Sciences",
+     "unit": null,
+     "country": null,
+     "printed_country": null,
+     "city": null,
+     "printed_city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced",
+     "lead": false,
+     "first_author": false,
+     "last": false,
+     "evidence": "printed"
+    }
+   ],
+   "verify_note": "Checked author affiliations on PDF page 1 and the official repository. No separate city or country is printed."
   }
  },
  "models": {
@@ -39147,6 +39205,159 @@
    "evidence_url": "https://arxiv.org/html/2612.46021v1",
    "evidence_quote": "FireRedASR + LLaMA-3.1-8B",
    "note": "Combined system in Table 1(a). The table calls the recognizer FireRedASR. Section 3.1 says FireRedLLM. No checkpoint inferred."
+  },
+  "seed-realtime-1-3-0-0": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "bytedance",
+     "raw": "ByteDance",
+     "unit": null,
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://docs.volcengine.com/docs/doubao-voice/seedrealtime?lang=zh",
+   "evidence_quote": "1.3.0.0",
+   "note": "The ByteDance Seed service version matches FD-ToolBench Table 9, December 19 snapshot."
+  },
+  "duopra": {
+   "status": "partial",
+   "publishable": false,
+   "builders": [
+    {
+     "inst": "shanghai-jiao-tong-university",
+     "raw": "Shanghai Jiao Tong University",
+     "unit": null,
+     "lead": true,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "tencent",
+     "raw": "Tencent",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "shanghai-university",
+     "raw": "Shanghai University",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    },
+    {
+     "inst": "university-of-bristol",
+     "raw": "University of Bristol",
+     "unit": null,
+     "lead": false,
+     "country": null,
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://huggingface.co/Chechen123/Duopra",
+   "evidence_quote": "Shanghai Jiao Tong University · Tencent · Shanghai University · University of Bristol",
+   "note": "The model card lists all four institutions. FD-ToolBench uses checkpoint 4fa4bdd directly for this row."
+  },
+  "moss-live-1-1": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "shanghai-innovation-institute",
+     "raw": "Shanghai Innovation Institute",
+     "unit": "OpenMOSS Team",
+     "lead": true,
+     "country": "CN",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://github.com/OpenMOSS/MOSS-Live",
+   "evidence_quote": "author = {{OpenMOSS}}",
+   "note": "The publisher identifies the team at https://github.com/OpenMOSS as part of Shanghai Innovation Institute. FD-ToolBench Table 9 pins the 2026-12-03 snapshot."
+  },
+  "gemini-live-duplex-1": {
+   "status": "ok",
+   "publishable": true,
+   "builders": [
+    {
+     "inst": "google",
+     "raw": "Google",
+     "unit": null,
+     "lead": true,
+     "country": "US",
+     "city": null,
+     "lat": null,
+     "lon": null,
+     "placed": "unplaced"
+    }
+   ],
+   "evidence_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "evidence_quote": "Gemini Live Duplex 1",
+   "note": "FD-ToolBench Table 9 gives the identifier gemini-live-duplex-1 for Gemini Live."
+  },
+  "cascade:fd-toolbench-moss-dsh": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/pdf/2612.50110v1#page=20",
+   "evidence_quote": "MOSS+DSH (2026)",
+   "note": "Table 9 pairs moss-live-1.1-2026-12-03 with DeepSeekHarness running deepseek-v4.1-flash. This is a combined system."
+  },
+  "cascade:fd-toolbench-duopra-dsh": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/pdf/2612.50110v1#page=20",
+   "evidence_quote": "Duopra+DSH (2026)",
+   "note": "Table 9 pairs Chechen123/Duopra@4fa4bdd with DeepSeekHarness running deepseek-v4.1-flash. This is a combined system."
+  },
+  "cascade:fd-toolbench-venus-dsh": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/pdf/2612.50110v1#page=20",
+   "evidence_quote": "Venus+DSH (2026)",
+   "note": "Table 9 pairs inclusionAI/Realtime-Venus @ad42af5 (Omni) with DeepSeekHarness running deepseek-v4.1-flash. This is a combined system."
+  },
+  "cascade:fd-toolbench-sage-dsh": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/pdf/2612.50110v1#page=20",
+   "evidence_quote": "Sage+DSH (2026)",
+   "note": "Table 9 pairs internlm/Sage-Interaction @f9c82a4 with DeepSeekHarness running deepseek-v4.1-flash. This is a combined system."
+  },
+  "cascade:fd-toolbench-gander-dsh": {
+   "status": "composite",
+   "publishable": false,
+   "builders": [],
+   "evidence_url": "https://arxiv.org/pdf/2612.50110v1#page=20",
+   "evidence_quote": "Gander+DSH (2026)",
+   "note": "Table 9 pairs Gander-Omni/Gander@24fc4cc with DeepSeekHarness running deepseek-v4.1-flash. This is a combined system."
   }
  }
 }

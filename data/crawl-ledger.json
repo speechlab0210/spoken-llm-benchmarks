@@ -2,28 +2,32 @@
  "since": "2026-08-22",
  "what": "Every arXiv paper the daily crawl has flagged since launch (score at or above the threshold, not previously seen), with the reviewer's verdict as written in the feed and whether the paper entered the catalogue. \"published\" is the paper's arXiv date. See the Method section of the site.",
  "flagged": 536,
- "admitted": 175,
+ "admitted": 176,
  "entries": [
   {
    "id": "2612.50110",
    "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
    "published": "2026-12-31T09:19:10Z",
    "score": 51,
-   "outcome": "under review"
+   "outcome": "admitted",
+   "verdict": "reviewed — added: FD-ToolBench evaluates when a voice agent should call a tool and how it should deliver a delayed result while the conversation continues.",
+   "catalogue_id": "fd-toolbench"
   },
   {
    "id": "2612.49855",
    "title": "MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models",
    "published": "2026-12-31T05:58:15Z",
    "score": 36,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: MM-ImpBench tests how vision-language models interpret implied meanings in image and text pairs. It does not test spoken interaction."
   },
   {
    "id": "2612.49848",
    "title": "Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model",
    "published": "2026-12-31T05:53:53Z",
    "score": 21,
-   "outcome": "under review"
+   "outcome": "not admitted",
+   "verdict": "reviewed — out of scope: this paper proposes a method for predicting video timestamps. It evaluates on HiREST and Charades-STA, two existing datasets. It introduces no new spoken language model test."
   },
   {
    "id": "2612.48413",

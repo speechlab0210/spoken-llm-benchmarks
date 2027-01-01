@@ -2432,6 +2432,60 @@
       "name": "FireRedASR + LLaMA-3.1-8B (RagSQA-Bench)",
       "org": "—",
       "type": "cascade"
+    },
+    {
+      "id": "seed-realtime-1-3-0-0",
+      "name": "Seed Realtime 1.3.0.0",
+      "org": "ByteDance",
+      "type": "e2e"
+    },
+    {
+      "id": "duopra",
+      "name": "Duopra",
+      "org": "Duopra authors",
+      "type": "e2e"
+    },
+    {
+      "id": "moss-live-1-1",
+      "name": "MOSS-Live 1.1",
+      "org": "OpenMOSS",
+      "type": "e2e"
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "name": "Gemini Live Duplex 1",
+      "org": "Google",
+      "type": "e2e"
+    },
+    {
+      "id": "cascade:fd-toolbench-moss-dsh",
+      "name": "MOSS-Live 1.1 + DeepSeekHarness (FD-ToolBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:fd-toolbench-duopra-dsh",
+      "name": "Duopra + DeepSeekHarness (FD-ToolBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:fd-toolbench-venus-dsh",
+      "name": "Realtime-Venus Omni + DeepSeekHarness (FD-ToolBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:fd-toolbench-sage-dsh",
+      "name": "Sage-Interaction + DeepSeekHarness (FD-ToolBench)",
+      "org": "—",
+      "type": "cascade"
+    },
+    {
+      "id": "cascade:fd-toolbench-gander-dsh",
+      "name": "Gander + DeepSeekHarness (FD-ToolBench)",
+      "org": "—",
+      "type": "cascade"
     }
   ]
 }

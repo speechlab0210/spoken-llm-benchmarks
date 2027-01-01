@@ -204448,6 +204448,2966 @@
       "value": 0.0,
       "source": "arXiv:2612.48413v1 Table 6, PDF p. 13. Qwen3.8 Omni Flash, Span + Class (%) [Discourse, Joint]. Based on 162 paired observations including valid repeats.",
       "source_url": "https://arxiv.org/html/2612.48413v1"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 42.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 52.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 64.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 32.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 23.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 30.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 69.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Seed Realtime, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 64.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 82.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 61.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 68.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 31.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 17.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 14.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 45.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 27.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 21.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 5.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 25.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 77.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 78.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 87.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 87.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 45.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 43.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 71.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 56.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 2.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 8.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 8.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS-Live, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 66.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 68.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 81.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 65.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 49.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 65.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 80.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 54.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 83.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 56.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 46.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 37.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 37.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gemini Live, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 48.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 54.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 73.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 46.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 16.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 31.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 49.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 79.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 20.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Qwen3.8-Omni-Flash, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 77.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 78.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 84.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 76.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 70.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 78.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 98.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 66.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 77.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 51.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 57.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 75.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. GPT-Live, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 70.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 72.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 80.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 81.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 34.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 37.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 58.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 87.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 30.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. MOSS+DSH, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 68.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 82.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 81.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 63.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 40.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 33.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 61.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 45.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 10.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 1.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 4.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Duopra+DSH, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 59.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 67.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 70.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 58.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 40.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 16.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 24.6,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 58.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Venus+DSH, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 52.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 59.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 56.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 53.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 34.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 37.4,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 64.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 36.7,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 8.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Sage+DSH, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Calling, all]",
+      "value": 48.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Calling, all]. All 880 calling scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Calling, what to call]",
+      "value": 56.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Calling, what to call].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Calling, whether to act]",
+      "value": 58.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Calling, whether to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Calling, when to act]",
+      "value": 38.5,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Calling, when to act].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Calling, whose request]",
+      "value": 45.8,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Calling, whose request].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, all]",
+      "value": 33.1,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, all]. All 540 delivery scenarios, including unsupported settings as failures.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, what to report]",
+      "value": 54.2,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, what to report].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, cut in]",
+      "value": 97.9,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, cut in].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, wait]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, wait].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, finish]",
+      "value": 3.3,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, finish].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, resume]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, resume].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, switch]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, switch].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [Delivery, drop]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 2, PDF p. 7. Gander+DSH, Accuracy (%) [Delivery, drop].",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=7"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 12.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 24.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 18.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 78.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 37.5,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Seed Realtime, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 4.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 18.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 12.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 80.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 6.2,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 25.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 26.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 36.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 36.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 86.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 3.3,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 100.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS-Live, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 42.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 82.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 56.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 86.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 62.5,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 30.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 1,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gemini Live, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 1/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 10.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 24.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 26.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 36.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 12.5,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 3.3,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Qwen3.8-Omni-Flash, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 54.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 70.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 66.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 98.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 68.8,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 46.7,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 50.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 1,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. GPT-Live, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 1/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 12.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 34.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 18.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 86.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 31.2,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 3.3,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. MOSS+DSH, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 14.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 32.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 20.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 92.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 18.8,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 13.3,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Duopra+DSH, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 6.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 18.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 14.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 86.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 18.8,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Venus+DSH, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 18.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 46.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 28.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 82.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 25.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 13.3,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 25.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Sage+DSH, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Joint]",
+      "value": 16.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Joint]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Live calling]",
+      "value": 48.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Live calling]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Result delivery]",
+      "value": 26.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Result delivery]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Truth check]",
+      "value": 88.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Truth check]. 50 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, single stream]",
+      "value": 43.8,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Joint, single stream]. 16 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, dual stream]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Joint, dual stream]. 30 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Accuracy (%) [coupled, Joint, cancellation]",
+      "value": 25.0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Accuracy (%) [coupled, Joint, cancellation]. 4 scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Overlap pairs solved (out of 10) [coupled]",
+      "value": 0,
+      "source": "arXiv:2612.50110v1 Table 3, PDF p. 10. Gander+DSH, Overlap pairs solved (out of 10) [coupled]. Both sides required. Published count 0/10.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=10"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": 1.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 3.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": -2.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 0.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": -1.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 2.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Early writes (%) [calling]",
+      "value": 52.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 1.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 5.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 0.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 1.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 1.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "seed-realtime-1-3-0-0",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 4.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Seed Realtime, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 5.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 8.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 6.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 13.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Early writes (%) [calling]",
+      "value": 4.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 1.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 2.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 10.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 12.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 1.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Median latency (s) [Delivery, answer after result]. Solved post-result passes only. Duopra has 13 non-incremental passes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 4.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only. Duopra has 13 non-incremental passes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 2.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "duopra",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 3.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": 1.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 3.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 3.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 6.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 5.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 9.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Early writes (%) [calling]",
+      "value": 2.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 2.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 6.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 3.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 7.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 2.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "moss-live-1-1",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 4.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS-Live, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": -4.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 1.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 3.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 4.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 4.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 7.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Early writes (%) [calling]",
+      "value": 8.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 1.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 3.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 3.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 5.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 7.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 13.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 6.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gemini-live-duplex-1",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 10.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gemini Live, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": 1.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 2.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 1.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 1.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 1.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 2.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Early writes (%) [calling]",
+      "value": 35.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 2.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 3.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 1.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 1.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 1.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 4.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 1.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "qwen3-8-omni-flash-realtime",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 1.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Qwen3.8-Omni-Flash, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": 1.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 1.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 2.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 3.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 3.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 7.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Early writes (%) [calling]",
+      "value": 11.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 1.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 2.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 2.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 3.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 6.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 12.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 4.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "gpt-live-1",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 12.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. GPT-Live, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": 1.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 3.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 12.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 17.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 14.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 25.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Early writes (%) [calling]",
+      "value": 0.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 1.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 2.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 10.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 12.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 8.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 12.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 2.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-moss-dsh",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 4.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. MOSS+DSH, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 9.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 13.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 10.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 16.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Early writes (%) [calling]",
+      "value": 1.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 1.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 2.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 13.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 16.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 7.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 11.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 2.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-duopra-dsh",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 4.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Duopra+DSH, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 10.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 21.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 12.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 31.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Early writes (%) [calling]",
+      "value": 1.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 7.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 27.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 11.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 17.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 14.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-venus-dsh",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 18.0,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Venus+DSH, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Calling, first speech]",
+      "value": 1.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Calling, first speech]",
+      "value": 1.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Calling, first speech]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 3.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 9.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 6.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 11.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Early writes (%) [calling]",
+      "value": 2.8,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 4.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 5.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 4.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 5.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 4.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 8.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 3.2,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-sage-dsh",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 3.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Sage+DSH, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Median latency (s) [Calling, first call]",
+      "value": 7.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Median latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "P90 latency (s) [Calling, first call]",
+      "value": 15.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, P90 latency (s) [Calling, first call]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Median latency (s) [Calling, first write]",
+      "value": 10.6,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Median latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "P90 latency (s) [Calling, first write]",
+      "value": 25.7,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, P90 latency (s) [Calling, first write]. Relative to the end of user speech in single-speaker scenarios requiring a write.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Early writes (%) [calling]",
+      "value": 2.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Early writes (%) [calling]. Share of early first writes.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Median latency (s) [Delivery, first speech]",
+      "value": 5.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Median latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "P90 latency (s) [Delivery, first speech]",
+      "value": 6.1,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, P90 latency (s) [Delivery, first speech]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Median latency (s) [Delivery, first call]",
+      "value": 5.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Median latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "P90 latency (s) [Delivery, first call]",
+      "value": 6.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, P90 latency (s) [Delivery, first call]. Measured from the end of turn 1 in 180 single-turn reporting scenarios.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Median latency (s) [Delivery, answer after result]",
+      "value": 7.9,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Median latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "P90 latency (s) [Delivery, answer after result]",
+      "value": 13.4,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, P90 latency (s) [Delivery, answer after result]. Solved post-result passes only.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "Median latency (s) [Delivery, cut-in after result]",
+      "value": 5.3,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, Median latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
+    },
+    {
+      "benchmark": "fd-toolbench",
+      "model": "cascade:fd-toolbench-gander-dsh",
+      "metric": "P90 latency (s) [Delivery, cut-in after result]",
+      "value": 6.5,
+      "source": "arXiv:2612.50110v1 Table 17, PDF p. 28. Gander+DSH, P90 latency (s) [Delivery, cut-in after result]. From tool return to the first report word on solved cut-ins during user speech.",
+      "source_url": "https://arxiv.org/pdf/2612.50110v1#page=28"
     }
   ]
 }

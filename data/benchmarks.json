@@ -15297,6 +15297,48 @@
       ],
       "summary": "Does matching more of a teacher’s edits mean correcting more sentences? ParleFix checks what happens when the tutor’s edits are applied. It compares asking for a transcript first and corrections in a second turn with asking for both in one turn.",
       "note": "Exact repair scores measure agreement with annotated edits. Pronunciation has no written repair target. Sentence repair counts use 848 shared trials per format, or a separate subset for each model where all four transcripts match. Only compare those subsets within a model. ReEdit results cover Qwen3-Omni alone."
+    },
+    {
+      "id": "fd-toolbench",
+      "name": "FD-ToolBench",
+      "full_title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "arxiv_id": "2612.50110",
+      "arxiv_date": "2026-12",
+      "arxiv_date_full": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50110",
+      "code": "https://github.com/RoyZYWei/FD-ToolBench",
+      "data": null,
+      "aka": [
+        "Full-Duplex Tool Bench"
+      ],
+      "categories": [
+        "voice-agent",
+        "interactivity",
+        "dialogue",
+        "multilingual"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "tasks": [
+        "Select a tool and decide when to act",
+        "Distinguish a request from background speech",
+        "Report a delayed result",
+        "Decide whether to interrupt, wait or resume"
+      ],
+      "size": "1,420 scenarios across two stages. A separate set of 50 scenarios tests both stages together.",
+      "io": "streaming speech and delayed tool results → timed tool calls and spoken replies",
+      "metrics": [
+        "Live tool calling accuracy (%)",
+        "Result delivery accuracy (%)",
+        "Joint accuracy (%)",
+        "Overlap pairs solved (out of 10)",
+        "Median and 90th percentile latency (s)",
+        "Early writes (%)"
+      ],
+      "summary": "A user changes a request while the assistant is acting on it. Then an earlier tool call returns while the user is still speaking. FD-ToolBench tests when the assistant should act, which result to report and whether it should interrupt or wait.",
+      "note": "Table 2 scores 880 calling and 540 delivery scenarios. Unsupported settings count as failures in the published stage totals and have no individual score. Table 3 requires a correct call, delivery and truth check for joint success. Negative times in Table 17 mean the agent started before the user finished speaking."
     }
   ]
 }
