@@ -1,9 +1,65 @@
 {
-  "fetched_at": "2026-12-31T22:37:54Z",
+  "fetched_at": "2027-01-01T22:34:58Z",
   "window_days": 10,
-  "scanned": 112,
-  "flagged_today": 2,
+  "scanned": 101,
+  "flagged_today": 3,
   "candidates": [
+    {
+      "id": "2612.50110",
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "abstract": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework jointly assesses task correctness and interaction timing at each stage. Experiments with eleven commercial and open-source agents reveal substantial capability gaps between the two stages and distinct failure patterns across agent architectures. These findings highlight the importance of evaluating full-duplex voice agents throughout the entire interaction process. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.",
+      "published": "2026-12-31T09:19:10Z",
+      "authors": [
+        "Yewei Zhou",
+        "Xinru Wang",
+        "Yihua Teng",
+        "Xudong Xie",
+        "Linpeng Chen",
+        "Hao Chen",
+        "Shaojun Zhang",
+        "Guoliang Fan"
+      ],
+      "primary_category": "cs.AI",
+      "url": "https://arxiv.org/abs/2612.50110",
+      "score": 51,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.49855",
+      "title": "MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models",
+      "abstract": "Vision--language models (VLMs) perform well across diverse multimodal tasks, while their ability to recognize implied meaning remains questionable, which is important for safety-critical tasks such as detecting coded hate and toxic language. Existing benchmarks largely characterize implicitness through phenomenon-specific categories or binary labels, providing little indication of how indirectly an image--text pair communicates its meaning or how model performance changes as such messages become more indirect. To capture this missing dimension, we argue that multimodal implicitness should be treated as a continuous, task-independent property that can be measured directly, rather than reduced to a phenomenon-specific label, and introduce MM-ImpScore, a reference-free metric for multimodal implicitness, grounded in the discrepancy between an image--text pair's surface compositional meaning and the pragmatic meaning that emerges from their joint interpretation. We train the model on a dataset of controlled semantic families that vary communicative directness while approximately preserving the intended proposition. Building on this measure, we introduce MM-ImpBench, which scores samples from six existing datasets spanning hate speech, offensive content, sarcasm, and multimodal safety and stratifies them into distinct implicitness levels. Evaluating vision--language detectors reveals a recurring decline in detection accuracy as indirectness increases. Since difficulty concentrates in the high-implicitness regime, we use MM-ImpScore to route only such inputs to detailed reasoning, matching or improving always-on reasoning at lower latency. We will release our code and data.",
+      "published": "2026-12-31T05:58:15Z",
+      "authors": [
+        "Runze Sun",
+        "Bofei Han",
+        "Zexuan Xiong",
+        "Yu Zheng",
+        "Lei Chen",
+        "Zhenyu Cui",
+        "Jie Zhou",
+        "Jiwen Lu"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.49855",
+      "score": 36,
+      "status": "new — under review"
+    },
+    {
+      "id": "2612.49848",
+      "title": "Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model",
+      "abstract": "We propose a continuous time modeling framework for video moment retrieval (VMR) with multimodal large language models (MLLMs), which localize temporal segments corresponding to a natural-language query. Unlike prior MLLM-based approaches that generate timestamps as discrete text tokens, we replace timestamp text with a special token and decode it through a dedicated Time Decoder to directly predict continuous time. We further introduce a Time Encoder that maps continuous time to the MLLM representation space, enabling seamless integration of continuous time within autoregressive generation. By the continuous time modeling, our method preserves numerical structure and allows explicit optimization with temporal regression losses. Experiments on multiple benchmarks demonstrate consistent improvements over discrete-time baselines. We also analyze alternative special-token designs and identify effective strategies for continuous-time prediction in MLLM-based VMR.",
+      "published": "2026-12-31T05:53:53Z",
+      "authors": [
+        "Takehiro Imamura",
+        "Tatsuya Komatsu",
+        "Hokuto Munakata",
+        "Tomoki Toda"
+      ],
+      "primary_category": "cs.CV",
+      "url": "https://arxiv.org/abs/2612.49848",
+      "score": 21,
+      "status": "new — under review"
+    },
     {
       "id": "2612.47781",
       "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
@@ -1021,55 +1077,6 @@
       "url": "https://arxiv.org/abs/2612.26688",
       "score": 27,
       "status": "reviewed — added: Compass-Hallucination extends BRACE-Hallucination with targeted caption errors and evaluates general audio-language models as alignment judges; distinct from the specialized Audio-Compass model and its training set."
-    },
-    {
-      "id": "2612.26760",
-      "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
-      "abstract": "Despite advances in visual grounding and multi-step task execution, GUI agents are commonly evaluated under pre-specified task requirements that remain fixed throughout execution. In practice, user intent and interface states continue to evolve during execution, requiring bidirectional interaction in which new user feedback guides subsequent actions and GUI observations inform clarification or intervention. We introduce DuplexGUI, a benchmark for full-duplex GUI interaction, where bidirectional communication proceeds concurrently with task execution. DuplexGUI evaluates responsiveness, proactivity, and task coordination across web, mobile, and desktop environments through five tasks. It comprises 2,831 fixed interaction instances, supplemented by model-specific coordination episodes. The benchmark separates interaction decisions from execution outcomes, assesses the need for intervention in paired contexts, and checks whether agents preserve task requirements and progress when adapting or switching tasks. We evaluate eight systems spanning framework-based, collaborative, and native-duplex configurations. Results reveal a substantial gap between understanding user input and acting on it. Among updates correctly understood by collaborative frontends, only 18.18-34.48% are successfully executed. Paired evaluations expose both missed interventions and redundant questions, while coordination episodes reveal failures to follow priorities and complete resumed work. These findings highlight the need to evaluate how communication shapes ongoing execution and identify state-grounded intervention, effective task redirection, and context retention as key challenges for full-duplex GUI agents.",
-      "published": "2026-12-16T15:16:06Z",
-      "authors": [
-        "Haowen Hu",
-        "Liuxin Zhang",
-        "Hui Li",
-        "Pengzhou Cheng",
-        "Zhuosheng Zhang"
-      ],
-      "primary_category": "cs.AI",
-      "url": "https://arxiv.org/abs/2612.26760",
-      "score": 27,
-      "status": "reviewed — added: DuplexGUI evaluates speech-capable interaction systems alongside GUI execution, including a general native audio model; interaction decisions and supported execution outcomes are kept distinct."
-    },
-    {
-      "id": "2612.26571",
-      "title": "RSC-Toolkit: Toward Unified and Reproducible Evaluation of Respiratory Sound Classification",
-      "abstract": "Respiratory sound classification (RSC) has continued to evolve through advances in methods and models. However, inconsistencies across experimental protocols make it difficult to accurately assess research progress and limit the reproducibility of reported results. To address this issue, we introduce RSC-Toolkit, which aims to standardize model training, evaluation, and cross-dataset comparison under a unified experimental framework. Using the toolkit, we benchmark 35 model configurations on ICBHI and SPRSound, including zero-shot transfer from ICBHI to SPRSound. For directly comparable published results, the median absolute reproduction gap is 0.85 percentage points. Relative method rankings change under cross-dataset evaluation, suggesting that stronger ICBHI performance does not consistently imply better transfer. We release the source code, experimental configurations, and usage examples to support reproducible evaluation on public benchmarks and researchers' own datasets.",
-      "published": "2026-12-16T13:36:46Z",
-      "authors": [
-        "Doyoung Kwon",
-        "Miika Toikkanen",
-        "Jaesin Ahn",
-        "Taewon Park",
-        "Kyunghoon Kim",
-        "June-Woo Kim"
-      ],
-      "primary_category": "cs.SD",
-      "url": "https://arxiv.org/abs/2612.26571",
-      "score": 24,
-      "status": "reviewed — out of scope: RSC-Toolkit standardizes training and evaluation of dedicated respiratory-sound classifiers on ICBHI and SPRSound, not general spoken LLMs."
-    },
-    {
-      "id": "2612.26525",
-      "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
-      "abstract": "This paper presents a controlled dialect-aware wordlevel benchmark for evaluating automatic speech recognition (ASR) systems on Sri Lankan Tamil speech. The benchmark comprises 2,800 isolated-word recordings from 140 native speakers representing four target dialect groups: Colombo, Jaffna, Upcountry, and Muslim Tamil. Each speaker recorded 20 words selected from a linguistically informed vocabulary covering diverse lexical and phonological patterns. Five multilingual ASR models, including Whisper, XLSR-53, and MMS-based systems, were fully fine-tuned and evaluated using Character Error Rate (CER). Under the controlled fine-tuning protocol, Whisper- Medium achieved the lowest overall CER, while dialect-wise evaluation showed larger descriptive variation than gender-wise evaluation. Although modest in scale and limited to isolated-word speech, the resource is intended as a controlled pronunciation-sensitive benchmark rather than a substitute for sentence-level or conversational ASR corpora. It provides an initial resource for studying dialect-sensitive multilingual ASR behaviour in Sri Lankan Tamil.",
-      "published": "2026-12-16T13:03:05Z",
-      "authors": [
-        "Bhaveenthan Kajanikanth",
-        "Uthayasanker Thayasivam"
-      ],
-      "primary_category": "cs.CL",
-      "url": "https://arxiv.org/abs/2612.26525",
-      "score": 18,
-      "status": "reviewed — out of scope: this Sri Lankan Tamil isolated-word benchmark evaluates fully fine-tuned Whisper, XLSR-53 and MMS ASR systems, not general spoken LLMs."
     }
   ],
   "warnings": []
